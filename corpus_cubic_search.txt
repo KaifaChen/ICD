@@ -1,0 +1,457 @@
+E:\LOGIC AI\_集成推导\A2_alpha-1_反号核_否证_v1.0.md:65: [收缩] | 曲率 $\|R^{(+1)}\|$（m=3/5） | $3.4\times10^{-6}/1.9\times10^{-5}$（按 $h^2$ 收缩，比 16.00 ⇒ FD 截断=0） |
+E:\LOGIC AI\_集成推导\A2_alpha-1_反号核_否证_v1.0.md:70: [三阶] 1. **[定理·算]** 度规 $g$（Fisher/Hess 自由能）与 α 无关；α 只以 $-\tfrac{\alpha}{2}T$ 进入**三阶（奇阶）**非度量性。⇒ EH 核矩 $c_0,c_2$（0/2 阶）与 α 无关。
+E:\LOGIC AI\_集成推导\A3_pi_dynamics_v1.0_out.txt:31: [收缩] => 'target 度量 + 同一拉回度规' 的正则动能项收缩恒为常数 d（翻转后 d-2）；
+E:\LOGIC AI\_集成推导\B_boundary_Q_v1.md:137: [三次项] | 8 | DT 质量生成（5⊗50/50bar 无 1） | `[开]`（新缺口） | E §2：三次项+单态 VEV 不成立；替代候选未算 |
+E:\LOGIC AI\_集成推导\B_entry_structure_v1.md:55: [三次项] | 13 | DT（doublet–triplet） | 无（要求 $m_D\ll m_T$，否则质子衰变/微调） | 无（微调量 $10^{-14}$ 是问题本身） | `[开]`（**R11"条件成立" vs E_content"三次项不成立"矛盾**） | 弱：missing partner/sliding singlet/… | 中：标准问题＋标准解，但本框架解未闭合 | [弱] |
+E:\LOGIC AI\_集成推导\B_entry_structure_v1.md:94: [三次项] - **#13 DT**：**内部矛盾未收口**（R11 §0 "DT 机制成立（标准 missing partner）" ；E_content §2 "三次项层面不成立 `[开]`"，后者更新、更细）⇒ 不能引用"DT 条件成立"；且 DT 本身无观测对应（是理论微调问题）。
+E:\LOGIC AI\_集成推导\B_entry_structure_v1.md:119: [三次项] 1. **DT 内部矛盾（结构性）**：R11 判"DT 条件成立"，E_content 用精确张量积判"三次项层面不成立 `[开]`"——后者更新。凡引用"missing partner 成立"的段落（R11、R17 收口、v2.0 §5"DT [开]"）需统一为 `[开]`，并补高维算子/新内容检验。**这是 50/75 内容层唯一未收口的硬冲突。**
+E:\LOGIC AI\_集成推导\CC2_两律比对_v1.0.md:117: [三点] | **DD1** | **第三个容器**：造第三套自然容器（如 768=2·16·24 环面），看是否命中第三个已知能标 | 若命中 ⇒ 律有三点支持 |
+E:\LOGIC AI\_集成推导\D_gravity_v1.md:303: [收缩] | Wald：$\varepsilon_{ab}\varepsilon^{ab}$ / 收缩 / $S_W/A$ | $-2$ / $-2$ / $1/(4G)$ | ✓ |
+E:\LOGIC AI\_集成推导\E_content_v1.md:21: [三次项] \qquad\textbf{但 }5\otimes\bar{50}\ \text{无 }1/24,\ 5\otimes 50\ \text{无 }1\Rightarrow\text{\textbf{DT 三重态质量通道在三次项+单态 VEV 下不成立 [开]}}\\
+E:\LOGIC AI\_集成推导\E_content_v1.md:77: [收缩] | $5\otimes 50$ | $175+75$ | 有 $75$ 无 $1$ ⇒ 三次不变量 $5\!\cdot\!75\!\cdot\!50$ **存在**，但 $\langle75\rangle_{\rm singlet}$ 收缩 $=0$ |
+E:\LOGIC AI\_集成推导\E_content_v1.md:87: [三次项] - **三重态获得大质量 ✗（新发现）**：R11 骨架的超势项 $\bar H(5)\Sigma(75)\bar\theta$ / $H\Sigma\theta$ 里，$\langle\Sigma\rangle$ 只有单态分量；单态收缩要求 $5\otimes\overline{50}\supset 1$（或 $5\otimes 50\supset 1$），而实际是 $5\otimes\overline{50}=210+40$、$5\otimes 50=175+75$——**都没有 $1$**。故 $H$ 的色三
+E:\LOGIC AI\_集成推导\E_entry_tension_v1.md:110: [三次项] - **内容**：DT 标准解 = missing partner（$75$ 破缺 + $50/\bar{50}$ 伴侣）；但 $5\otimes\bar{50}$ **无 1** ⟹ 三重态经 $\langle75\rangle$ 配对在三次项不成立，质量机制 **[开]**（[论文 v2.0 §5](论文_统一信息几何_v2.0.md)、[R11](R11_75加50DT内容_结果_v1.0.md)、[E_content §2](E_content_v1.md)）；微调 $m_D/m_T\sim v_{\rm 
+E:\LOGIC AI\_集成推导\F_pi缺不缺_内蕴势的不可能性_v1.0.md:195: [三阶] **最后一条是本次最实在的收获**：语料的 $\kappa_\lambda=1$ 依赖"最小势形"这个假设；**若势就是 $D_{\rm KL}(\pi\|\pi_{\rm st})$，那"最小势形"不是选的，而是 KL 在临界点附近的三阶展开**——那就该能算出 $\kappa_\lambda$，而不是假设它。
+E:\LOGIC AI\_集成推导\F_YM_Q_v1.md:87: [三阶] | 三阶 cQAC | $C_{\sigma\mu\nu}=-\nabla^{(e)}_{\sigma}(g-\mathrm iF)_{\mu\nu}$ 的分量（Bradlyn e-连接；语料形式），本组取字典 $C_{iii}=-2\mathrm{Re}Z_{iii}$ | `[条件]` |
+E:\LOGIC AI\_集成推导\F_YM_Q_v1.md:106: [三阶] - **B toy 的 0.64 残差**来自"单态标量 $Q$ 比 $5\times5$ 的 $F$"——维度/口径不匹配，**不是字典失败**。O2 §3、P3"$g-\mathrm iF$ 非阿贝尔未闭合"应改写为：**纯态/矩阵层闭合；未闭合的是 $\nabla^{(e)}$（导数层，三阶 cQAC）**；
+E:\LOGIC AI\_集成推导\F_YM_Q_v1.md:114: [三点] 由 §2.1：$\dfrac{1}{g^2}=$ $\mathrm{tr}[(\mathrm{Im}Q)^2]$ 项的系数（劲度）。三点含义：
+E:\LOGIC AI\_集成推导\G1_熵产生版核心_v1.0.md:158: [三点] ## §9 悬着的三点（诚实）
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:109: [Fock] | **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\mathbf{\bar5}+\mathbf{10}$（16 含 $\nu_R$） | $(-1)^F$ 偶部 | **原生子群/一致性** |
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:129: [Fock] - $\Lambda^\bullet$：**费米化** `[新增结构]`。自然性理由：井占据是"有/无占据"的自由度，费米子的反对称性（Pauli）给出外代数；5 个模的 Fock 空间正是 $\mathbb C^{32}$。
+E:\LOGIC AI\_集成推导\H_landscape_v1.md:119: [Fock] | **16** | $\Lambda^{\rm even}\mathbb C^5$ | `[导出 given C^5]+[输入 费米化]` | 需外代数/Fock；GUT可行性表标 `[新增结构]` |
+E:\LOGIC AI\_集成推导\H_landscape_v1.md:125: [Fock] **16 的 no-go 一半**：经典景观给实值函数与交换可观测量，没有 Fock 空间与手征 $(-1)^F$。故"$16$ 从 $H$ 出来"**不成立**；$16=$ 偶数占据数**必须**外加费米化 `[输入]`。$H$ 只贡献"5"这个维数。
+E:\LOGIC AI\_集成推导\ICD_v3.0_理论陈述.md:115: [Fock] | 小 | $\Lambda^\bullet\mathbb C^5$（时空纤维的 Fock 空间） | 32 | 80 |
+E:\LOGIC AI\_集成推导\ICD_最终结论_v1.0.md:35: [收缩] | **S3 NA** | $16=1+10+\bar5$、$24=25-1$、$PU(5)$、**WZ 曲率 $F=dA-i[A,A]$（矩阵）** | **矩阵 QGT 精确含 WZ 曲率**（$\|\Omega-F\|/\|F\|=10^{-15}$，含对易子 47.3%）；**标量收缩**只对经典/对角态通用（C-N2）；群/联络/曲率/规范不变/无质量/场方程/源=结构层成立 | **`[结构层成立]`**（见 [论文修订_非阿贝尔曲率_v1.0.md](论文修订_非阿贝尔曲率_v1.0.md) 顶部修订
+E:\LOGIC AI\_集成推导\ICD_重导_六阶段结果_v1.0.md:139: [Fock] | **$\Lambda^\bullet\mathbb C^5$ = 费米 Fock 空间** | 5 通道单粒子空间 ⇒ $\mathrm{Cl}(10)\cong M_{32}$ 唯一不可约模 32=16⊕$\overline{16}$；16=偶部、24=End₀ | `[定理·given 条件]` |
+E:\LOGIC AI\_集成推导\ICD_重导计划_自上而下_v1.0.md:136: [Fock] - 外代数 = 通道的 Fock 空间；
+E:\LOGIC AI\_集成推导\K2_5与3接合_v1.0.md:81: [Fock] | $\Lambda^\bullet\mathbb C^5$（32 态） | **时空纤维（5 符号）的 Fock 空间** | **✓** |
+E:\LOGIC AI\_集成推导\M_Q_definition_v1.md:23: [三阶] \textbf{[R 修正] 归一化钉死：}Q=g-\tfrac{\mathrm i}{2}F\ (\text{C1};\ F=-2\mathrm{Im}Q\ \text{= Berry 曲率})；\mathcal Z=4Q\ \text{(迹字典)}，Z^{\rm cQAC}=\nabla^{(e)}Q\ \text{(三阶)};\\
+E:\LOGIC AI\_集成推导\M_Q_definition_v1.md:50: [三阶] 所有定量匹配（N 圈 2、G/F 的系数）必须用 C1；**$Z^{\rm cQAC}$ 是 $\nabla^{(e)}Q$ 的三阶对象，不是 $Q$ 本身**（把它当 $Q$ 会多一个量纲/因子）。
+E:\LOGIC AI\_集成推导\M_Q_definition_v1.md:251: [三阶] | 3 | **归一化**：C1（$Q=g-\frac{\mathrm i}{2}F$）；$\mathcal Z=4Q$；$Z^{\rm cQAC}$ 三阶 | `[导出]`（约定） | 口号 $Q=g-\mathrm iF$ 差 2 倍；$g^2\cdot8\pi G$、$2\pi$ 匹配必须先对齐（R 组修正 #①） |
+E:\LOGIC AI\_集成推导\M_Q_definition_v1.md:286: [三阶] - **F**：用 $F=-2\mathrm{Im}\,Q$（§3；非阿贝尔仅在简并子空间 $U(N)\to SU(N)$，且相干态未闭合 = C-N2）；**不要**把 $Z^{\rm cQAC}=\nabla^{(e)}Q$ 当 $Q$（三阶 vs 二阶，差量纲/因子）。
+E:\LOGIC AI\_集成推导\M_Q_definition_v1.md:298: [三阶] | cQAC 三阶对象 | Bradlyn, arXiv:2608.06326：$Z=\nabla^{(e)}(g-\mathrm iF)$（e-连接协变导数；Eq.41/45/48–53） | 三阶 `[条件]`；经典扇区 `[算]` 闭合 |
+E:\LOGIC AI\_集成推导\nabla_e_拼图_非阿贝尔联络_v1.0.md:81: [三阶] **⇒ 与语料的一致性**：$\mathrm{Re}Z=4g$、$\mathrm{Im}Z=2F$ 正是"$Z$ 是 $Q$ 的二倍/四倍归一化"（$Q=g-\frac{\mathrm i}2F$ ⇒ $\bar Q$ 型），与 R_external 的"$Z=\nabla^{(e)}Q$ 是 $Q$ 的协变导数（三阶）"一致。
+E:\LOGIC AI\_集成推导\nabla_e_拼图_非阿贝尔联络_v1.0.md:122: [收缩] **⇒ 修法**：**非阿贝尔曲率直接用 $\mathrm{Im}Z$（Bradlyn 原式），不用收缩字典 $C$。** 这与 F_YM_Q 的"三种语言是同一缺口"一致：缺的不是 $\nabla^{(e)}$，是**字典的选取**。
+E:\LOGIC AI\_集成推导\nabla_e_非阿贝尔层_结果_v1.0.md:6: [收缩] > **正确表述**见 [论文修订_非阿贝尔曲率_v1.0.md](论文修订_非阿贝尔曲率_v1.0.md) 顶部修订注。**仍成立**：C-N2 = 标量收缩的适用域（对角 $1.2\times10^{-9}$ pass / 相干 $1.6\times10^{5}$ fail）。
+E:\LOGIC AI\_集成推导\nabla_e_非阿贝尔层_结果_v1.0.md:59: [收缩] | 显式公式 | 有（Bradlyn $Z=\mathrm{Tr}(G_\mu\rho G_\nu)$） | **有**（但它是**标量**收缩，对应迹层） |
+E:\LOGIC AI\_集成推导\Q1_qcqac_entry_v1.md:46: [三阶] ### 1.2 两阶对象 vs 三阶对象（引用 M1，禁混）
+E:\LOGIC AI\_集成推导\R4_内容层_v1.0.md:109: [Fock] **实现**：在 $32$ 维 Fock 空间显式构造 24 个 $su(5)$ 生成子（$E_{ij}=c_i^\dagger c_j$ 与 $E_{kk}-E_{44}$），验证 CAR（dev=0）、24 维线性无关（rank=24）、对易封闭（276 对精确）、偶/奇块对角（$[(-1)^F,T_a]=0$）。反常系数为 $\mathrm{Tr}_{16}(\{T_a,T_b\}T_c)$，**全部整数运算**。
+E:\LOGIC AI\_集成推导\R5_动力学层_v1.0.md:214: [Fock] **对象**：$\Lambda^\bullet\mathbb C^5$（32 维费米子 Fock 空间），$a_i,a_i^\dagger$ 满足 CAR，$\{a_i^\dagger,a_j^\dagger\}=0$；手征 $\gamma_F=(-1)^F$。**问题**：这个 $\mathbb Z_2$ 结构能否作为 $su(5)$ 值联络的来源？
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:19: [三阶] \textbf{最有价值}：Bradlyn 2026 的 cQAC 给出 }Z=\nabla^{(e)}(g-iF)\text{（三阶复张量）——}\\
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:34: [三阶] | ② | 信息几何与引力（Fisher→EH、Amari/Čencov） | Čencov 唯一性 + Petz 单调度规分类 ⇒ 度量层唯一=量子 Fisher（SLD/Bures）；Amari–Chentsov 三阶张量 $T_{ijk}$；$\alpha=\pm1$ 对偶平坦（指数/混合连接）——**外部标准结构，支持内部 $\alpha=0/1$ 分层表述** | **"Fisher→EH"无同行评审定理**；能找到的直接"Fisher 信息→EH 作用量"只出现在 ToE 工作稿（Cambridge e
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:37: [三阶] | ⑤ | Bradlyn cQAC 多态几何 | **存在性已核**：cQAC 张量 $Z_{\sigma;\mu\nu}=\mathrm{Tr}(G_\mu\rho_\sigma G_\nu)=\nabla^{(e)}(g-iF)$；实部=QAC（三阶 Amari–Chentsov 的量子复化）、虚部=Uhlmann 曲率偶极 $\Phi$；almost complex structure $J_\rho$；复畸变张量 $S$=J-旋转 cQAC；零温整流求和规则 | 不能指望"单一比例字典"（内部 cQAC 
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:71: [三阶] - **可用**：$Z_{\sigma;\mu\nu}=\mathrm{Tr}(G_\mu\rho_\sigma G_\nu)=\big[\nabla^{(e)}_{\partial\sigma}(g-iF)\big]_{\mu\nu}$；实部=QAC 张量（三阶 Amari–Chentsov 的复化），虚部=Uhlmann 曲率偶极 $\Phi_{\sigma\mu\nu}$；$J_\rho G_{mn}=-i\,\mathrm{sgn}(p_m-p_n)G_{mn}$；复畸变张量 $S$ 由 J-旋转 cQAC
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:93: [三阶] 1. **$Z=\nabla^{(e)}(g-iF)$（Bradlyn）**：把统一对象上提一阶（三阶张量），既解释了阿贝尔 toy 残差、又给出混合态/非阿贝尔的现成框架；内部 $C_{iii}=-2\mathrm{Re}Z$ 与之对易扇区精确一致。→ 统一作用量应对 $(Q,\nabla^{(e)}Q)$ 变分，三阶项给"方向性/手征"（对应内部手征缺口）。
+E:\LOGIC AI\_集成推导\R_external_unification_v1.md:113: [三阶] | E9 | Amari, *Information Geometry and Its Applications* | https://link.springer.com/book/10.1007/978-4-431-55978-8 | Springer (2016) | **A/B** | ○ | $\alpha=\pm1$ e/m 连接；三阶张量 |
+E:\LOGIC AI\_集成推导\S6a_holonomy_content_v1.0_out.txt:39: [Fock] A2. 外代数 ⇔ 费米 Fock 空间：32 = 2^5；Cl(10)=M_32；SO(10) 旋量 16/16bar
+E:\LOGIC AI\_集成推导\S6a_holonomy与内容_重推_v1.0.md:117: [Fock] - **"$16/24$"字面检验（[更新]）**：$\{1,5,10,10,5,1\}$ 的全部**子集和**（每个外次数至多取一次）$=\{0,1,2,5,6,7,10,11,12,15,16,17,20,21,22,25,26,27,30,31,32\}$——**24 不可达**；$16+24=40>32$；$16/24=2/3$ 不是不变量。⇒ 24 **不是**外代数的分次直和项；$\Lambda^\bullet\mathbb C^5$ 的正确读法是 $32=16\oplus\overline{16}$，
+E:\LOGIC AI\_集成推导\S6a_holonomy与内容_重推_v1.0.md:119: [Fock] ### 3.2 表示论身份（费米 Fock 空间，机验全通过）
+E:\LOGIC AI\_集成推导\S6a_holonomy与内容_重推_v1.0.md:121: [Fock] 把 $\Lambda^\bullet\mathbb C^5$ 实现为 5 模费米 Fock 空间（$\mathbb C^{32}$），$\gamma$ 矩阵 $\mathrm{Cl}(10)\cong M_{32}$：
+E:\LOGIC AI\_集成推导\S6a_holonomy与内容_重推_v1.0.md:179: [Fock] | 复化 $\mathbb R^5\to\mathbb C^5$；费米化（Fock/Clifford） | **`[输入]`** |
+E:\LOGIC AI\_集成推导\S6a_holonomy与内容_重推_v1.0.md:214: [Fock] 3. **$16/24$** 全部是 given $\mathbb C^5$ 的线性/表示论恒等式（外代数 + Clifford/Fock），**新增第一性导出 = 0**：5 是 `[条件]`、复化与费米化是 `[输入]`、群识别是 `[条件/标准]`。机验覆盖：CAR/Clifford、手征、Schur 对易子、$so(10)$ 分解、$SU(5)$ 分支。
+E:\LOGIC AI\_集成推导\S7_lnm_HLambda_重推_v1.0.md:93: [Fock] ### 3.1 容器 A（Λ•C^5：5-bit Fock，32 态，80 边）
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_out.txt:2: [Fock] Stage 4 / E1：外代数 = 通道 Fock 空间？ 表示论核验（m=5）
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_out.txt:4: [Fock] [1] Fock/Clifford
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_out.txt:11: [收缩] [3] 反常 A(Lambda^k)/A(5)（随机收缩提取唯一三次不变量）
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:4: [Fock] **任务**：ICD 重导（自上而下）Stage 4，E1「表示」，计划 §6/§9：内容作为通道结构的表示；外代数是否 = 通道的 Fock 空间？给出表示论推导。
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:6: [Fock] **脚本/输出**：`Stage4_E1_外代数Fock_verify.py` / `Stage4_E1_外代数Fock_out.txt`
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:13: [Fock] > **在表示论意义上"是"**：给定通道单粒子空间 $V=\mathbb C^5$ 与正定 Hermitian 核 $Q$，$\Lambda^\bullet V$ 就是它的**费米 Fock 空间**——CAR 代数 $\mathrm{Cl}(10)\cong M_{32}(\mathbb C)$ 的**唯一**不可约模，$32=2^5$，偶部 $\Lambda^{\rm even}V=\mathbf{16}$、$24=\mathrm{End}_0(V)=\mathfrak{su}(5)$（伴随）由此**零自由度
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:22: [Fock] | 多体 | Fock 空间 $F(V)$ | 本稿：统计的协变分类（§2） | `[定理]` given 条件 |
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:25: [Fock] 三层之间**没有**"$S$ 直接给 Fock 空间"这一步。二阶核只给单粒子层的 $(g,\omega)$；Fock 层需要一次**统计选择**。
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:31: [Fock] 设 $V=\mathbb C^m$，$G=\mathrm U(m)$（$m=5$；$G\supset SU(5)$ 结果相同）。Fock 构造 = 张量代数按**二次交换关系**取商：$F=T(V)/I$，$I$ 由 $R\subset V\otimes V$ 生成（$R$ = 两粒子交换关系的核）。协变要求 $R$ 是 $G$-不变子空间。分解
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:52: [Fock] - **A 是"外代数 = 通道 Fock 空间"的表示论证明**——但它证明的是"三条件下唯一"，不是"从 $S$ 导出"。
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:56: [Fock] ## §3 定理 B（CAR Fock 表示唯一性）⇒ $\Lambda^\bullet V$ 是唯一不可约模
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:69: [Fock] ⇒ **$\mathbf{16}$ 不是"挑"出来的：$m=5$ 的费米 Fock 空间自动给出 $16\oplus\overline{16}$**；物理取偶部 = 1 bit，`[输入]`。
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:90: [Fock] 即 $24$ = **通道间跃迁（一体算符）的代数** = 群 $\mathrm U(5)$ 作用在 Fock 空间上的伴随表示；它不是外代数的某一个直和项，而是"通道→通道"的生成元空间，$F$ 上的规范作用即由此而来。伴随的部分解：
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:108: [收缩] **`[定理]`** 用随机收缩提取唯一三次不变量（$A(R)=\mathrm{Tr}_R(\{T_a,T_b\}T_c)$ 之比，以 $A(5)=1$ 归一）：
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:142: [Fock] ## §7 数值汇总（`Stage4_E1_外代数Fock_out.txt`）
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:176: [Fock] **`[否证]` 细节**：$\omega$ 是**实值 2-形式**（Stage 1/3：$m=5$ 时 $\mathrm{rank}\,\omega\le4$，模型实测 4），它的量子化是 **CCR/Weyl（玻色）**，Fock 空间无穷维；$\mathrm{Aut}(\omega)$ 也只作用在**单粒子/经典**层，不含 CAR。把"5 个通道的反对称核"直接读成"5 模费米 Fock"是范畴错误——真正给出 CAR 的是**单粒子空间的 Hermitian 正定核 $Q$ + 统计选择**，不是 $\
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:184: [Fock] | **给定通道数，内容零自由度** | **成立（条件）**：给定 $(m=5,\ Q>0,\ \text{统计三条件},\ \text{偶部})$，Fock 模唯一（$32$）、$\mathbf{16}=1+\bar5+10$、SM 分解唯一（6 项、$\sum Y=0$）、反常自动为零、$\mathbf{24}=\mathrm{End}_0$ 伴随 | `[定理]`+`[算]` |
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:189: [Fock] - **16/24 保留**，但理由更换：不再是"构造级 given $C^5$"，而是 (i) $\mathbb C^5$ 的复结构来自 Stage 3 的频域 Hermitian 核；(ii) Fock 模由 CAR 唯一性定理钉死；(iii) $24$ 的群论地位 = 一体算符代数，与 Stage 3 的 $\mathrm U(5)$ **同源**；
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:193: [Fock] **增值（相对旧路线的重判）**：内容与群首次同源（$m=5$ + $Q>0$ ⇒ $\mathrm U(5)\to\mathfrak{su}(5)$、$16/24$ 同一 Fock 载体）；并解决 Stage 3 §8 遗留的 `[边界]`（PU(5)/SU(5)、16/24 表示）——答案：**物质 16 的 5-ality 逼定群覆盖 = SU(5)，PU(5) 为规范扇区像**。
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:201: [Fock] python -X utf8 Stage4_E1_外代数Fock_verify.py    # 写出 Stage4_E1_外代数Fock_out.txt
+E:\LOGIC AI\_集成推导\Stage4_E1_外代数Fock_v1.0.md:203: [收缩] 独立实现（不用旧脚本）：5 模占据基上显式构造 $a_i,a_i^\dagger$、$\gamma_{2i},\gamma_{2i+1}$、24 个 $\mathfrak{su}(5)$ 生成子与二阶量子化 $L(X)$；反常用唯一三次不变量随机收缩提取；SM 分解按 $6Y=\mathrm{diag}(-2,-2,-2,3,3)$（Stage 3 的 VEV 方向）枚举。全部残差为相对 Frobenius 范数，$\sim10^{-15}$ 为双精度机器零。
+E:\LOGIC AI\_集成推导\Stage4_E2_通道数来源_v1.0.md:100: [Fock] **`[定理]`** 内容取通道的 Fock 空间 $\Lambda^{\bullet}\mathbb C^m$，手征一半 $\Lambda^{\rm even}\mathbb C^m$。$\mathrm U(m)$ 下 $(\Lambda^k\mathbb C^m)^*\cong\Lambda^{m-k}\mathbb C^m$，故
+E:\LOGIC AI\_集成推导\Stage5_F1_已知物理_导出与输入_v1.0.md:5: [Fock] **输入（按新框架引用，不用旧路线结论作前提）**：Stage 0 候选 A（`S候选BC_Onsager_LDP_验证_v1.0.md`、`验证_P1P2P3_三候选_v1.0.md`）；Stage 1（`Stage1_分解定理_证明与数值_v1.0.md`）；Stage 2（`EH支_C1_g的连续极限与g_mu_nu_v1.0.md`、`Stage2_C2_Noether流_结果_v1.0.md`、`Stage2_C3_8piG_Lambda_signature_v1.0.md`）；Stage 3（`Stag
+E:\LOGIC AI\_集成推导\Stage5_F1_已知物理_导出与输入_v1.0.md:94: [Fock] Stage 0：`S候选BC_Onsager_LDP_验证_v1.0.md`、`验证_P1P2P3_三候选_v1.0.md`；Stage 1：`Stage1_分解定理_证明与数值_v1.0.md`；Stage 2：`EH支_C1_g的连续极限与g_mu_nu_v1.0.md`、`Stage2_C2_Noether流_结果_v1.0.md`、`Stage2_C3_8piG_Lambda_signature_v1.0.md`；Stage 3：`Stage3_D1_omega势_Amu_曲率_v1.0.md`、`Stag
+E:\LOGIC AI\_集成推导\TOE完成度_v1.0.md:101: [Fock] | 费米子统计 | **◐**（$\Lambda^{\rm even}$ 作费米 Fock 空间；given $\mathbb C^5$） |
+E:\LOGIC AI\_集成推导\V10CONV_conv_source_v1.md:51: [三次项] **(c) 系数 2 被数值钉死（脚本 5-3/5-4）**。取固定方向 $k$（$g_F(k)=1$），用**对称化** KL（Jeffreys，三次项自动抵消）：$\mathrm{Jeff}/(2\varphi^2)=2.00004869\,/\,2.00000051\,/\,2.00000007$（$\varphi=5\times10^{-3},5\times10^{-4},5\times10^{-5}$），残差 $O(\varphi^2)$（$\varphi$ 缩 10 倍残差缩 **95 倍** ⇒ 无线
+E:\LOGIC AI\_集成推导\V12A5_numeric_v1.md:51: [三点] `[数值]` 三点：**(i)** 谱隙 $\sim0.027$，即慢时间尺度 $\tau_1\approx36$–$40$ 步；**(ii)** 12 态谱精确分解为「5 井链 4 慢模 + 7 个内模」，lumpability 的谱判据全通过；**(iii)** $\gamma$ 只覆盖 $\ln R=3.7$ 个 e-fold（$R\approx41$）——与 IR 端需要的 $140.3$ e-folds 差 $38\times$。
+E:\LOGIC AI\_集成推导\V14A_recheck_out.txt:15: [三阶] [自检] 三阶不可约公式 vs 直接 kappa 差: 1.759e-04 vs 1.759e-04 (相对差 3.8e-12)
+E:\LOGIC AI\_集成推导\V14P_probe_numeric_v1.md:61: [三阶] **判读**：1/2/3 阶累积量是标准有限 Markov 链的闭合量（$\kappa_m\propto L$，三阶只是 $1/\sqrt L$ 修正）——可算，但**没有非平凡内容**；"n 阶截断"在这里是精确 Markov 截断，不是近似重求和。
+E:\LOGIC AI\_集成推导\V14P_probe_numeric_v1.md:99: [三阶] 1. 连续时间（CTMC/扩散）极限**存在**：$\kappa_1/\tau$ 逐位不变、$\kappa_2/\tau,\kappa_3/\tau$ 线性收敛；三阶累积量相对二阶**消失**（$\mathrm{skew}\sim\tau^{-1/2}$）⇒ 连续极限只需二阶（扩散）描述，与标准 CLT 一致。
+E:\LOGIC AI\_集成推导\V14P_probe_numeric_v1.md:119: [三阶] 3. 连续极限 [A] 表用精确 CGF、未做 Richardson 外推；$\kappa_3/\tau$ 收敛稍慢（含三阶记忆积分，~12% 从 $\varepsilon{=}1$ 到 $0.05$）`[条件]`。
+E:\LOGIC AI\_集成推导\V16D5_history_v1.md:27: [收缩] \qquad \mathbb E[w_n]=n\Delta S\Rightarrow\{n\text{ 步预算 }nB\}\iff\{\text{1 步 }B\}\text{，}u^*(nB;n)\equiv u^*(B;1)\Rightarrow\text{历史不收缩/不扩大 }F(B)；\\
+E:\LOGIC AI\_集成推导\V16D5_history_v1.md:123: [收缩] 2. **历史不收缩可行域（关键定理级）**：因 $\mathbb E[w_n]=n\Delta S$（P4，$10^{-16}$），
+E:\LOGIC AI\_集成推导\V22L2_markovlen_v1.md:82: [三点] `[数值]` 三点：(i) M1 的 $I(d)$ 是干净指数衰减（54 个 $d$，log 残差 0.45），$\xi$ 可定；(ii) PLBRM 的幂律带给出长程直接跳跃 $\Rightarrow$ CMI 代数尾，指数拟合系统性失败（残差 2.27）——与"无限/代数 CMI"文献一致 `[数值/外部]`；(iii) 12/5 的 12 点图在 $d\ge4$ 处 CMI 精确落到机器零（$|I|\sim10^{-15}$），**没有任何衰减曲线可拟合**——即 V12A5 早就判过的"容器不够大"。
+E:\LOGIC AI\_集成推导\V25E3_gauge_geom_v1.md:125: [三阶] ### M7 方向性三阶系数口径　`[错误]`（v2.0）／注记
+E:\LOGIC AI\_集成推导\V25E3_gauge_geom_v1.md:126: [三阶] `[实据]`（v2.1 L149–165）：不对称差口径三阶系数为 −1/6（数值验证，v2.0 的 +1/3 符号与数值均错 `[错误]`）；主口径单 KL 为 −1/3；均匀点"方向性消失"只到三阶，四阶残余 (1/6)T⁴dθ⁴（数值 9.006×10⁻⁸ vs 预测 9.000×10⁻⁸）。与 μ 无直接关系，列为防误引项。
+E:\LOGIC AI\_集成推导\V25E3_gauge_geom_v1.md:164: [三阶] - `[错误]`：⑤ R=m/2（⑥ 也涉——见 M4）、m_A=gA_0、A=0 对称态/"锚定相变就是 Higgs"（v1.0 措辞）、k_BTln2 在 nats 口径下的单位、"规范场免费"；⑥ 方向性三阶 +1/3、v2.0 谱维数"大 t 拟合"。
+E:\LOGIC AI\_集成推导\V25E4_anchor_thermo_v1.md:39: [三次项] | E4-A3 | §3.4 | $A_c=0$ 时 $\phi=A-A_c$ "可取正负"、有 $\phi\to-\phi$ 对称、无三次项 | [错误] | v2 审计裁决：$A_c=0\Rightarrow\phi=A\ge0$，无对称性，三次项不可消；且与 §7 Higgs 势（含 $\lambda_3\phi^3$）自相矛盾。移植 Landau 势者必须用含三次项形式或 $A_c>0$ |
+E:\LOGIC AI\_集成推导\V25E4_anchor_thermo_v1.md:96: [三次项] **E4-X3｜Landau 对称性论证错误**（⑦§3.4）——[错误]，v2 已裁决。移植势函数须含三次项或 $A_c>0$。
+E:\LOGIC AI\_集成推导\V28d_c3与奇次幂_结果_v1.0.md:4: [三阶] **做什么**：算 $u$ 的第三阶系数 $u_3$，定 $O(a^6)$ 项、找二阶导（曲率的前提）第一次出现的位置。
+E:\LOGIC AI\_集成推导\V34E_sigma_v1.0.md:252: [三点] 为二次型在该方向的值。等价地，\(\partial_1^2\Delta S|_0=2\Sigma_{11}\)，\(\partial_2^2\Delta S|_0=2\Sigma_{22}\)，\(\partial_1\partial_2\Delta S|_0=2\Sigma_{12}\)。拟合网格 \(t\in\{10^{-4},2\times10^{-4},5\times10^{-4},10^{-3},2\times10^{-3},5\times10^{-3},10^{-2}\}\)；必需四点只是其子集。三点拟
+E:\LOGIC AI\_集成推导\V34E_sigma_v1.0.md:339: [三点] - **[算]** \(R(t)\) 随 \(t^2\) 呈**线性**漂移（不是常数），三点拟合 \(R=c_2+c_4t^2+c_6t^4\) 的残差 \(\le1.9\times10^{-13}\)；二次项之后的高阶项在扫描范围内可忽略。
+E:\LOGIC AI\_集成推导\V39_接口_层级与格距_结果_v1.0.md:44: [三点] **三点读法**：
+E:\LOGIC AI\_集成推导\V43_digest_part1.md:63: [三阶] - `[结论]` **四部曲**：可靠的是 Fisher 几何全套（$\Delta S$ 二阶＝Fisher、$2\sqrt P$ 等距嵌入 $S^{m-1}(2)$、$\alpha$-联络、三阶系数）；EH 的系数、规范群、耦合、味结构都是**认定／拟合／反解**。味结构 v1.0 被 $|V_{us}|$ 34σ 排除，v5.0 只是"关系层数值命中"。（8795）
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:139: [Fock] - **建议顺序**（L16195–L16206）：A 写《GUT 尝试与导读对齐》备忘；B cQAC 多带构造（toy→32 维 Fock）；C $\alpha$-族三读数；不做：重开 $m=5/n=4$/EH 导出的旧数值主张、把四泛函当生成器、跨文按字母等同。
+E:\LOGIC AI\_集成推导\V43_digest_part3.md:83: [三次项] - `[条件]` **④ 75+50/50bar DT（missing partner）**：75 有 SM 单态（VEV）、50 无 SM 单态（伴侣）；内容在 container 张量代数（Sym²(10)、24⊗24）。后 E/F 收窄："5 个"是零权重态数，**真单态只有 1 个**；DT 质量机制在三次项层面**未闭合**（5⊗50/5̄0 无单态）。L24457、32381、32284
+E:\LOGIC AI\_集成推导\V43_digest_part3.md:132: [三次项] - `[修正]` **E 内容**：75 只有 **1 个真 SM 单态**（"5"是零权重态数）；**DT 质量机制在三次项层面不成立**（5⊗50/5̄0 无单态）；**内容计数 24/(2π) 不稳健**（M_GUT 口径 1.72/2.7/7.75e15 不一）；45_H 双态 Δb 需并入重算。L32325、32381–32403
+E:\LOGIC AI\_集成推导\V43_digest_part3.md:169: [三次项] 5. **DT 质量机制未闭合**：三次项层面 **5⊗50/5̄0 无单态**（E 组）⇒ missing partner 的质量矩阵骨架仍缺。L32381、32401
+E:\LOGIC AI\_集成推导\V43_digest_part3.md:193: [三次项] 4. **DT 质量机制（5⊗50/5̄0 无单态的三次项缺口）**。L32428
+E:\LOGIC AI\_集成推导\V49_Q1_曲率导出_结果_v1.0.md:4: [Fock] **做什么**：$c$（反称耦合）不该是自由参数。$\Lambda^\bullet\mathbb C^5$ 是**费米子 Fock 空间**，创建算符反对易 $\{a_i^\dagger,a_j^\dagger\}=0$ ⇒ 每个方格相位 $e^{i\pi}=-1$ ⇒ 通量 $=\pi$；而 V47b 构造中「方格亲和和 $=-2c_{ij}$」⇒ **$c=\pi/2$**。代入算 $D_{\rm tot}$。
+E:\LOGIC AI\_集成推导\V49_Q1_曲率导出_结果_v1.0.md:12: [Fock] \Gamma\ \text{代数} = \text{费米子 Fock 空间}:\quad \{a_i^\dagger,a_j^\dagger\}=0
+E:\LOGIC AI\_集成推导\_agent45_answer.txt:1: [Fock] ①结论：表示论上"是"：Λ•C⁵ 就是 5 通道单粒子空间的费米 Fock 空间（Cl(10)≅M₃₂ 唯一不可约模），16=偶部、24=End₀=su(5) 零自由度；但费米化非由 K=g−iω 导出，而由「多体+有限+U(5) 协变」三条件唯一钉死（[定理] given 条件）；"外代数由 K 导出"判 [否证]。
+E:\LOGIC AI\_集成推导\_agent45_answer.txt:7: [Fock] ④标签：[定理]Fock 唯一模、A(16)=0；[条件]Q>0、三条件；[输入]m=5、偶部、超荷归一；[否证]"外代数由 K 导出"（ω rank≤4 为 CCR）；[边界]三代、4D 手征。
+E:\LOGIC AI\_集成推导\_agent45_answer.txt:9: [Fock] ⑤验收：S4"给定通道数内容零自由度"在(m=5,三条件,偶部)下成立；"通道数来源"不过⇒条件通过（强于旧"given C⁵"，净增：内容与群同源）。核验 Stage4_E1_外代数Fock_*。
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:107: [收缩] | **A** | **物理势（有井）的 Hessian 在井处的签名** | 若井处的 $\partial^2V$ 按 $\eta$ 收缩可负（即使按 $\delta$ 为正），则 $c_0$ 可负 |
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:115: [收缩] **但若 $c_0$ 的收缩用 $\eta$**：
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:123: [收缩] **⇒ 但它需要：$c_0$ 的收缩确实是 $\eta^{ab}(\partial^2V)_{ab}$——**未证**。**
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:135: [收缩] \textbf{正确的路}：\text{① 物理势（有井）的 Hessian 按 }\eta\ \text{收缩是否可负};\ \text{② 建立 π 核=EH 核};\ \text{③ 接受 AdS 锁};\\
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:140: [收缩] **⇒ 一句话**：**三项核对——① $Q=\eta$ **失败**（η-自然势是鞍点、无井；物理势有井，Hessian≠η）；② π 核 = EH 核**未证**；③ 背景稳定性**未做**（线性背景不符合 EOM）。⇒ **结局 A 不成立**（它依赖不符合物理的选择）。正确的路只有三条：物理势 Hessian 按 $\eta$ 收缩是否可负（唯一不依赖 η-自然势的路）、建立 π 核=EH 核、或接受 AdS 锁。⇒ $\Lambda$ 符号仍 `[未解]`。**
+E:\LOGIC AI\_集成推导\三项核对_结局A不成立_v1.0.md:149: [收缩] **⇒ 正确的做法：从物理势（有井）出发，算它的 Hessian，再看收缩后的符号。**
+E:\LOGIC AI\_集成推导\交接单_带到下一个对话.md:938: [收缩] 2. **$f_\mu=\sum f_{ij}\partial_\mu w_{ij}$ 是选择**：换一种收缩（$w_{ji}$、反对称组合、按边权归一）就换结果。故"Proca 拟合失败 90.5%"测的是这个选择，不是"方程不成立"。
+E:\LOGIC AI\_集成推导\交接单_带到下一个对话.md:1498: [三点] **脚本（可复跑）**：`验证_四项链结合点.py`（ε 扫描）、`验证_分叉推论1.py`（ι-奇／形状依赖）、`验证_代数分解.py`（双换位＋块秩）、`验证_块结构.py`、`验证_扫x稳定性.py`、`执行_T代数与MC联络.py`、`核对_T代数三点.py`、`复核_评审二_几何.py`、`复核_评审一_数值.py`。
+E:\LOGIC AI\_集成推导\从W往后逐环节推导_v1.0.md:164: [三阶] **（我手推时以为是三阶，数值说是一阶——已改。）**
+E:\LOGIC AI\_集成推导\修c0公式_撤回Lambda符号攻下_v1.0.md:152: [收缩] c_0=\eta^{BC}(\partial^2V)_{BC}\quad(\text{按 }\eta\text{ 收缩})
+E:\LOGIC AI\_集成推导\修c0公式_撤回Lambda符号攻下_v1.0.md:171: [收缩] \textbf{正确的路}：\text{若核由 }\pi\ \text{动力学诱导}，\text{则 }c_0\ \text{的候选}=\eta^{BC}(\partial^2V)_{BC}\ (\text{按 }\eta\ \text{收缩的质量矩阵});\\
+E:\LOGIC AI\_集成推导\修c0公式_撤回Lambda符号攻下_v1.0.md:178: [收缩] **⇒ 一句话**：**语料的真模型是 $c_0=A^2/Q$（$c_0\ge0$）；正确的向量一般化是 $c_0=L_0^\dagger Q^{-1}L_0\ge0$——我的 $A^\top\eta A$ 是未证替换，**"Λ 符号攻下"撤回**。正确的路是：若核由 π 动力学诱导，则 $c_0$ 的候选是 $\eta^{BC}(\partial^2V)_{BC}$（按 $\eta$ 收缩的质量矩阵）——在不定 $\eta$ 下 "$\eta$-凸"≠"$\delta$-凸"，所以 $c_0$ 可负；**但"核由
+E:\LOGIC AI\_集成推导\几何骨架与物理内容_划界_v1.0.md:43: [Fock] | **2** | **表示内容**（$16=1+10+\bar5$） | **符号层**（外代数 = 5 符号的 Fock 空间） |
+E:\LOGIC AI\_集成推导\几何骨架与物理内容_划界_v1.0.md:48: [Fock] | **7** | **物质场**（费米子） | **符号层**（$\Lambda^{\rm even}$ = 16 作为费米 Fock 空间） |
+E:\LOGIC AI\_集成推导\几何骨架与物理内容_划界_v1.0.md:107: [Fock] | **3** | 候选桥：**$\Lambda^\bullet\mathbb C^5$ 的 Fock 结构是否就是 AC 流形的切丛/旋量丛？** | 若是，"表示 = 几何" |
+E:\LOGIC AI\_集成推导\合入四项链_v3.1链条_v1.0.md:83: [三阶] | $\frac12d_F^2$ | **二次型**（度规，不是散度） | 二阶相同、**三阶即分岔** |
+E:\LOGIC AI\_集成推导\味结构xICD_对接审计与完善方案_v1.0.md:101: [三阶] 反过来，四项链对味结构有一个**真正有用**的副产品：$\Delta S^{\rm dir}=\frac12d_F^2+O(\delta^3)$，本次实测 $0.184267$ vs $0.182827$（残差 $-0.78\%$，与三阶 Amari–Chentsov 项同阶）。这给了 $\Delta S$ 一个几何读数，但**不能**把 $\theta$ 认成 Fisher 角——原因见 §4。
+E:\LOGIC AI\_集成推导\味结构xICD_对接审计与完善方案_v1.0.md:210: [三阶] $\Delta S^{\rm dir}$ 与 $\tfrac12d_F^2$ 在 $0.78\%$ 内相等（三阶 Amari–Chentsov 项），但 **$d_F$ 本身是 $0.184$ 的 3.28 倍**。所以：$\theta_{\rm rel}$ 在数值上等于"半平方 Fisher 距离"，不是 Fisher 角。若谁想把 $\theta$ 认成 Fisher 角，$\theta$ 应取 $0.605$（或半角 $0.302$），模型数值立刻崩。**这一条要写进局限**：几何化路线不是"还没做"，是"做
+E:\LOGIC AI\_集成推导\复查_最近几步_v1.0.md:13: [收缩] | **2** | $f_\mu=\sum f_{ij}\partial_\mu w_{ij}$ | **一个未论证的选择**（换一种收缩就换结果）| 中 |
+E:\LOGIC AI\_集成推导\复查_最近几步_v1.0.md:47: [收缩] **这是"场沿模空间方向的期望"——一种自然收缩，但不是唯一**。别的候选：$\sum f_{ij}\partial_\mu w_{ji}$（差符号）、$\sum f_{ij}(\partial_\mu w_{ij}-\partial_\mu w_{ji})/2$、按边权归一……**换一种就换拟合结果。**
+E:\LOGIC AI\_集成推导\对账_味结构e标签机制_v1.0.md:32: [收缩] \boxed{\ \text{故 e 只留下一个出口：方向标签必须来自}\textbf{通道指标}\text{的收缩，不是状态指标的收缩.}\ }
+E:\LOGIC AI\_集成推导\对账_味结构e标签机制_v1.0.md:36: [收缩] **一句话记法**：把 $\hat w_{ij}$ 对**状态指标**收缩 → 标量流（被 e 排除）；对**通道指标**收缩 → 不变量（e 允许）。
+E:\LOGIC AI\_集成推导\底座_方向性_AC流形_两条主链_v1.0.md:66: [收缩] | **定理 11｜Langevin 功率谱** | 度规噪声 = 方向性张量的噪声收缩（线性版） | 20 万采样 0.48% |
+E:\LOGIC AI\_集成推导\底座_方向性_AC流形_两条主链_v1.0.md:126: [收缩] - **$A<1$ ⇔ 有倾斜；锐化流收缩倾斜 = 规范固定**。
+E:\LOGIC AI\_集成推导\按v5图严格推导_v1.0.md:198: [三阶] \boxed{\ \cos\propto t\quad\Longrightarrow\quad \textbf{一阶混合}\ \ (\text{我初稿手推为三阶，数值改为一阶}).\ }
+E:\LOGIC AI\_集成推导\推导记录1.md:145: [收缩] E:\LOGIC AI\结合点与方向性\相对输运方程：两系统倾斜收缩与方向性（v1.0）.md                                                                                                          6338      2026/9/12 21:22:08
+E:\LOGIC AI\_集成推导\推导记录1.md:146: [三阶] E:\LOGIC AI\结合点与方向性\结合点笔记：ΔS 与量子相对熵——投影丢掉的两项与三阶闭合检验.md                                                                                                   17916     2026/9/12 19:52:08
+E:\LOGIC AI\_集成推导\推导记录1.md:153: [三阶] E:\LOGIC AI\结合点与方向性\阶结构与 n=4：二阶距离与三阶箭头（v1.0）.md                                                                                                          12558     2026/9/13 6:45:56
+E:\LOGIC AI\_集成推导\推导记录1.md:206: [三阶] E:\LOGIC AI\逻辑元相空间与逻辑相网络系统\逻辑元相空间推理模型·增补一：方向性存在性定理与三阶展开（v1.0）.md                                                                                         5955      2026/9/20 20:35:16
+E:\LOGIC AI\_集成推导\推导记录1.md:1059: [三阶] E:\LOGIC AI\logic papers\DELTA S\逻辑序列的方向性：ε-机的扩展与 Amari–Chentsov 三阶张量.md                                                                                                87.5
+E:\LOGIC AI\_集成推导\推导记录1.md:5320: [三点] 399: **圈积路线避开了这三点**：它不需要简并（只用"通道＋置换"），不需要本征基（$A$ 直接由 $f$ 聚合），因此对 $x$ 依赖稳定。`[导出]`
+E:\LOGIC AI\_集成推导\推导记录1.md:6078: [三阶] 946: 5. 方向性：$\Delta S\ge0$，零集 $\{P_f=P_b\}$；镜像盲区使 $\tilde{\mathrm{JS}}=0$ 而 $\Delta S=0.8\ln9$；三阶 $D_{\rm asym}=-\frac16\sum\delta^3/P^2+O(\delta^4)$。
+E:\LOGIC AI\_集成推导\推导记录1.md:6477: [三点] 核对_T代数三点.py                        4.3 2026/11/29 15:31:14
+E:\LOGIC AI\_集成推导\推导记录1.md:8795: [三阶] - **四部曲**：可靠的是 Fisher 几何全套（$\Delta S$ 二阶 $=$ Fisher、$2\sqrt P$ 等距嵌入 $S^{m-1}(2)$、$\alpha$-联络、三阶系数）；EH 的系数、规范群、耦合、味结构都是认定／拟合／反解。味结构 v1.0 被 $|V_{us}|$ 34σ 排除，v5.0 只是"关系层数值命中"。
+E:\LOGIC AI\_集成推导\推导记录1.md:10140: [Fock] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\nSU(5) / SO(10) 表示核算：5 口井 -> C^5 -> 外代数 Lambda*C^5 = C^32。\n只做标准表示论 + 显式 Clifford 构造，验证：\n  1) Lambda^k C^5 维数与 SU(5) 分解；\n  2) 费米子 Fock 空间上的 10 个 gamma 与 Cl(10)；\n  3) chirality gamma_F = (-1)^F，偶部 16；SO(10) 旋量 16+
+E:\LOGIC AI\_集成推导\推导记录1.md:10301: [Fock] "content": "# GUT 可行性表 v0.1 —— 信息约束动力学 × 大统一\n\n**日期**：2026-11-30\n**性质**：路线判定 + 候选构造，不是完成的理论。\n**契约**：GUT＋TOE 一起做；统一群让框架自己选；新结构允许，但逐条标 `[新增结构]` 并给自然性理由。\n**判词**：\n\n> 旧语言里 GUT 不可能；容器代数直接当 NCG 代数也不成立；但框架给出的两条线索——**$PU(5)=SU(5)/\\mathbb Z_5$** 与 **$\\Lambda^\\b
+E:\LOGIC AI\_集成推导\推导记录1.md:11046: [Fock] "new_string": "| **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\\mathbf{\\bar5}+\\mathbf{10}$（16 含 $\\nu_R$） | $(-1)^F$ 偶部 | **主推（需新扇区）** |",
+E:\LOGIC AI\_集成推导\推导记录1.md:11047: [Fock] "old_string": "| **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\\mathbf{\\bar5}+\\mathbf{10}$（16 含 $\\nu_R$） | $(-1)^F$ 偶部 | **主推** |"
+E:\LOGIC AI\_集成推导\推导记录1.md:11637: [Fock] 88: | **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\mathbf{\bar5}+\mathbf{10}$（16 含 $\nu_R$） | $(-1)^F$ 偶部 | **主推（需新扇区）** |
+E:\LOGIC AI\_集成推导\推导记录1.md:11656: [Fock] 107: - $\Lambda^\bullet$：**费米化** `[新增结构]`。自然性理由：井占据是"有/无占据"的自由度，费米子的反对称性（Pauli）给出外代数；5 个模的 Fock 空间正是 $\mathbb C^{32}$。
+E:\LOGIC AI\_集成推导\推导记录1.md:11768: [Fock] "new_string": "| **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\\mathbf{\\bar5}+\\mathbf{10}$（16 含 $\\nu_R$） | $(-1)^F$ 偶部 | **原生子群/一致性** |\n| **R2 SO(10)** | 同上 + Cl(10) 可显式造 | Clifford 代数 $\\mathrm{Cl}(10)\\cong M_{32}$ | $S
+E:\LOGIC AI\_集成推导\推导记录1.md:11769: [Fock] "old_string": "| **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\\mathbf{\\bar5}+\\mathbf{10}$（16 含 $\\nu_R$） | $(-1)^F$ 偶部 | **主推（需新扇区）** |\n| **R2 SO(10)** | 同上 + Cl(10) 可显式造 | Clifford 代数 $\\mathrm{Cl}(10)\\cong M_{32}$ | $S
+E:\LOGIC AI\_集成推导\推导记录1.md:12262: [Fock] 96: | **R1 SU(5)** | $A=M_5$ 给 $PU(5)$；5 口井给 $\mathbb C^5$ | 外代数/Fock 化 | $SU(5)$ | $\mathbf{\bar5}+\mathbf{10}$（16 含 $\nu_R$） | $(-1)^F$ 偶部 | **原生子群/一致性** |
+E:\LOGIC AI\_集成推导\推导记录1.md:12437: [Fock] "content": "# 信息约束动力学的大统一尝试：$\\mathbf{16}$ 场内容、3+2 破缺方向与九条 no-go\n\n**版本**：v1.0　**日期**：2026-11-30\n**性质**：尝试＋边界。正面结果与 no-go 同等重要；不声称\"完成大统一\"。\n**配套**：[GUT可行性表_v0.1.md](GUT可行性表_v0.1.md)（总表）、阶段 1–5 判定（[1](阶段1_三代来源_判定_v1.0.md)、[2](阶段2_SU5破缺势_判定_v1.0.md)、[3](阶段3_
+E:\LOGIC AI\_集成推导\推导记录1.md:13072: [三阶] Line 7: 本文从两条前提出发导出物理。前提一：信息守恒是最基本的守恒，信息是最基本的物理量——否则世界是数学；其数学形式是平稳性（公设），守恒的内容由守恒三恒等式在定理层给出（每步新信息都有精确归属、存量不变），并按账目读法理解（量子侧幺正严格成立，经典侧表观丢失的信息全部落在测量投影的间隙里）。前提二：未知信息仅由已知信息决定；其数学形式是条件独立 I(τ;K|p)=0，加上规范条件 (A)（发射单射性）即得 ε-机结构。第 3 节执行核心操作——逐结构分解：把守恒量、平稳边际与比较结构分解至每个结构，分解
+E:\LOGIC AI\_集成推导\推导记录1.md:13523: [三阶] Line 334: 整个推导链中真正的选择仅有三处：信息度量取 Shannon 熵（唯一性定理）；KL 散度的方向（零集要求、可加性与数据处理不等式选定，第 4.3 节）；$\sqrt{\mathrm{JS}}$ 的度量规范化（度量公理，第 4.3 节）。三处之中，KL 方向的选择包含第 4.3 节的零集要求与三条标准（可加性、数据处理不等式、三阶展开相容性——其中第三条为核心区分点），构成一个明确但非逻辑唯一的选择点。其余环节均为构造与定理。
+E:\LOGIC AI\_集成推导\推导记录1.md:13548: [三阶] Line 652: 系数的归一化起源：一阶归零与二阶相消均由概率归一化（$\sum P=\sum Q=1$）导致——$-\tfrac16$ 这一普适系数是归一化条件的推论。归一化条件是概率分布的定义性条件，并非公设 2 的推论；因此 $-\tfrac16$ 系数的普适性来自概率论本身，与第 3 节的守恒三恒等式（动力学的平稳性结论）相互独立。在参数族情形，$\sum\delta^3/P^2\to T_{ijk}d\theta^id\theta^jd\theta^k$——Amari–Chentsov 张量，即 Fis
+E:\LOGIC AI\_集成推导\推导记录1.md:14456: [三阶] - 语料：Chentsov 只辖二阶对称正定层，方向性住三阶奇次项；**手征无机制**；量子对齐 $\theta_c\le\theta_q$、倾斜 100% 住相干间隙；"一个 $Z_2$"空洞；需**第二副本**提供相对参照。
+E:\LOGIC AI\_集成推导\推导记录1.md:15249: [三阶] 结合点笔记：ΔS 与量子相对熵——投影丢掉的两项与三阶闭合检验.md                                                                                       17.5 2026/9/12 19:52:08
+E:\LOGIC AI\_集成推导\推导记录1.md:15259: [三阶] 阶结构与 n=4：二阶距离与三阶箭头（v1.0）.md                                                                                              12.3 2026/9/13 6:45:56
+E:\LOGIC AI\_集成推导\推导记录1.md:15275: [收缩] 相对输运方程：两系统倾斜收缩与方向性（v1.0）.md                                                                                               6.2 2026/9/12 21:22:08
+E:\LOGIC AI\_集成推导\推导记录1.md:15400: [三阶] Line 163: ### 4.2 三阶：Amari–Chentsov 张量与系数修正
+E:\LOGIC AI\_集成推导\推导记录1.md:15408: [三阶] Line 262: ### 5.4 三阶闭合
+E:\LOGIC AI\_集成推导\推导记录1.md:15516: [三阶] 69:   把 $\Delta S$ 的零集、三阶展开与 Amari–Chentsov 张量做实；代码数据上的实证也在其中。这是 $\Delta S$ 线的现行基石。
+E:\LOGIC AI\_集成推导\推导记录1.md:15835: [三阶] 367: | Directionality of Logic Sequences | 2026-10-07 | 基石（现行） | ΔS 的零集、三阶展开、实证 |
+E:\LOGIC AI\_集成推导\推导记录1.md:15961: [三阶] 462: 其中 $c^{(3)}$ 为基态三阶累积量（速度偏度）、$S$ 为复畸变张量。实现：位置矩阵元 $r^a_c=\langle a|\partial H|c\rangle/(\varepsilon_c-\varepsilon_a)$、协变导数经 U-重叠规范不变离散（**二阶**，简并排除）。结果：
+E:\LOGIC AI\_集成推导\推导记录1.md:16024: [三阶] 525: | V1 | 展开式三阶：$d^3\mathrm{KL}/dz^3$ = $-\tfrac13T$ 解析/数值一致；$C_{zzz}=2.267618$ = 经典逐位相等 | 精确 | third_order_closure.py |
+E:\LOGIC AI\_集成推导\推导记录1.md:16039: [三阶] 540: | $(p,\tau,P(\tau\mid p))$ | 结构–符号样本空间 | | $T_{ijk}$ | Amari–Chentsov 张量（三阶累积量）|
+E:\LOGIC AI\_集成推导\推导记录1.md:16107: [三阶] 27: §4  ΔS 的展开式（Fisher 度量 + Amari–Chentsov 三阶项，系数修正记录）
+E:\LOGIC AI\_集成推导\推导记录1.md:16108: [三阶] 28: §5  第一步：逻辑 ↔ 量子的结合点（投影、三重投影、三阶闭合）
+E:\LOGIC AI\_集成推导\推导记录1.md:16118: [三阶] 38: **记号约定（全文统一）**：$D_{\mathrm{KL}}(P\|Q)=\sum_i p_i\ln(p_i/q_i)$；$\mathrm{JS}(P,Q)=\tfrac12D(P\|\tfrac{P+Q}{2})+\tfrac12D(Q\|\tfrac{P+Q}{2})$；方向性主口径 $\Delta S = D_{\mathrm{KL}}(P_{\text{前}}\|P_{\text{后}})\ge0$（单 KL）；锚定 $A=1-\sqrt{\mathrm{JS}}/\ln2$；$\ln$ 为自然对
+E:\LOGIC AI\_集成推导\推导记录1.md:16133: [三阶] 53: 2. **逻辑 ↔ 量子结合点**（§5）：三个逻辑维度分别是量子信息三件套（von Neumann 熵、量子相对熵、量子 JS）在测量基上的投影；三阶项在对易扇区与量子侧精确归约；
+E:\LOGIC AI\_集成推导\推导记录1.md:16134: [三阶] 54: 3. **Chentsov 破坏**（§6）：方向性（三阶反对称张量 + 熵梯度方向）天然打破 Chentsov 唯一性覆盖的对称层，产生洛伦兹号差——不需要任何失形变换公设；
+E:\LOGIC AI\_集成推导\推导记录1.md:16166: [Fock] - 这正好补我们 P2/P5 的缺口：SU(5) 的 $\mathbf{16}$ 是 32 维 Fock 空间的偶部，多带简并的稳定子可能给规范群；
+E:\LOGIC AI\_集成推导\推导记录1.md:16199: [Fock] **B. cQAC 多带构造**：用 $Z=\nabla(g-iF)$ 把 SU(5) 的 $\mathbf{16}$ 写成多带量子几何，算非阿贝尔 Berry 曲率/复畸变张量 $S$ 与简并稳定子，看规范群是否自然出现。这直接打 P2/P5/P4 的缺口（群、手征、耦合的 $\alpha$-族）。第一步可做 toy（qubit/qutrit 的 cQAC 字典已有数值），再上 32 维 Fock 空间。
+E:\LOGIC AI\_集成推导\推导记录1.md:23129: [三阶] 75: **因果态注入点**：$c^{(3)}$（基态三阶累积量 = 速度分布的三阶累积量）正是经典 Amari–Chentsov 型对象——对易扇区字典 $C_{iii}=-2\mathrm{Re}Z_{i;ii}$ 保证它与我们的 $T_{ijk}$ 同源。链路"因果态 → $T_{ijk}$ → 累积量项 → 整流响应"的对易扇区已闭合；跨块几何项（S）是量子相干层的贡献，与我们的相位分量（$C_{xyz}\propto y$）同层。
+E:\LOGIC AI\_集成推导\推导记录1.md:23140: [三阶] 86: 4. **方向种子**：沿箭头 $u=-P(\ln P+H)$ 的 $T(u,u,u)=0.8729$——整流求和规则三阶累积量 $c^{(3)}$ 在对易扇区接收的经典种子就是它；非对易 S 扇区与它无固定比例（v0.2 已证）。
+E:\LOGIC AI\_集成推导\推导记录1.md:27037: [三阶] Line 83: | $\frac12d_F^2$ | **二次型**（度规，不是散度） | 二阶相同、**三阶即分岔** |
+E:\LOGIC AI\_集成推导\推导记录1.md:27079: [三阶] Line 83: | $\frac12d_F^2$ | **二次型**（度规，不是散度） | 二阶相同、**三阶即分岔** |
+E:\LOGIC AI\_集成推导\推导记录1.md:32325: [三次项] E 内容组完成（**关键修正：75 只有 1 个真单态；DT 质量机制在三次项层面不成立；内容计数的 24/2π 不稳健**）。**八个智能体全部完成。** 现在 Lead 整合 **论文 v1.1**。
+E:\LOGIC AI\_集成推导\推导记录1.md:32331: [三次项] "content": "# 信息约束动力学：当前结论与推导基础（v1.1）\n\n**日期**：2026-11-30　**性质**：阶段总结 + 后续推导基础（非最终论文）\n**过程**：多智能体推导（R 复查、F 审计、A 形式、B 统计、C-N 非阿贝尔、C-A 阿贝尔、D 引力、E 内容；Lead 整合）\n**基线**：v1.0（本会话）；本版并入 R 台账 v2、F 审计（19 pass/10 diff/0 error/4 待核）、A/B/C-N/C-A/D/E 交付\n**规则**：§2–§5 为已立
+E:\LOGIC AI\_集成推导\推导记录1.md:32428: [三次项] 2. **DT 质量机制**：5⊗50/50bar 无 1 的三次项缺口；
+E:\LOGIC AI\_集成推导\推导记录1.md:32678: [三次项] 1. C-N2（相干态非阿贝尔闭合）；2. DT 质量机制（三次项缺口）；3. 45_H 双态 $\Delta b$ 重算；4. $v$/内容计数口径统一；5. UV/IR 匹配（纤维 $g$ ↔ 有效 $\sigma$）；6. 实验（Hyper-K、味）；7. F 的 4 项待核（75 真单态数已定 1、A⑤ 系数定义、$m\ge d+1$、$H_0$ 口径）。
+E:\LOGIC AI\_集成推导\推导记录1.md:33246: [三阶] "message": "R 文献组关键修正（请纳入 M_Q_definition_v1.md）：\n① **归一化**：标准量子几何张量是 Q=g−(i/2)F（Provost–Vallée/Berry/Anandan–Aharonov；非阿贝尔=Wilczek–Zee）；Bradlyn arXiv:2608.06326 的 cQAC 是 Z=∇^(e)(g−iF)（三阶，e-连接）。内部 v1.1/Review 写的 Q=g−iF **可能差 2 倍**——统一作用量的相对归一化会被污染（直接影响线索 2 的 g
+E:\LOGIC AI\_集成推导\推导记录1.md:33261: [三阶] "message": "R 文献组关键线索（与 C-N2 直接相关）：\n① 归一化：标准量子几何张量 Q=g−(i/2)F（Provost–Vallée）；Bradlyn cQAC 的 Z=∇^(e)(g−iF)。内部“Q=g−iF”可能差 2 倍——请在你的 F_YM_Q_v1.md 核验归一化对 g²/曲率的影响。\n② **C-N2 的结构原因候选**：$J_\\rho=-i\\,\\mathrm{sgn}(p_m-p_n)$ 在简并处（$p_m=p_n$）退化（符号未定义）——这可能是相干态字典失效的结构
+E:\LOGIC AI\_集成推导\推导记录1.md:33281: [三阶] （Provost–Vallée/Berry/Anandan–Aharonov；非阿贝尔=Wilczek–Zeek）；Bradlyn arXiv:2608.06326 的 cQAC 是 $Z=\nabla^{(e)}(g-\mathrm iF)$（三阶，$e$-连接）。**内部 v1.1/Review 写的 $Q=g-\mathrm iF$ 可能差 2 倍**——统一作用量的相对归一化会被污染，直接影响线索 2（$g^2\cdot8\pi G$）。
+E:\LOGIC AI\_集成推导\推导记录1.md:39366: [三阶] 129: | $A$ | 与三阶张量对应 | 候选 |
+E:\LOGIC AI\_集成推导\推导记录1.md:46385: [收缩] # Conv1 返回：**账目 4→2——五项转换里只剩 1 条"刚化桥"，真缺口大幅收缩**
+E:\LOGIC AI\_集成推导\推导记录1.md:46421: [收缩] **当前**：只剩 Content/Audit 两个方向；Conv1 把转换关系从"缺 4 项"收缩到"1 刚化桥 + 1 外部核"。
+E:\LOGIC AI\_集成推导\推导记录1.md:49102: [三阶] > 在论文正文中，严格证明你确实能推出来的部分（如非阿贝尔群的基础代数结构、QGT 与三阶张量的关系）。
+E:\LOGIC AI\_集成推导\推导记录1.md:51460: [三阶] > [X,Y] 自然收敛为一个非零的规范场强，而三阶及以上高阶项（如果你能证明它们属于“坏图”）的贡献趋于零，从而保证李代数的严格闭合。
+E:\LOGIC AI\_集成推导\推导记录1.md:54946: [三阶] **$\kappa_3$ 的符号随标签翻转**——**不是物理不变量**（三阶矩的符号依赖"井怎么编号"）。
+E:\LOGIC AI\_集成推导\推导记录1.md:54954: [三阶] \Rightarrow\ \textbf{可行域内的 }\kappa_n\ \text{仍不是独立物理量}——\text{（三阶）符号是标签伪影；}\\
+E:\LOGIC AI\_集成推导\整合_PaperA_PaperB_结果_v1.0.md:116: [Fock] - **Fock 与 H1 不同源且数值互斥**：$\Lambda^\bullet\mathbb C^5=(\mathbb C^2)^{\otimes5}$ 给出 **5 模 bit 级**因子化（容器 A 的图正是 5-立方型）；而**标度必须用边级**——若取 $k=5$，$D\le\frac\pi2\sqrt5=3.512<D_A=7.2538$ ⇒ 标度链崩溃。**Fock 乘积恰是被 $D_A$ 排除的那一个。**
+E:\LOGIC AI\_集成推导\整合_PaperA_PaperB_结果_v1.0.md:221: [Fock] | **M4 规范+NA** | 标度只吃 $\|f\|$、丢掉 $\mathrm{sgn}\chi$（奇部）⇒ 给不出联络/耦合/群；Fock 与 H1 互斥 |
+E:\LOGIC AI\_集成推导\无Higgs与rho_符合数据吗_v1.0.md:49: [Higgs 模] **若 $\hat w$ 严格静态（由固定的 $H,F$ 定），则无传播的 Higgs 模 ⟹ 与 2012 年的发现冲突。**
+E:\LOGIC AI\_集成推导\无Higgs与rho_符合数据吗_v1.0.md:141: [Higgs 模] > **① $H,F$ 不能是固定的**——否则没有传播的 Higgs 模，与发现冲突。**所以框架被迫接受"$H,F$ 是动力学的"，而 Higgs 的质量就来自景观曲率。**
+E:\LOGIC AI\_集成推导\更正_平稳态几何学是错的_v1.0.md:96: [三点] | $\kappa_\lambda=1$（三点自耦合） | **最小势形** | **假设**；但是**活预言**（待 HL-LHC） |
+E:\LOGIC AI\_集成推导\有条件形成_v4.0_物理内容增补.md:59: [三点] 三点必须说清：
+E:\LOGIC AI\_集成推导\核b_BS是否也给BKM_v1.0.md:67: [三阶] 3. 已知治理 Umegaki 的是 $k_{\rm BKM}$；**若 BS 也由 $k_{\rm BKM}$ 治理，则 (1.1) 会迫使两者二阶相同，从而"严格更大"只可能来自三阶以上**——但这与"BS 在交换情形等于 Umegaki、非交换严格大"的**逐点**性质不相容（交换元 $\delta$ 可以任意小且非交换，差值若三阶则可在 $\|\delta\|\to0$ 时被二阶项淹没，无法保持逐点更大）。
+E:\LOGIC AI\_集成推导\核对_非阿贝尔QGT前提_v1.0.md:110: [收缩] | **2** | **C-N2 的正确表述**：$C_{iii}=-2\mathrm{Re}Z_{iii}$ 是**经典/对角态**的字典；一般态应用 $Z$ 本身，不用收缩 | 修字典，不修 $\nabla^{(e)}$ |
+E:\LOGIC AI\_集成推导\短文甲_通道层非阿贝尔_v1.0.md:358: [Higgs 模] **这一条不需要 Higgs 是动力学的**——只要 VEV 存在（`破缺是Higgs吗` §3.1）。**代价是：没有传播的 Higgs 模，除非 $H,F$ 本身有涨落。**
+E:\LOGIC AI\_集成推导\破缺是Higgs吗_v1.0.md:3: [Higgs 模] > ① **“无 Higgs 粒子”** —— Higgs 已于 **2012-07-04** 由 ATLAS＋CMS 在 **$125$–$126$ GeV、$5\sigma$** 发现。**否证。** 后果：框架**被迫接受 $H,F$ 有涨落**（否则无传播 Higgs 模）；而 Higgs 质量来自景观曲率。
+E:\LOGIC AI\_集成推导\结果_T代数与MC联络_v1.0.md:5: [三点] **脚本**：`执行_T代数与MC联络.py`（已修正）、`核对_T代数三点.py`。
+E:\LOGIC AI\_集成推导\融入_三特征到m5_两个投影_v1.0.md:116: [Fock] | $\Lambda^\bullet\mathbb C^5=16+16$ | 复投影的 Fock 空间 |
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:110: [Fock] **自然性理由**：井占据是"有/无占据"的自由度；费米子的反对称性（Pauli）给出外代数；5 个模的 Fock 空间正是 32 维。
+E:\LOGIC AI\_集成推导\论文_信息约束动力学_当前结论_v1.1.md:15: [三次项] 2. **结构层**：$\mathbf{16}$、5/3/48、$\mathbf{24}$、$\mathbf{50}$（无单态=伴侣）、$\mathbf{75}$（**1 个真 SM 单态**，非 5）、$\mathbf{45}_H$ 味接缝（条件）；DT 的**质量机制在三次项层面未闭合**（5⊗50/50bar 无单态）。
+E:\LOGIC AI\_集成推导\论文_信息约束动力学_当前结论_v1.1.md:82: [三次项] | DT 质量机制 | 50⊗50bar=1+24+75（质量来自 ⟨24⟩、⟨75⟩）；**但 5⊗50/50bar 无 1** ⇒ "三重态经 ⟨75⟩ 配对"在三次项不成立 → **质量机制待补 [开]** | `[条件]`（R #3 再降） |
+E:\LOGIC AI\_集成推导\论文_信息约束动力学_当前结论_v1.1.md:202: [三次项] 2. **DT 质量机制**：5⊗50/50bar 无 1 的三次项缺口（需 75/24 的混合或高次项）；
+E:\LOGIC AI\_集成推导\论文_长版_v2.1.md:935: [三点] 圈积路线避开了这三点：它不需要简并（只用"通道＋置换"），不需要本征基（$A$ 直接由 $f$ 聚合），因此对 $x$ 依赖稳定。`[导出]`
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:10: [收缩] > - **R3（C-N2 = 标量收缩的适用域）——正确**：矩阵有信息（$10^{-15}$）；**标量收缩**（cQAC 迹公式 / 单态 $Q$）只对经典/对角态通用（对角 err $1.2\times10^{-9}$，相干 err $1.6\times10^{5}$）。
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:14: [收缩] > $$\boxed{\text{矩阵层闭合（含对易子 }47.3\%\text{）；标量收缩只对经典/对角态通用；相干态须用不收缩的 }Z\text{ 或矩阵}}$$
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:70: [收缩] \quad ②\ \text{失败的是}\ \textbf{标量收缩字典}\ C_{iii}=-2\mathrm{Re}Z_{iii}\ \text{（只对经典/对角态通用）};\\
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:71: [收缩] \quad ③\ \text{一般态应用}\ Z\ \text{本身，不用收缩字典};\\
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:85: [收缩] | **E-2** | "C-N2 = $\nabla^{(e)}$ 缺失" | C-N、R5、多份文档 | **改为**："C-N2 = 收缩字典只对经典态通用；$Z$ 本身良定义" |
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:101: [收缩] | **C-N2** | 收缩字典的适用域 | **`[已重述]`**（字典问题） | C-N + 本轮 |
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:116: [收缩] | C-N2 = 缺 $\nabla^{(e)}$ | C-N2 = **收缩字典**只对经典态通用 |
+E:\LOGIC AI\_集成推导\论文修订_非阿贝尔曲率_v1.0.md:126: [收缩] | 1 | **收缩字典 $C_{iii}$ 的一般态版本** | 技术（可选：直接用 $Z$ 即可） |
+E:\LOGIC AI\_集成推导\论文草稿_v1.0.md:382: [三阶] \boxed{\ \cos\propto t\qquad\textbf{一阶混合（不是二阶，也不是三阶）}.\ }
+E:\LOGIC AI\_集成推导\论文草稿_v1.0.md:386: [三阶] > **作者最初手推为三阶，数值改为一阶。**（第 12 章第 3 条。）
+E:\LOGIC AI\_集成推导\论文草稿_v1.1.md:440: [三阶] \boxed{\ \cos\propto t\qquad\textbf{一阶混合（不是二阶，也不是三阶）}.\ }
+E:\LOGIC AI\_集成推导\论文草稿_v1.1.md:444: [三阶] > **作者最初手推为三阶，数值改为一阶。**（第 12 章第 3 条。）
+E:\LOGIC AI\_集成推导\论文草稿_提纲_v1.0.md:87: [三阶] | 6.4.2 | **阶数：$\cos\propto t$（一阶）**——而作者初推为三阶，数值改正 | **诚实记录** |
+E:\LOGIC AI\_集成推导\链路v3.2复审_新推导计划_v1.0.md:78: [三阶] ## §3 新推导计划（三阶段）
+E:\LOGIC AI\_集成推导\链路v3.2复审_新推导计划_v1.0.md:123: [三阶] **⇒ 共 8 个智能体，三阶段串行（阶段内并行）。**
+E:\LOGIC AI\_集成推导\信息约束动力学\A类错误清单与修补方案_v1.0.md:298: [三阶] ### 第三阶段：修其余 A 类（A1、A5–A13）
+E:\LOGIC AI\_集成推导\信息约束动力学\C1C2C4C5C7执行报告_v1.0.md:33: [Fock] **⇒ $t\to\infty$ 极限 = 1：基态简并度 1（$k=0$ 的 Fock 真空），无费米子配对简并。**
+E:\LOGIC AI\_集成推导\信息约束动力学\C1C2C4C5C7执行报告_v1.0.md:59: [三阶] | $\nabla^{(e)}$ | **仍未构造**——它属于三阶协变对象，不是矩阵层恒等式能解决的 |
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:89: [内涨落] **⇒ order-one 在这里不构成额外约束**；它的约束力将出现在**内涨落**（汤川）阶段——这正是 CC 用它定 Higgs 结构的地方。
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:108: [内涨落] **⇒ D 路线未死，且前进了一步**：自由 $D_F$ 存在（Majorana 扇区），三公理全部满足，KO-dim 6 的符号组已建立。缺的是**内涨落（汤川）与 $A_F$ 的完整表示**——这是下一步的硬骨头，而不是"先算 $Y$ 的嵌入"。
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:117: [内涨落] | 2 | **内涨落**：$D=A+JAJ^*$ 的构造——汤川来自涨落；需要 $A_F=\mathbb C\oplus\mathbb H\oplus M_3$ 在 96 维空间上的**完整表示** | 这是 $A$ 未完成的部分 |
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:132: [内涨落] \textbf{缺}：\text{内涨落与 }A_F\text{ 的完整表示——汤川从这里来，不是从 }D_F\text{ 直接来};\\
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:133: [内涨落] \textbf{⇒ 下一步}：\text{构造 }A_F=\mathbb C\oplus\mathbb H\oplus M_3\text{ 在 96 维空间上的表示，做内涨落的 order-one——这是 }D\text{ 路线的新硬骨头}.
+E:\LOGIC AI\_集成推导\信息约束动力学\D白纸评审_执行报告_v1.0.md:141: [内涨落] **Majorana 扇区不是物理的自由 $D_F$。** 原因：$\nu_R$ 与 $\nu_R^c$ 在色、弱、超荷下都是单态，故 $[D_F,a]=0$ 对一切 $a\in A_F$ 成立；于是内涨落 $A=\sum a_i[D,b_i]=0$——**没有规范场，没有 Higgs**。Majorana 扇区"满足三公理"是空胜利（它满足是因为与一切对易）。
+E:\LOGIC AI\_集成推导\信息约束动力学\D路线执行续_关键纠正_v1.0.md:5: [内涨落] **结论**：**Majorana 扇区不是物理的自由 $D_F$——它与整个 $A_F$ 对易，因此内涨落为零、不给规范场。CC 的自由 $D_F$ 必须包含汤川。所以 D 路线的下一步不是"补一点"，而是构造 $A_F$ 的完整表示 + 汤川 $D_F$ + 检验 order-one——这是月级的研究任务，不是本文档能一次完成的。**
+E:\LOGIC AI\_集成推导\信息约束动力学\D路线执行续_关键纠正_v1.0.md:36: [内涨落] NCG 的内涨落为 $D\mapsto D+A+JAJ^*$，$A=\sum_i a_i[D,b_i]$。若 $[D_F,a]=0$，则：
+E:\LOGIC AI\_集成推导\信息约束动力学\D路线执行续_关键纠正_v1.0.md:93: [内涨落] \textbf{关键纠正}：\text{Majorana 扇区与 }A_F\text{ 对易 ⇒ 内涨落为零 ⇒ 不是物理的 }D_F;\\
+E:\LOGIC AI\_集成推导\信息约束动力学\H4复算报告_v1.0.md:15: [Fock] | $\gamma$ | $(-1)^k$（Fock 宇称） |
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG三窗口合一_核对_v1.0.md:18: [内涨落] | 6 | 规范场是 Dirac 算子的内涨落 $D\mapsto D+A+JAJ^{-1}$ | **对**：NCG 的标准构造 |
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG三窗口合一_核对_v1.0.md:49: [内涨落] | 恰当部（梯度型） | 标量/Higgs 型（内涨落的标量部分） |
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG三窗口合一_核对_v1.0.md:50: [内涨落] | 调和部（回路型） | 规范型（内涨落的矢量部分） |
+E:\LOGIC AI\_集成推导\信息约束动力学\O3执行报告_v1.0.md:30: [三点] **⇒ 确认三点：**
+E:\LOGIC AI\_集成推导\信息约束动力学\TOE路线评估_v1.0.md:96: [内涨落] **为什么它还能顺带接上两支**：在 NCG 里，规范场是 Dirac 算子的**内涨落** $D\mapsto D+A+JAJ^{-1}$；而现稿的"恰当部/调和部"分解，概念上正是"背景 $D$ / 涨落 $A$"的分解（恰当部 = 纯规范/可积，调和部 = 不可积的物理和乐）。**现稿的核心组织原则与谱作用量能工作的原则是同一个，只是现稿把它实现成图上 1-形式的分解，而不是 Dirac 算子的分解。**
+E:\LOGIC AI\_集成推导\信息约束动力学\TOE问题清单与剩余机会_v1.0.md:29: [Fock] | 内容（5）↔ GUT 能标 | **焊上**（$Q_5$：$E=5\cdot2^4=80$） | 深化：$Q_5$ 的拉普拉斯谱 = $2k$，重数恰为 $1,5,10,10,5,1=\dim\Lambda^k\mathbb C^5$——**内容结构正是 Fock 翻转图的谱分解**（半天可写） |
+E:\LOGIC AI\_集成推导\信息约束动力学\√2约定修正报告_v1.0.md:57: [Fock] - 容器 B 的 $1152=32\times36$，其中 $32=2^5$（Fock 维）**有结构来源**；
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:4: [Fock] **依据**：v7.0 最新版（101,097 字符）的以下结构：$Q_5$ 的 Fock 图与谱（§7.1a）、QGT 与 Berry 联络（§4.8、§6.5.4）、MSR 核焊接 $K(0)=Q$（§6.5.5）、24 势（§5.5.3）、$5=3+2$ 与 $\Lambda^\bullet\mathbb C^5$（§5.5.3）、非绝热边界（§6.5.5）。
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:5: [Fock] **结论**：**三处真空白在最新论文中各有一组新线索——费米子动力学：Fock/Clifford 算子 + Berry 联络 + 焊接；$A_F$：$3+2+1$ 块维数 + 13 维 $u(3)\oplus u(2)$ + 只规范化 $Y$；分块对角：核的非绝热 $(\nu,k)$ 展开。每组线索都给出一个具体、可判定的下一步。**
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:15: [Fock] | Fock 图与算子 | $Q_5$：顶点 $=2^5=\\Lambda^\\bullet\\mathbb C^5$；翻转一个模的边；邻接 $A=\\sum_i\\gamma_i$（$\\gamma_i=a_i+a_i^{\\dagger}$ 是 $\\mathrm{Cl}(10)$ 的生成元）；拉普拉斯 $L=5I-A$；谱 $\\{2k\\}$、重数 $\\binom{5}{k}$ | §7.1a |
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:23: [Fock] **费米子动力学 = Fock 空间上的 Dirac 型算子，耦合到 Berry 联络。**
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:118: [Fock] | 1 | 费米子动力学 | Fock/Clifford 算子 + Berry 联络 + 焊接 | 1–2 周 | 低–中 |
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:130: [Fock] \\qquad\\text{① 费米子动力学：}Q_5\\text{ 的 Fock/Clifford 算子（}\\gamma_i=a_i+a_i^{\\dagger}\text{）+ Berry 联络 + }K(0)=Q;\\
+E:\LOGIC AI\_集成推导\信息约束动力学\三项执行报告_v1.0.md:28: [Fock] "内容 $\to$ 容器"不只是边数（$E=80=5\cdot2^4$）上的对应，也是**谱结构**上的对应：内容空间的 $\Lambda^k$ 分级就是 Fock 翻转图的谱分解。
+E:\LOGIC AI\_集成推导\信息约束动力学\三项执行报告_v1.0.md:61: [Fock] - $32=2^5$ = Fock 维（**有结构来源**）；
+E:\LOGIC AI\_集成推导\信息约束动力学\三项执行报告_v1.0.md:79: [Fock] | EW | 2304 | 部分：$32$ 有（Fock），$36$ 无 |
+E:\LOGIC AI\_集成推导\信息约束动力学\下一步_方案v3.0.md:53: [三阶] | $\nabla^{(e)}$ | 三阶协变对象，缺构造 |
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_完整正文_v2.0.md:284: [三点] ### 2.10.6 需要说明的三点
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v3.0.md:378: [三点] ### 2.10.6 需要说明的三点
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v4.0.md:291: [三点] ### 2.10.6 需要说明的三点
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v6.0.md:436: [三点] 需要说明三点。第一，结论 (2.12) 是条件性结论，其条件包括两个原语、一个刻度、有限因子条件、微观平稳性与驱动条件。第二，四项性质的推导是独立的，结论是它们的合取。第三，有限因子条件是唯一的额外结构条件。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:438: [三点] 需要说明三点。第一，结论 (2.12) 是条件性结论，其条件包括两个原语、一个刻度、有限因子条件、微观平稳性与驱动条件。第二，四项性质的推导是独立的，结论是它们的合取。第三，有限因子条件是唯一的额外结构条件。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:1698: [三点] 三点边界。 第一，把"味结构的关系层"识别为"味机商链"是对象识别（条件），不是定理。第二，计数给出角的个数，不给出角的数值——三边的强度是输入，本文不导出 CKM/PMNS 的具体值。第三，计数不是动力学陈述：它说的是"有多少个独立模与回路"，不是"哪个符号图案可接受"；因此关于动力学对应的负结果（T2 型检验）不触及这一计数。此外，图论的回路秩与 Myhill–Nerode 类数是两套计数，不得互证：十二态容器图有 $E=38$ 条边、$V=12$ 个顶点，回路秩 $c=E-V+1=27$，而因果态数是 $5$
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:1887: [三点] 语料补充三点：$d\ge5$ 时 Gauss–Bonnet 项动力学化，唯一性失效；模型的 $c_4/c_2^2=0.21$ 说明二阶截断本身只是近似；这四条都不是 L0–L2 的输出。因此 EH+Λ 的语料判词是 `[定理·引用·条件]`。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2202: [Fock] 这一对应可以写到算子层，但要避免一个常见的过度陈述。在 $\Lambda^\bullet\mathbb C^5$ 上，费米数算子 $N=\sum_i a_i^{\dagger}a_i$ 的本征值正是 $k$、重数 $\binom{5}{k}$，故 $2N$ 的谱与 $L_{Q_5}$ 相同。然而 $L_{Q_5}\ne2N$ 作为算符：$L_{Q_5}=5I-A$ 是翻转算符的和（非对角），$N$ 是对角的，两者不对易（数值：$\lVert[L,N]\rVert\approx12.6$）。因此准确的陈述是：$L_{
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2204: [Fock] 弱电容器（$36\times32$ 环面）的 $1152=32\times36$ 中，$32=2^5$ 是 Fock 维（结构），$36$ 是环面的另一维。$36=1152/32=3\cdot16\cdot24/32=3\cdot12$，即"代数数 $\times$ 规范群维数"；但这一读法与 $36=4\times9$（时空维 $\times\dim u(3)$）、$36=6^2$ 无法区分——因此 $36$ 仍记为输入，只有 $32$ 这一因子有结构来源。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2451: [三点] 本文与信息几何的差别有三点。第一，本文的度规不是从概率分布族任意取的，而是由景观（驱动的恰当部分）诱导的指数族给出，因此度规与动力学（主方程）绑定。第二，本文在度规之外还有四个逐边泛函与四项链（定理 3.1），这些是信息几何中没有的对象。第三，本文把 Fisher 度规放到"目标空间" $\eta=\delta-2nn^{\mathsf T}$ 下拉回，得到洛伦兹号差（定理 4.1）；标准信息几何只讨论正定号差。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2508: [内涨落] 第一，"满足公理但什么都不产生"。在谱三元组的检验中，若取 Majorana 扇区作为自由 Dirac 算子，三条公理全部满足——但这是因为 Majorana 双线性与整个 $A_F$ 对易，内涨落恒为零，不产生规范场与 Higgs。公理满足不蕴含物理内容。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0_truncated.md:440: [三点] 需要说明三点。第一，结论 (2.12) 是条件性结论，其条件包括两个原语、一个刻度、有限因子条件、微观平稳性与驱动条件。第二，四项性质的推导是独立的，结论是它们的合取。第三，有限因子条件是唯一的额外结构条件。
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0_truncated.md:1202: [三点] 三点观察：可逆（$A=1$）时曲率为数值零；非可逆（$A<1$）时曲率随不可逆度增长；且 $\lVert F\rVert=\lVert[A,A]\rVert$ 精确（曲率的阿贝尔部分恒为零，全部曲率来自对易子）。这就是"非阿贝尔"的精确含义。
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:5: [Fock] **结果**：**① 通过（真发现）：容器 A = $Q_5$，32 = Fock 维、80 = 超立方边数、度 5 = 翻转一个模——GUT 的 $E$ 由内容结构导出。② 不成立（约定问题）：12 态容器在一致约定下 $E=38\to8.8\times10^{16}$ GeV（偏离 8.8 倍）；只有把有向边双算成 $E=76$ 才得 $1.1\times10^{16}$——与 $Q_5$ 的 $E=80$（无向）不一致。③ 部分：1152 = 32×36 的 32 = Fock 维是结构因子，36 无来源。④
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:36: [Fock] - **三窗口里的"内容（5）"与"能标（$E$）"第一次被同一个对象连接**：5 模的 Fock 空间。
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:72: [Fock] | 32 | $=2^5$ = Fock 维 | **有**（$\Lambda^\bullet\mathbb C^5$） |
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:75: [Fock] **⇒ EW 的 $E=2304=2\times1152=2\times32\times36$ 含一个 $32$ 因子（Fock 维），但 $36$ 仍无来源。** 所以"EW 的 $E$ 由内容导出"只对了一半。
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:95: [Fock] | ③ 1152 = 32×36 | 部分 | 32 = Fock 维是结构因子；36 无来源 |
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:98: [Fock] **⇒ "内容 → 容器"的真正产出只有一条：GUT 能标的 $E=80$ 是 5 模 Fock 空间（$Q_5$）的边数——这是三窗口的"内容"与"能标"第一次被同一对象连接。** 弱电侧的 $E=2304$ 仍依赖 1152 态容器（32 因子有来源，36 无来源），因此"两能标都由内容导出"只对 GUT 一半成立。
+E:\LOGIC AI\_集成推导\信息约束动力学\内容到容器_执行结果_v1.0.md:110: [Fock] \textbf{检验③（部分）}：1152=32\times36\text{ 的 }32=\text{Fock 维是结构因子；}36=6^2\text{ 无来源};\\
+E:\LOGIC AI\_集成推导\信息约束动力学\剩余问题总表_v1.0_20261205.md:43: [三阶] | 6 | **$\nabla^{(e)}$（非阿贝尔 cQAC 协变导数）** | 未构造；矩阵层 $F=-2\mathrm{Im}\,Q$ 已精确（$10^{-15}$），三阶协变对象仍缺 |
+E:\LOGIC AI\_集成推导\信息约束动力学\动力学通俗解读_v1.0.md:72: [收缩] 这个张力由地毯小尺度振动的统计性质决定。算出来的符号目前是负的（收缩），与观测的正值（膨胀）相反。这是本框架目前最大的未解问题之一。
+E:\LOGIC AI\_集成推导\信息约束动力学\动力学通俗解读_v1.0.md:91: [三点] 通俗解读必然省略细节。以下三点需要注意。
+E:\LOGIC AI\_集成推导\信息约束动力学\定稿报告_v7.0_v1.0.md:100: [Fock] 1. **$Q_5$ 真发现**：GUT 能标的 $E=80$ 是 $\Lambda^\bullet\mathbb C^5$ 的 Fock 翻转图边数 $5\cdot2^4$——三窗口的"内容"与"能标"第一次被同一对象连接；
+E:\LOGIC AI\_集成推导\信息约束动力学\正文_第二章_叙述体_v3.0.md:232: [三点] 需要说明三点。第一，结论 (2.12) 是条件性结论，其条件包括两个原语、一个刻度、有限因子条件、微观平稳性与驱动条件。第二，四项性质的推导是独立的，结论是它们的合取。第三，有限因子条件是唯一的额外结构条件。
+E:\LOGIC AI\_集成推导\信息约束动力学\正文第2章末节_四性质合成_v1.0.md:105: [三点] ### 2.10.6 需要说明的三点
+E:\LOGIC AI\_集成推导\信息约束动力学\论文线索清单_v2.0.md:44: [Fock] - **问题**：相似变换 $S$（$L=S(2N)S^{-1}$）未计算；若 $S$ 与 Fisher 度规/Fock 基的 Gram 矩阵有关，则"容器 = Fock"可从谱升级为算子级。
+E:\LOGIC AI\_集成推导\信息约束动力学\论文线索清单_v2.0.md:45: [Fock] - **第一步**：数值求 $S$（谱分解）；检查 $S$ 是否（比例于）Fock 基的 Gram 矩阵。
+E:\LOGIC AI\_集成推导\信息约束动力学\费米子D_白纸问题清单_v1.0.md:33: [Fock] | 手征对应 $32=16\oplus\overline{16}$（Fock 宇称 $(-1)^N$） | ✓ |
+E:\LOGIC AI\_集成推导\信息约束动力学\验证补做结果_v1.0.md:96: [三点] | §4.8.2 定理 4.6 | 加"$m\ge5$"或"驱动足够强"的限定；第三点"$\lVert F\rVert=\lVert[A,A]\rVert$ 精确"应删或改为"数值上以对易子项为主" |
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:20: [三次项] E:\LOGIC AI\_集成推导\B_entry_structure_v1.md:55: [doublet] | 13 | DT（doublet–triplet） | 无（要求 $m_D\ll m_T$，否则质子衰变/微调） | 无（微调量 $10^{-14}$ 是问题本身） | `[开]`（**R11"条件成立" vs E_content"三次项不成立"矛盾**） | 弱：missing partner/sliding singlet/… | 中：标准问题＋标准解，但本框架解未闭合 | [弱] |
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:45: [三次项] E:\LOGIC AI\_集成推导\E_content_v1.md:21: [三重态] \qquad\textbf{但 }5\otimes\bar{50}\ \text{无 }1/24,\ 5\otimes 50\ \text{无 }1\Rightarrow\text{\textbf{DT 三重态质量通道在三次项+单态 VEV 下不成立 [开]}}\\
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:50: [收缩] E:\LOGIC AI\_集成推导\E_content_v1.md:87: [三重态] - **三重态获得大质量 ✗（新发现）**：R11 骨架的超势项 $\bar H(5)\Sigma(75)\bar\theta$ / $H\Sigma\theta$ 里，$\langle\Sigma\rangle$ 只有单态分量；单态收缩要求 $5\otimes\overline{50}\supset 1$（或 $5\otimes 50\supset 1$），而实际是 $5\otimes\over
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:69: [三次项] E:\LOGIC AI\_集成推导\E_entry_tension_v1.md:110: [三重态] - **内容**：DT 标准解 = missing partner（$75$ 破缺 + $50/\bar{50}$ 伴侣）；但 $5\otimes\bar{50}$ **无 1** ⟹ 三重态经 $\langle75\rangle$ 配对在三次项不成立，质量机制 **[开]**（[论文 v2.0 §5](论文_统一信息几何_v2.0.md)、[R11](R11_75加50DT内容_结果_v1.0.
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:315: [三次项] E:\LOGIC AI\_集成推导\V43_digest_part3.md:132: [双态] - `[修正]` **E 内容**：75 只有 **1 个真 SM 单态**（"5"是零权重态数）；**DT 质量机制在三次项层面不成立**（5⊗50/5̄0 无单态）；**内容计数 24/(2π) 不稳健**（M_GUT 口径 1.72/2.7/7.75e15 不一）；45_H 双态 Δb 需并入重算。L32325、32381–32403
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:899: [三次项] E:\LOGIC AI\_集成推导\推导记录1.md:32678: [双态] 1. C-N2（相干态非阿贝尔闭合）；2. DT 质量机制（三次项缺口）；3. 45_H 双态 $\Delta b$ 重算；4. $v$/内容计数口径统一；5. UV/IR 匹配（纤维 $g$ ↔ 有效 $\sigma$）；6. 实验（Hyper-K、味）；7. F 的 4 项待核（75 真单态数已定 1、A⑤ 系数定义、$m\ge d+1$、$H_0$ 口径）。
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1023: [三次项] E:\LOGIC AI\_集成推导\论文_信息约束动力学_当前结论_v1.1.md:82: [三重态] | DT 质量机制 | 50⊗50bar=1+24+75（质量来自 ⟨24⟩、⟨75⟩）；**但 5⊗50/50bar 无 1** ⇒ "三重态经 ⟨75⟩ 配对"在三次项不成立 → **质量机制待补 [开]** | `[条件]`（R #3 再降） |
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1093: [Fock] E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:4: [3+2] **依据**：v7.0 最新版（101,097 字符）的以下结构：$Q_5$ 的 Fock 图与谱（§7.1a）、QGT 与 Berry 联络（§4.8、§6.5.4）、MSR 核焊接 $K(0)=Q$（§6.5.5）、24 势（§5.5.3）、$5=3+2$ 与 $\Lambda^\bullet\mathbb C^5$（§5.5.3）、非绝热边界（§6.5.5）。
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1094: [Fock] E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_新线索_v1.0.md:5: [3+2] **结论**：**三处真空白在最新论文中各有一组新线索——费米子动力学：Fock/Clifford 算子 + Berry 联络 + 焊接；$A_F$：$3+2+1$ 块维数 + 13 维 $u(3)\oplus u(2)$ + 只规范化 $Y$；分块对角：核的非绝热 $(\nu,k)$ 展开。每组线索都给出一个具体、可判定的下一步。**
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1190: [内涨落] E:\LOGIC AI\_集成推导\信息约束动力学\ICD\session_transcript.txt:33448: [2+3] [tool-call present] {"files": [{"description": "D 路线执行（续）：关键纠正——Majorana 扇区与整个 A_F 对易，内涨落为零，不给规范场与 Higgs，因此不是物理的自由 D_F；CC 的自由 D_F 必须包含汤川；A_F 表示的准备工作已验证（16 = 1+3̄+6+1+2+3̄ 的 SM 分解），下一步是 A_F 在 96 
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1240: [Fock] E:\LOGIC AI\_集成推导\信息约束动力学\ICD\session_transcript.txt:36643: [3+2] [tool-call write] {"content": "# 三处真空白：从最新论文中找线索\n\n**日期**：2026-12-05\n**依据**：v7.0 最新版（101,097 字符）的以下结构：$Q_5$ 的 Fock 图与谱（§7.1a）、QGT 与 Berry 联络（§4.8、§6.5.4）、MSR 核焊接 $K(0)=Q$（§6.5.5）、24 势（§5.5.3）、
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1241: [Fock] E:\LOGIC AI\_集成推导\信息约束动力学\ICD\session_transcript.txt:36645: [3+2] [tool-call present] {"files": [{"description": "三处真空白·新线索清单：从最新论文（101,097 字符）中提取的线索——① 费米子动力学：Q₅ 的 Fock/Clifford 算子（γᵢ=aᵢ+aᵢ†）+ Berry 联络 + K(0)=Q ⇒ 候选 Dirac 型算子 D=Σγᵢ(∂ᵢ+Aᵢ)；② A_F：3+2+1 块维数齐了（24
+E:\LOGIC AI\_集成推导\信息约束动力学\ICD\corpus_dt_search.txt:1246: [Fock] E:\LOGIC AI\_集成推导\信息约束动力学\ICD\session_transcript.txt:36714: [3+2] > **您的直觉对：三处真空白在最新论文里都留有结构依据——费米子动力学有 Fock/Clifford 算子 + Berry 联络 + 焊接三件套；$A_F$ 有 $3+2+1$ 块维数齐备（缺代数直和的写出）；分块对角有核的非绝热展开这条现成路径。最优先是 $A_F$（1 周，概率中）。**
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:438: [三点] 需要说明三点。第一，结论 (2.12) 是条件性结论，其条件包括两个原语、一个刻度、有限因子条件、微观平稳性与驱动条件。第二，四项性质的推导是独立的，结论是它们的合取。第三，有限因子条件是唯一的额外结构条件。
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:1698: [三点] 三点边界。 第一，把"味结构的关系层"识别为"味机商链"是对象识别（条件），不是定理。第二，计数给出角的个数，不给出角的数值——三边的强度是输入，本文不导出 CKM/PMNS 的具体值。第三，计数不是动力学陈述：它说的是"有多少个独立模与回路"，不是"哪个符号图案可接受"；因此关于动力学对应的负结果（T2 型检验）不触及这一计数。此外，图论的回路秩与 Myhill–Nerode 类数是两套计数，不得互证：十二态容器图有 $E=38$ 条边、$V=12$ 个顶点，回路秩 $c=E-V+1=27$，而因果态数是 $5$
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:1887: [三点] 语料补充三点：$d\ge5$ 时 Gauss–Bonnet 项动力学化，唯一性失效；模型的 $c_4/c_2^2=0.21$ 说明二阶截断本身只是近似；这四条都不是 L0–L2 的输出。因此 EH+Λ 的语料判词是 `[定理·引用·条件]`。
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:2202: [Fock] 这一对应可以写到算子层，但要避免一个常见的过度陈述。在 $\Lambda^\bullet\mathbb C^5$ 上，费米数算子 $N=\sum_i a_i^{\dagger}a_i$ 的本征值正是 $k$、重数 $\binom{5}{k}$，故 $2N$ 的谱与 $L_{Q_5}$ 相同。然而 $L_{Q_5}\ne2N$ 作为算符：$L_{Q_5}=5I-A$ 是翻转算符的和（非对角），$N$ 是对角的，两者不对易（数值：$\lVert[L,N]\rVert\approx12.6$）。因此准确的陈述是：$L_{
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:2204: [Fock] 弱电容器（$36\times32$ 环面）的 $1152=32\times36$ 中，$32=2^5$ 是 Fock 维（结构），$36$ 是环面的另一维。$36=1152/32=3\cdot16\cdot24/32=3\cdot12$，即"代数数 $\times$ 规范群维数"；但这一读法与 $36=4\times9$（时空维 $\times\dim u(3)$）、$36=6^2$ 无法区分——因此 $36$ 仍记为输入，只有 $32$ 这一因子有结构来源。
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:2451: [三点] 本文与信息几何的差别有三点。第一，本文的度规不是从概率分布族任意取的，而是由景观（驱动的恰当部分）诱导的指数族给出，因此度规与动力学（主方程）绑定。第二，本文在度规之外还有四个逐边泛函与四项链（定理 3.1），这些是信息几何中没有的对象。第三，本文把 Fisher 度规放到"目标空间" $\eta=\delta-2nn^{\mathsf T}$ 下拉回，得到洛伦兹号差（定理 4.1）；标准信息几何只讨论正定号差。
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:2508: [内涨落] 第一，"满足公理但什么都不产生"。在谱三元组的检验中，若取 Majorana 扇区作为自由 Dirac 算子，三条公理全部满足——但这是因为 Majorana 双线性与整个 $A_F$ 对易，内涨落恒为零，不产生规范场与 Higgs。公理满足不蕴含物理内容。
+E:\LOGIC AI\_集成推导\信息约束动力学\评审_v6.0\评审报告_v6.0.md:191: [三点] (2.8a) 用速率矩阵：ΔS = Σ_{i,j} W_ij ln(W_ij/W_ji)。三点环数值：真值 σ = 0.129249（用 π_iW_ij）；按 (2.8a) 用速率矩阵得 3.236945，**差 25 倍**。正确的对象是稳态通量矩阵 J_ij = π_iW_ij − π_jW_ji（§3.3 后来实际上就是这么用的，与定理 3.3 一致，我复算 PASS）。
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\从最小逻辑单元到物理图景_集成推导_v0.1.md:754: [三阶] > **v0.1 勘误**：本节原写"$F\sim\ell^{\alpha}$，$j\sim\ell^{\beta}$，$\alpha-2=\gamma+\beta$，取 $\alpha=\beta=0$ 得 $\gamma=-2$"。**这是错的**：它把"面板值 $F_p$（无量纲）"与"场强 $F_{\mu\nu}$（量纲 $\ell^{-2}$）"混成一个符号，于是把一个 $\ell^4$ 的因子错记成 $\ell^2$，并且用"$F$ 有限"代替了真正的光滑性条件。下面重推，并用脚本 `verify_co
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\A_V9_逻辑最小单元.md:443: [三次项] | F20 | **§11.3 两个简化假设互斥**："通过坐标平移 $A'=A-A_0$ 消去三次项"与"假设外场 $h=0$"不能同时成立 | L1041–1042 | 平移 $A_0=-u/v$ 消三次项时必然生成线性项 $h'=rA_0+uA_0^2+vA_0^3\ne0$。要么原本 $u=0$，要么 $h\ne0$，二者不可兼得 |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:149: [三次项] - Higgs 势形（同一 `F` 的另一种归一）：`F(φ) = 常数 + m_φ²/2·φ² + λ₃φ³ + u/4·φ⁴`（P1 §7，**含三次项**——与 P1 §3.4 的「无三次项」自相矛盾）。
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:200: [三次项] | 6 | 「无三次项」 | `A_c=0` ⇒ `φ=A−A_c`「可以取正负值」⇒ `φ→−φ` 对称 ⇒ 无三次项 | **【撤回】**：`φ=A≥0`，不能取负，对称不存在，三次项不可消；且与 §7 含 `λ₃φ³` 自相矛盾（A1 §2） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:221: [三阶] | 7 | 方向性三阶系数 | `ΔS^asym ≈ −⅙T_ijk dθ³`（不对称差口径）；主口径单 KL 为 `−⅓T dθ³` | 【严格证明】+【数值拟合】（Bernoulli `p=0.3,dp=0.01`：−1.4469e−6 vs −1.5117e−6，4.5%，高阶项收敛） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:231: [三阶] - **非对称联络怎么来？** Amari–Chentsov 三阶张量 `T_ijk` 生成的 `α`-联络族；`α=±1` 之差即 `T_ijk`，方向性（不对称差）的首阶正是 `−⅙T_ijk dθ³`。
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:345: [三次项] | **判死** | ① §3.4 对称性论证：`A_c=0` 时 `φ=A−A_c=A≥0`，「序参量**不能取负值**，没有 `φ→−φ` 对称，三次项不可消」——且与 §7 的 Higgs 势（含 `λ₃φ³`）**内部矛盾**；两种可行方案（`A_c>0` 或保留 `wA³`）二选一，原文两者都不是。② §4.2「味结构论文数值模拟 `β≈0.491`」——**引用不实**，味结构论文正文无此数字 |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:356: [三阶] | **降级/修正** | 聚合「等距约化」→ 维度矛盾；`ΔS` 三阶系数「`+⅓`、符号与数值均错」→ 不对称差 `−⅙`、单 KL `−⅓`；热力学常力 `k_BTln2·χ` → 回复力 + 维护耗散；谱维数「大 `t` 拟合」→ 中间幂律区（否则「所有代码模块维度都是 0」） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:357: [三阶] | **通过（逐项验算）** | Fisher 度量基础；单纯形↔球面正卦限等距（`2√P` 对完整 `m`-单纯形直接成立）；slerp/距离；`α`-联络与 `T_ijk`；§5.5 三项分布分量；均匀点「逻辑真空」（三阶） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:360: [三阶] | **未做的接入** | 三阶闭合 `C_iii = −2T_ijk`；对称机闭式 `g_zz=1/(1−z²)`、`T_zzz=−2z/(1−z²)²`；统计标架定理（`e^a_μ=√P(a)∂_μlnP(a)`、`g̃=e^Tηe=g−2u⊗u`）；三重投影 |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:392: [三点] | **通过** | 数值诚实；高斯重叠的指数压制形式；三点位置的 1 个过约束；§6.1 自我坦白（「领头阶几何映射，而非无参数预言」） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:436: [三阶] 3. `α`-联络族、`T_ijk`、对偶差 `ΔΓ^k_ij = g^{kl}T_ijl`、方向性三阶系数 `−⅙T dθ³`（不对称差）/`−⅓`（单 KL）（P2 v3 §4，数值验证）。
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\C_四部曲链条.md:450: [三阶] > 四部曲真正立住的东西只有一件半：**「KL 二阶 → Fisher 几何 → α-联络/方向性三阶」这一件（数学上干净、有数值验证）**，以及 **「`SU(2)×U(1)` 的 Goldstone 装配」半件（给定 `N=2` 认定后严格）**。其余全部——质量层级、代结构、`SU(3)`、`Λ`、`λ₀`、规范群、无量纲到 GeV 的换算——都是**假设、输入或数值对应**，且其中至少四项已被作者自己的审计判死。链条的可用价值不在「从逻辑导出物理」，而在于它提供了一个**把信息量（`H, ΔS, JS, I
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\D_动力学层.md:151: [三点] **不是自由能，是手写的"锚定损失"。** 三点必须分清：
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\D_动力学层.md:174: [三阶] 3. **语料库给的接口**（这两篇只是引用、无推导）：统计标架定理 $P\mapsto2\sqrt P$ 把单纯形等距嵌入 $S^{m-1}(2)$、Fisher 度量是诱导度量（【D2 §2.5.4】）；$\Delta S$ 的二阶展开给 $g_{ij}$，三阶给 $T_{ijk}$（【D2 §2.5.3】）；条件熵的单位 Fisher 梯度 $u^\mu$ 经秩一变号 $\tilde g=g-2u\otimes u$ 得号差 $(-,+,\dots,+)$（【D2 §2.5.5】）。**这三条都在"接入注记"
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\D_动力学层.md:441: [三阶] | 22 | 三阶载体（引用） | $T_{ijk}=\sum_aP(a)\partial_i\ln P\partial_j\ln P\partial_k\ln P$；不对称差 $=-\frac16T_{ijk}d\theta^id\theta^jd\theta^k$；$\Gamma^{(-1)}-\Gamma^{(+1)}=T_{ijk}$ | 引 | 无（本处） | 引文级。本处只作"接口注记" |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:190: [三阶] | 选择 | 单侧 KL | $\Delta S$ 的度量 | 三条标准（零集、可加性、DPI；三阶展开为核心区分点）；非逻辑唯一 |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:309: [三阶] **为什么取单侧 KL**：满足零集要求且能区分镜像对的候选不唯一（全变差、Rényi 等）；单侧 KL 由三条标准选定：(i) 可加性；(ii) 数据处理不等式；(iii) 与三阶展开（定理 6.2）及环结构判据的相容性。原文明确：
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:367: [三阶] | 三阶展开 | $D_{\rm asym}=D_{\mathrm{KL}}(P\Vert Q)-D_{\mathrm{KL}}(Q\Vert P)=-\frac16\sum_\tau\frac{\delta(\tau)^3}{P(\tau)^2}+O(\delta^4)$ | 定理 6.2，严格（$P>0$ 正则） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:407: [三阶] | Amari–Chentsov 张量 | $\Delta S$ 的三阶展开 | $D_{\rm asym}=-\frac16\sum\delta^3/P^2+O(\delta^4)$；参数族中 $\sum\delta^3/P^2\to T_{ijk}d\theta^id\theta^jd\theta^k$ | 定理 6.2，严格（正则） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:416: [三阶] **结论**：四泛函与 KL/JS 是定义级对应；与 Fisher 是“动力学度量”级对应；与 Amari–Chentsov 是“三阶展开”级对应；与 Hellinger、相对熵率、熵产生率**没有对应**。集成时若需要这三项，必须另行引入定义与定理，不能从本核心直接“读出来”。
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\F_形式核心.md:946: [三阶] 5. 方向性：$\Delta S\ge0$，零集 $\{P_f=P_b\}$；镜像盲区使 $\tilde{\mathrm{JS}}=0$ 而 $\Delta S=0.8\ln9$；三阶 $D_{\rm asym}=-\frac16\sum\delta^3/P^2+O(\delta^4)$。
+E:\LOGIC AI\_集成推导\冻结\v4_1_2026-11-27\F_pi缺不缺_内蕴势的不可能性_v1.0.md:195: [三阶] **最后一条是本次最实在的收获**：语料的 $\kappa_\lambda=1$ 依赖"最小势形"这个假设；**若势就是 $D_{\rm KL}(\pi\|\pi_{\rm st})$，那"最小势形"不是选的，而是 KL 在临界点附近的三阶展开**——那就该能算出 $\kappa_\lambda$，而不是假设它。
+E:\LOGIC AI\_集成推导\冻结\v4_1_2026-11-27\合入四项链_v3.1链条_v1.0.md:83: [三阶] | $\frac12d_F^2$ | **二次型**（度规，不是散度） | 二阶相同、**三阶即分岔** |
+E:\LOGIC AI\_集成推导\冻结\v4_1_2026-11-27\更正_平稳态几何学是错的_v1.0.md:96: [三点] | $\kappa_\lambda=1$（三点自耦合） | **最小势形** | **假设**；但是**活预言**（待 HL-LHC） |
+E:\LOGIC AI\_集成推导\冻结\v4_1_2026-11-27\有条件形成_v4.0_物理内容增补.md:59: [三点] 三点必须说清：
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\F_pi缺不缺_内蕴势的不可能性_v1.0.md:195: [三阶] **最后一条是本次最实在的收获**：语料的 $\kappa_\lambda=1$ 依赖"最小势形"这个假设；**若势就是 $D_{\rm KL}(\pi\|\pi_{\rm st})$，那"最小势形"不是选的，而是 KL 在临界点附近的三阶展开**——那就该能算出 $\kappa_\lambda$，而不是假设它。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\从W往后逐环节推导_v1.0.md:164: [三阶] **（我手推时以为是三阶，数值说是一阶——已改。）**
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\合入四项链_v3.1链条_v1.0.md:83: [三阶] | $\frac12d_F^2$ | **二次型**（度规，不是散度） | 二阶相同、**三阶即分岔** |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\按v5图严格推导_v1.0.md:198: [三阶] \boxed{\ \cos\propto t\quad\Longrightarrow\quad \textbf{一阶混合}\ \ (\text{我初稿手推为三阶，数值改为一阶}).\ }
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\无Higgs与rho_符合数据吗_v1.0.md:49: [Higgs 模] **若 $\hat w$ 严格静态（由固定的 $H,F$ 定），则无传播的 Higgs 模 ⟹ 与 2012 年的发现冲突。**
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\无Higgs与rho_符合数据吗_v1.0.md:141: [Higgs 模] > **① $H,F$ 不能是固定的**——否则没有传播的 Higgs 模，与发现冲突。**所以框架被迫接受"$H,F$ 是动力学的"，而 Higgs 的质量就来自景观曲率。**
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\更正_平稳态几何学是错的_v1.0.md:96: [三点] | $\kappa_\lambda=1$（三点自耦合） | **最小势形** | **假设**；但是**活预言**（待 HL-LHC） |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\有条件形成_v4.0_物理内容增补.md:59: [三点] 三点必须说清：
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\核b_BS是否也给BKM_v1.0.md:67: [三阶] 3. 已知治理 Umegaki 的是 $k_{\rm BKM}$；**若 BS 也由 $k_{\rm BKM}$ 治理，则 (1.1) 会迫使两者二阶相同，从而"严格更大"只可能来自三阶以上**——但这与"BS 在交换情形等于 Umegaki、非交换严格大"的**逐点**性质不相容（交换元 $\delta$ 可以任意小且非交换，差值若三阶则可在 $\|\delta\|\to0$ 时被二阶项淹没，无法保持逐点更大）。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\破缺是Higgs吗_v1.0.md:3: [Higgs 模] > ① **“无 Higgs 粒子”** —— Higgs 已于 **2012-07-04** 由 ATLAS＋CMS 在 **$125$–$126$ GeV、$5\sigma$** 发现。**否证。** 后果：框架**被迫接受 $H,F$ 有涨落**（否则无传播 Higgs 模）；而 Higgs 质量来自景观曲率。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\论文草稿_v1.0.md:382: [三阶] \boxed{\ \cos\propto t\qquad\textbf{一阶混合（不是二阶，也不是三阶）}.\ }
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\论文草稿_v1.0.md:386: [三阶] > **作者最初手推为三阶，数值改为一阶。**（第 12 章第 3 条。）
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\论文草稿_v1.1.md:400: [三阶] \boxed{\ \cos\propto t\qquad\textbf{一阶混合（不是二阶，也不是三阶）}.\ }
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\论文草稿_v1.1.md:404: [三阶] > **作者最初手推为三阶，数值改为一阶。**（第 12 章第 3 条。）
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\论文草稿_提纲_v1.0.md:87: [三阶] | 6.4.2 | **阶数：$\cos\propto t$（一阶）**——而作者初推为三阶，数值改正 | **诚实记录** |
+E:\LOGIC AI\_集成推导\归档\把v3.1装进不对称容器_v1.0.md:233: [三阶] **故容器的"二阶精确"是可核的，且与我的 $\mathcal A^4/12$ 观察同源**（$\mathcal A^4/12$ 是**两条**间隙之和的三阶效应，$1/48+1/24=3/48=1/16$ 量级）。
+E:\LOGIC AI\_集成推导\归档_旧版\论文_长版_v1.0.md:773: [三点] 圈积路线避开了这三点：它不需要简并（只用"通道＋置换"），不需要本征基（$A$ 直接由 $f$ 聚合），因此对 $x$ 依赖稳定。`[导出]`
+E:\LOGIC AI\_集成推导\归档_旧版\论文_长版_v2.0_part2.md:399: [三点] **圈积路线避开了这三点**：它不需要简并（只用"通道＋置换"），不需要本征基（$A$ 直接由 $f$ 聚合），因此对 $x$ 依赖稳定。`[导出]`
+E:\LOGIC AI\_集成推导\提取\A_V9_逻辑最小单元.md:443: [三次项] | F20 | **§11.3 两个简化假设互斥**："通过坐标平移 $A'=A-A_0$ 消去三次项"与"假设外场 $h=0$"不能同时成立 | L1041–1042 | 平移 $A_0=-u/v$ 消三次项时必然生成线性项 $h'=rA_0+uA_0^2+vA_0^3\ne0$。要么原本 $u=0$，要么 $h\ne0$，二者不可兼得 |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:149: [三次项] - Higgs 势形（同一 `F` 的另一种归一）：`F(φ) = 常数 + m_φ²/2·φ² + λ₃φ³ + u/4·φ⁴`（P1 §7，**含三次项**——与 P1 §3.4 的「无三次项」自相矛盾）。
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:200: [三次项] | 6 | 「无三次项」 | `A_c=0` ⇒ `φ=A−A_c`「可以取正负值」⇒ `φ→−φ` 对称 ⇒ 无三次项 | **【撤回】**：`φ=A≥0`，不能取负，对称不存在，三次项不可消；且与 §7 含 `λ₃φ³` 自相矛盾（A1 §2） |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:221: [三阶] | 7 | 方向性三阶系数 | `ΔS^asym ≈ −⅙T_ijk dθ³`（不对称差口径）；主口径单 KL 为 `−⅓T dθ³` | 【严格证明】+【数值拟合】（Bernoulli `p=0.3,dp=0.01`：−1.4469e−6 vs −1.5117e−6，4.5%，高阶项收敛） |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:231: [三阶] - **非对称联络怎么来？** Amari–Chentsov 三阶张量 `T_ijk` 生成的 `α`-联络族；`α=±1` 之差即 `T_ijk`，方向性（不对称差）的首阶正是 `−⅙T_ijk dθ³`。
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:345: [三次项] | **判死** | ① §3.4 对称性论证：`A_c=0` 时 `φ=A−A_c=A≥0`，「序参量**不能取负值**，没有 `φ→−φ` 对称，三次项不可消」——且与 §7 的 Higgs 势（含 `λ₃φ³`）**内部矛盾**；两种可行方案（`A_c>0` 或保留 `wA³`）二选一，原文两者都不是。② §4.2「味结构论文数值模拟 `β≈0.491`」——**引用不实**，味结构论文正文无此数字 |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:356: [三阶] | **降级/修正** | 聚合「等距约化」→ 维度矛盾；`ΔS` 三阶系数「`+⅓`、符号与数值均错」→ 不对称差 `−⅙`、单 KL `−⅓`；热力学常力 `k_BTln2·χ` → 回复力 + 维护耗散；谱维数「大 `t` 拟合」→ 中间幂律区（否则「所有代码模块维度都是 0」） |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:357: [三阶] | **通过（逐项验算）** | Fisher 度量基础；单纯形↔球面正卦限等距（`2√P` 对完整 `m`-单纯形直接成立）；slerp/距离；`α`-联络与 `T_ijk`；§5.5 三项分布分量；均匀点「逻辑真空」（三阶） |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:360: [三阶] | **未做的接入** | 三阶闭合 `C_iii = −2T_ijk`；对称机闭式 `g_zz=1/(1−z²)`、`T_zzz=−2z/(1−z²)²`；统计标架定理（`e^a_μ=√P(a)∂_μlnP(a)`、`g̃=e^Tηe=g−2u⊗u`）；三重投影 |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:392: [三点] | **通过** | 数值诚实；高斯重叠的指数压制形式；三点位置的 1 个过约束；§6.1 自我坦白（「领头阶几何映射，而非无参数预言」） |
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:436: [三阶] 3. `α`-联络族、`T_ijk`、对偶差 `ΔΓ^k_ij = g^{kl}T_ijl`、方向性三阶系数 `−⅙T dθ³`（不对称差）/`−⅓`（单 KL）（P2 v3 §4，数值验证）。
+E:\LOGIC AI\_集成推导\提取\C_四部曲链条.md:450: [三阶] > 四部曲真正立住的东西只有一件半：**「KL 二阶 → Fisher 几何 → α-联络/方向性三阶」这一件（数学上干净、有数值验证）**，以及 **「`SU(2)×U(1)` 的 Goldstone 装配」半件（给定 `N=2` 认定后严格）**。其余全部——质量层级、代结构、`SU(3)`、`Λ`、`λ₀`、规范群、无量纲到 GeV 的换算——都是**假设、输入或数值对应**，且其中至少四项已被作者自己的审计判死。链条的可用价值不在「从逻辑导出物理」，而在于它提供了一个**把信息量（`H, ΔS, JS, I
+E:\LOGIC AI\_集成推导\提取\D_动力学层.md:151: [三点] **不是自由能，是手写的"锚定损失"。** 三点必须分清：
+E:\LOGIC AI\_集成推导\提取\D_动力学层.md:174: [三阶] 3. **语料库给的接口**（这两篇只是引用、无推导）：统计标架定理 $P\mapsto2\sqrt P$ 把单纯形等距嵌入 $S^{m-1}(2)$、Fisher 度量是诱导度量（【D2 §2.5.4】）；$\Delta S$ 的二阶展开给 $g_{ij}$，三阶给 $T_{ijk}$（【D2 §2.5.3】）；条件熵的单位 Fisher 梯度 $u^\mu$ 经秩一变号 $\tilde g=g-2u\otimes u$ 得号差 $(-,+,\dots,+)$（【D2 §2.5.5】）。**这三条都在"接入注记"
+E:\LOGIC AI\_集成推导\提取\D_动力学层.md:441: [三阶] | 22 | 三阶载体（引用） | $T_{ijk}=\sum_aP(a)\partial_i\ln P\partial_j\ln P\partial_k\ln P$；不对称差 $=-\frac16T_{ijk}d\theta^id\theta^jd\theta^k$；$\Gamma^{(-1)}-\Gamma^{(+1)}=T_{ijk}$ | 引 | 无（本处） | 引文级。本处只作"接口注记" |
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:190: [三阶] | 选择 | 单侧 KL | $\Delta S$ 的度量 | 三条标准（零集、可加性、DPI；三阶展开为核心区分点）；非逻辑唯一 |
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:309: [三阶] **为什么取单侧 KL**：满足零集要求且能区分镜像对的候选不唯一（全变差、Rényi 等）；单侧 KL 由三条标准选定：(i) 可加性；(ii) 数据处理不等式；(iii) 与三阶展开（定理 6.2）及环结构判据的相容性。原文明确：
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:367: [三阶] | 三阶展开 | $D_{\rm asym}=D_{\mathrm{KL}}(P\Vert Q)-D_{\mathrm{KL}}(Q\Vert P)=-\frac16\sum_\tau\frac{\delta(\tau)^3}{P(\tau)^2}+O(\delta^4)$ | 定理 6.2，严格（$P>0$ 正则） |
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:407: [三阶] | Amari–Chentsov 张量 | $\Delta S$ 的三阶展开 | $D_{\rm asym}=-\frac16\sum\delta^3/P^2+O(\delta^4)$；参数族中 $\sum\delta^3/P^2\to T_{ijk}d\theta^id\theta^jd\theta^k$ | 定理 6.2，严格（正则） |
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:416: [三阶] **结论**：四泛函与 KL/JS 是定义级对应；与 Fisher 是“动力学度量”级对应；与 Amari–Chentsov 是“三阶展开”级对应；与 Hellinger、相对熵率、熵产生率**没有对应**。集成时若需要这三项，必须另行引入定义与定理，不能从本核心直接“读出来”。
+E:\LOGIC AI\_集成推导\提取\F_形式核心.md:946: [三阶] 5. 方向性：$\Delta S\ge0$，零集 $\{P_f=P_b\}$；镜像盲区使 $\tilde{\mathrm{JS}}=0$ 而 $\Delta S=0.8\ln9$；三阶 $D_{\rm asym}=-\frac16\sum\delta^3/P^2+O(\delta^4)$。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\不对称容器：域约束到物理世界\不对称容器：域约束到物理世界.md:7: [Higgs 模] 本文把逻辑框架的既有结论整合为一幅统一图景。图景的核心是"容器"：锁定端（$A=1$）是对称的信息态——物理量等于信息量、度规被 Fisher 信息度量锁定；偏离场 $a(x)=1-A(x)=\sqrt{\mathrm{JS}}/\ln2$（JS 密度场）是不对称密度。框架的推导链自锁定端出发：四泛函（确定性 $H$、方向性 $\Delta S$、一致性即锚定强度 $A$、关联性 $I$）度量逻辑系统，Hessian 结构给出势函数与 Fisher 度量（$H=\psi-\theta\cdot\eta$ 机器精度成
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\不对称容器：域约束到物理世界\不对称容器：域约束到物理世界.md:27: [三阶] 量子完成程序的裁决（锁定登记 v1.0）：原程序（Hessian 流形 → 切丛 Kähler 结构 → 几何量子化 → 希尔伯特空间）零构造步骤；R1（相干态几何量子化）与 R3（特殊 Kähler 提升）均无显式映射，不满足显式性与框架对接判据；四泛函与几何对象的对应分级：H ↔ 对偶势（精确，$H=\psi-\theta\cdot\eta$）、ΔS ↔ Bregman 散度（精确）、I ↔ m-联络（候选，未构造）、A ↔ 三阶张量（候选，未构造）——"四泛函 = de Rham 复形同构"不成立为同构。缺口
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\不对称容器：域约束到物理世界\不对称容器：域约束到物理世界.md:52: [三点] 真空钉在噪声地板：$a_0=1-0.982=0.018$ 为锁定读数——电弱真空 = 噪声地板的偏离。势记账（审计更正 v1.0）：$u=4\lambda_{\rm SM}=0.518460$、$r=-m_H^2=-15687.5625$ GeV²、$m_\phi^2=uA_0^2/2=-r=m_H^2$；三点自耦合 $\lambda_{HHH}=6\lambda_{\rm SM}v=3m_H^2/v=191.31$ GeV，即 $\kappa_\lambda=1$ 预言（HL-LHC 裁决）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\不对称容器：域约束到物理世界\不对称容器：域约束到物理世界.md:56: [Higgs 模] 动力学（锁定登记 v1.0）：涨落谱为单粒子 $m_H$——JS 密度场的涨落就是 Higgs 模式，无新标量；场方程为 $\Box h-m_H^2h=J$，源 $J$ 即 $(1-A)$ 修正项的变分（量级 $\propto(1-A)$，下界 2–9% 已锁定）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\从锚定场本征模式到味结构（整合版 v1.1）.md:85: [三点] $Y_{ii}^u = m_i^u/m_t$ 是**输入锚定**：质量层级不由此模型解释。**模型真正推导的是非对角元（混合）的指数压低形式**——$Y_{ij}\propto\exp(-\Delta x^2/4(\sigma_i^2+\sigma_j^2))$，且三点位置满足一个过约束 $\Delta x_{13}=\Delta x_{12}+\Delta x_{23}$（6 个指数压低系数压在 5 个参数上）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\从锚定场本征模式到味结构：审计与修订说明（v2）.md:55: [三点] | 真过约束 | 1（三点位置满足 $\Delta x_{13}=\Delta x_{12}+\Delta x_{23}$） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\从锚定场本征模式到味结构：审计与修订说明（v2）.md:68: [三点] - **几何形式的真内容**：混合层级的指数压低形式 $Y_{ij}\propto\exp(-\Delta x^2/4(\sigma_i^2+\sigma_j^2))$、三点位置的一个过约束关系、$J_{CP}$ 的相位结构——这些是模型算出来的东西；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\味结构 Hessian 几何讨论·审计登记（v0.1）.md:39: [三阶] | A ↔ 三阶张量 T_ijk | ⚠ 候选（JS 散度与 AC 张量无标准对应，未构造） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\等效原理讨论·吸收与修正（v1.0）.md:10: [三阶] ## 一、吸收 1：相位机制的 AC 三阶注记【解释性框架】
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\等效原理讨论·吸收与修正（v1.0）.md:15: [三阶] > 近平衡展开以 Amari–Chentsov 张量 $T_{ijk}$ 为三阶载体
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\等效原理讨论·吸收与修正（v1.0）.md:18: [三阶] > 的 CP 破坏是方向性（时间不可逆性）的三阶投影：其强弱由关系层
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\等效原理讨论·吸收与修正（v1.0）.md:22: [三阶] **依据**：理论线 §3.5 已锁定（三阶载体 $T_{ijk}$、"方向性是
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\约束系统形式化路线图·评估与吸收（v1.0）.md:26: [三阶] 3. **开放问题**：三阶张量 $T$ 的不变性刻画（Jost 方法论方向），
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\fermion_search\phaseQ54_run1.txt:8: [三点] 三点耦合 λ_HHH = 6λ_SM v = 191.3117 GeV = 3m_H²/v = 191.3117 GeV（差 0.00e+00）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\fermion_search\phaseQ54_run2.txt:8: [三点] 三点耦合 λ_HHH = 6λ_SM v = 191.3117 GeV = 3m_H²/v = 191.3117 GeV（差 0.00e+00）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\fermion_search\phaseQ56_run1.txt:12: [Higgs 模] 线性化谱 = 单粒子 m_H：JS 密度场的涨落就是 Higgs 模式，不产生新标量（D2 通过）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\fermion_search\phaseQ56_run2.txt:12: [Higgs 模] 线性化谱 = 单粒子 m_H：JS 密度场的涨落就是 Higgs 模式，不产生新标量（D2 通过）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\Higgs 三点自耦合·预登记（v0.1）.md:1: [三点] # Higgs 三点自耦合·预登记（v0.1）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\Higgs 三点自耦合·预登记（v0.1）.md:9: [三阶] R4（JS 密度场）钉住势形 $F(A)=rA^2/2+uA^4/4$（最小势形，残余假设如实标注）。审计更正后的自洽记账给出：$u=4\lambda_{\rm SM}$、$m_\phi^2=uA_0^2/2=-r=m_H^2$。三点自耦合为势的三阶 Taylor 项：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\Higgs 三点自耦合·预登记（v0.1）.md:30: [三点] - 三点耦合测量不涉及本框架的 λ₀ 数值开放问题。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\Higgs 势归一化·审计更正（v1.0）.md:20: [三点] | 三点耦合 | — | $\lambda_{HHH}=6\lambda_{\rm SM}v=3m_H^2/v=191.31$ GeV（与 SM 一致） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\JS 密度场动力学·候选检验·锁定登记（v1.0）.md:18: [Higgs 模] 1. **JS 密度场的涨落 = Higgs 模式本身**：线性化谱只有单粒子 $m_H$，不产生新标量——R4 的场与 Higgs 是同一个自由度；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\JS 密度场动力学·候选预登记（v0.1）.md:15: [Higgs 模] - D2 线性化谱：真空附近涨落质量按审计更正后的自洽约定计算；**判据：物理（正则化）涨落质量 = $m_H$**——即 JS 密度场的线性化动力学就是 Higgs 模式，不产生新标量；非正则化读数（如 $\sqrt2\,m_H$）须标注为约定伪影；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\The Logical Origin of Gauge Fields and the Higgs Mechanism.md:209: [cubic] and the cubic coefficient is:
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:9: [三阶] 3. 《结合点笔记：ΔS 与量子相对熵——投影丢掉的两项与三阶闭合检验》v1.2；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:132: [三阶] | — | 无 κ=1 定量桥、无 KL 三阶展开、无"三维度正交"声称 | ⑤③⑦ 均不适用（见 §三 覆盖性说明） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:159: [三阶] | 全文 | 无 ⑨ 新文档引用；无 cQAC/三阶闭合接入 | ⑨⑧ |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:172: [三次项] | L203–219（§3.4） | "$A_c=0$……序参量 $\phi$ 可以取正负值……$\phi\to-\phi$ 对称……无三次项" | 总账 12 语境/审计 v2 §2（论证断裂：$\phi=A\ge0$；且与 §7 L470–472 的 Higgs 势含 $\lambda_3\phi^3$ 自相矛盾） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:196: [三次项] | §3.4/§3.5 | 取方案 2（补 $wA^3$ 三次项）✓；与规范场整合版的二重态势 $V(|\phi|)$ 属不同层级展开 | 建议加一句一致性注记（避免读者混淆两个"自由能"） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:210: [三阶] - **内容**：cQAC 对接笔记 v0.2 已建立字典——Bradlyn 的 $Z_{\sigma;\mu\nu}=\nabla^{(e)}_{\partial\sigma}(g-iF)_{\mu\nu}$ 正是本论文 QGT 的 **e-联络协变导数**；$\mathrm{Im}\,Z=-\partial_\sigma F_{\mu\nu}$（对角 σ，数值 −1.0=−1.0 验证）；对易扇区 **$C_{iii}=-2\,\mathrm{Re}\,Z_{i;ii}$、$I_3=Z_{i;ii}/3$**（
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:215: [三阶] ### 8-3. 味结构复 Yukawa 相位 ↔ 三阶闭合相位分量（清单项 ⑧第二弹）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:217: [三阶] - **内容**：结合点笔记 v1.2 §4 结果 5/附录 K——三阶完全混合分量 **$C_{xyz}\propto y$**（±0.159372 反对称，$y=0$ 为零，T 反演变号），即相位（虚部）方向的纯量子箭头；经典侧对该方向"全盲"（KL≡0 到所有阶）。味结构"复相位旋转不改模方"与"$C_{xyz}$ 只在相位非零时存在"同构；B 矩阵可视为 $C_{xyz}$ 的经典影子候选。来源：结合点笔记 v1.2 §4、主线 v2.1 §5.4（定理 3）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:226: [三阶] - **内容**：标架笔记 v1.0 定理 B——$\Gamma^{(-1)}_{ij,k}-\Gamma^{(+1)}_{ij,k}=T_{ijk}$（混合族 $\Gamma^{(-1)}=0$、$\Gamma^{(+1)}=-T$，数值精确）。"方向性 = AC 流形对偶联络之差"是通论 §1.4 方向性定义的真身升级点；味结构 §5 的反对称结构（不对称差）经 $T_{ijk}$（三阶系数 $-\tfrac16$，逻辑几何流形 v3 口径注记）与对偶联络之差咬合。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:230: [三阶] 通论（综述）是新增"理论新基础接入点"小节的最自然宿主，建议新增 §11（或 v1.2 的 §2.5/§1.4 扩展）：三重投影（$H\ge S_{vN}$、$\Delta S\le S_q$、$\mathrm{JS}\le JQ$，等号条件统一为"态在测量基对角"，间隙 = 相对熵相干度 $S(\rho\|\mathcal{E}(\rho))$）→ 升级 §1.4 三维度定义；伪锚天花板两层（采样层 + 结构层 $A_c\ge A_q$，$\|+\rangle/\|-\rangle$ 例）→ 升级 §2.3 刻度
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:234: [三阶] - **③ΔS 展开系数**：三目录无 KL 三阶展开——无需改动；若味结构 §5 注记"不对称差"，可顺带引用 $-\tfrac16T_{ijk}d\theta^3$ 系数（措辞模板：逻辑几何流形 v3 L89 口径注记）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:258: [三阶] | **通论整合版（CN+EN）** | **整合新版 v1.2**：空值全集+伪锚两层、公设体系 III′+VI′（V′ 关闭）、新增"理论新基础接入点"节（三重投影/三阶闭合/统计标架/对偶联络/cQAC）、⑨引用、markdown 清理 | **高（综述是接入点宿主）** | CN+EN 各 1–2 h |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:275: [三阶] 3. **可接入点的性质**：cQAC/BKM/三阶闭合/统计标架等"接入点"是本报告的对接判断（存在明确的字典/恒等式依据），其物理有效性与数值完成度以 cQAC 笔记 v0.2 自身声明为准（Kane–Mele 求和规则实部已精确复现、虚部归一化仍开放）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:285: [三阶] | 主线总论文 v2.1 | 三重投影（§5.2）、BKM 度量（§5.3）、三阶闭合 $C=-2T$ 与 $C_{xyz}\propto y$（§5.4）、号差谱 $(-1,+1,+1,+1)$（§6.2）、统计标架定理与时间方向恒等式（§7.2）、对偶联络之差 = $T_{ijk}$（§8.1）、cQAC 字典与 Kane–Mele 复现（§8.2–8.3） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\_审计_结合点对齐_2026-09-11.md:286: [三阶] | 结合点笔记 v1.2 | 三重投影（§3.5）、BKM 闭式（§2）、三阶闭合八项结果（§4）、正交性保持（附录 O/P） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\规范场与 Higgs 机制的逻辑起源\规范场与 Higgs 机制的逻辑起源.md:209: [三次项] 三次项系数：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold (Integrated Edition v2.1).md:63: [cubic] (Integrated-edition addition: the two sides' cubic coefficients differ, $-\tfrac13$ and $-\tfrac16$.)
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold (Integrated Edition v2.1).md:143: [cubic] The two KL expansions have **different** cubic coefficients ($-\tfrac13$ and $-\tfrac16$), hence
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold (Integrated Edition v2.1).md:149: [cubic] (numerically verified: Bernoulli $p{=}0.3$, ratios 0.9571→0.9956→0.9996; the v2.0 coefficient $\tfrac13$ was wrong in sign and magnitude. The primary single-KL cubic is $-\tfrac13 T d\theta^3$.)
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold (Integrated Edition v2.1).md:205: [cubic] - Directionality carried by $T_{ijk}$: asymmetry-difference cubic $-\tfrac16$ (verified), quartic residual $\tfrac16 T^4 d\theta^4$ at the uniform point;
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold — Re-derivation and Revision (v3).md:83: [cubic] (The two sides have different cubic coefficients, $-1/3$ and $-1/6$, coming from the cross term $(P+dP)\cdot y^k$ when expanding $Q=P+dP$.) Hence
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\Logical Geometry Manifold — Re-derivation and Revision (v3).md:89: [cubic] > **Note on conventions (second revision, 2026-09-11)**: the $\Delta S$ in the formula above is the **KL difference (the antisymmetric part)**, which differs from the main convention of the whole series ($\Delta S = D_{\mathrm{KL}}(P_f\|P_b)$, a single KL, $\g
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:60: [三阶] | A5 | L97–100（§2.4） | KL 展开只写到二阶 $+O(d\theta^3)$ | 项 3：应补三阶注记——前向单 KL $-\tfrac13 T d\theta^3$、反向 $-\tfrac16 T d\theta^3$（核对结论：本文件未出现错误的 $+\tfrac13$，仅缺三阶注记） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:64: [三阶] | A9 | L264（§5.4） | 「$T_{ijk}=0$ 时……方向性消失」 | 项 2/3：须限定为「相邻点三阶首阶」（v3 已订正；非相邻点方向性是联络曲率积分效应） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:81: [三阶] | B5 | 全文 | **缺**：三阶闭合 $C_{iii}=-2T_{ijk}$、对称机闭式 $g_{zz}=1/(1-z^2)$、$T_{zzz}=-2z/(1-z^2)^2$、统计标架定理升级（$e^a_\mu=\sqrt{P(a)}\partial_\mu\ln P(a)$、主恒等式 $\tilde g=e^T\eta e=g-2u\otimes u$）、三重投影 | 项 8：可接入点（本论文 §3.2 已有 $u=2\sqrt p$ 球面变换与 slerp，正是统计标架的雏形） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:91: [三阶] | C2 | L155（§5.4） | 「v2.0 的 $\tfrac13$ 系数符号与数值均错」 | 项 3：**表述需澄清**——现 v2.0 文本（L97–100）并无任何三阶系数，此句指历史中间版本；避免把错误归于现文本 |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:94: [三阶] | C5 | §3.2/§5 | 已有 $2\sqrt P$ 等距、$T_{ijk}$、对偶差 $\Delta\Gamma=g^{kl}T_{ijl}$ | 项 8：可升级接入——标架定理（$e^a_\mu$、主恒等式、号差）、三阶闭合、对称机闭式、三重投影引用 |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:106: [三阶] | D3 | L109–127（§2.1） | KL 展开只到二阶 | 项 3：主口径（单 KL）三阶项 $-\tfrac13 T d\theta^3$ 未注记（符号核对：本文二阶与展开符号无误） |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:170: [三阶] - 收尾项：无参考文献节（项 9）；§4「逻辑能隙=Fisher 信息」可与 Chentsov 破坏笔记互引（项 8b 三阶闭合链条的场论侧）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:189: [三阶] | I2 | **三阶闭合与对称机闭式** | #1–#6 的 §5（$T_{ijk}$/α-联络） | 三阶闭合 $C_{iii}=-2T_{ijk}$；对称机闭式 $g_{zz}=1/(1-z^2)$、$T_{zzz}=-2z/(1-z^2)^2$——给 §5 的方向性几何以精确可算模型；曲率公式核对：#1/#2 的 $R=m/2$ 撤回（v3 已做），#15/#16 L112 的 $K_m=1/(4(1-(m-3)t))$ 系数 $1/4$ ✅ 与新理论一致（曾误写 $1/8$ 之处未出现在本两目录） | 结
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:207: [三阶] | R5 | #3–#6 逻辑几何流形 v3/整合版 v2.1 | 整合版 v2.1 **升 v2.2** 或新增「新基础接入」节：三阶闭合 $C=-2T$、对称机闭式 $g_{zz}/T_{zzz}$、统计标架升级（$e^a_\mu$、主恒等式、号差、计数 10）、三重投影引用；同时澄清 §5.4「v2.0 的 $\tfrac13$」表述（C2） | P2 中 | 2–4 h |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:219: [三阶] 4. **新理论内容来源**：三重投影、三阶闭合、对称机闭式、统计标架定理、Obidi 变换、空值三值与两层天花板的表述取自委托方清单；标题/版本经 `结合点与方向性\` 目录核实（主线总论文 v2.1、《结合点笔记》v1.2、《AC 流形是真身：统计标架定理与对偶联络》v1.0、《Chentsov 破坏笔记》v1.0）；未对清单内容独立重推导。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\_审计_结合点对齐_2026-09-11.md:221: [三阶] 6. **ΔS 展开系数核对结论**：两目录现文本均无 $+\tfrac13$ 错误残留；#1/#2 与 #7/#8 只写到二阶、缺三阶注记（项 3）；#15/#16 L217 的「建议取 KL 差」是唯一与裁决正面冲突的语句（H1）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形.md:237: [三阶] 在信息几何中，KL 散度的非对称性由三阶张量 $T_{ijk}$ 刻画：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形.md:244: [三阶] 这个张量完全对称于三个指标，并且度量了 KL 散度展开中的三阶项。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:13: [三阶] 本文为逻辑三维度框架建立数学基础。逻辑几何流形定义为结构–符号条件分布空间，其黎曼度量为 Fisher 信息度量。整合版保留 v2.0 的工具层（Fisher 度量、测地线、α-联络、$T_{ijk}$——全部验算通过），并修正旗舰结果：完全对称 $m$ 态模型的**标量曲率不是 $R=m/2$**。正确结果：模型实现的是离散轨道/一维曲线（$R=0$）；环境单纯形等距于 $S^{m-1}(2)$ 的正卦限，标量曲率 $(m-1)(m-2)/4$；乘积流形为 $m(m-1)(m-2)/4$。方向性由 Amari-C
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:35: [三阶] 第 2 节定义逻辑几何流形和 Fisher 度量；第 3 节修正完全对称 $m$ 态模型的曲率；第 4 节测地线；第 5 节方向性的非对称联络几何（含三阶系数修正）；第 6 节语义空间维度（有限图警示）；第 7 节热力学约束（与新认识对齐）；第 8 节总结。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:65: [三阶] （整合版补充三阶：$-\tfrac13 T_{ijk}d\theta^i d\theta^j d\theta^k$；两侧 KL 立方系数不同——$-\tfrac13$ 与 $-\tfrac16$。）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:155: [三阶] （数值验证：Bernoulli $p{=}0.3$ 比值 0.9571→0.9956→0.9996 收敛；v2.0 的 $\tfrac13$ 系数符号与数值均错。主口径单 KL 的三阶项为 $-\tfrac13 T d\theta^3$。）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:165: [三阶] 均匀分布 $p=q=r=1/3$ 时全零——**逻辑真空（三阶）**。整合版精确化：均匀点有四阶残余 $\Delta S = \tfrac16 T^4 d\theta^4 \ne 0$（数值：$dp{=}0.01$ 时 $9.006\times10^{-8}$，与预测 $9.000\times10^{-8}$ 吻合）——"方向性消失"限定为三阶。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:211: [三阶] - 方向性由 $T_{ijk}$ 承载：不对称差三阶系数 $-\tfrac16$（数值验证），均匀点四阶残余 $\tfrac16 T^4 d\theta^4$；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:219: [三阶] - **定理/正确结果（保留）**：Fisher 度量基础、单纯形↔球面卦限等距、测地线/slerp/距离、α-联络与 $T_{ijk}$、§5.5 分量、逻辑真空（三阶）；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形（整合版 v2.1）.md:220: [三阶] - **修正**：$R=m/2$ → 三读数表；聚合"等距约化" → 维度矛盾 + 一维族保诱导度量；$\Delta S$ 三阶系数 $-\tfrac16$（不对称差口径）；谱维数有限图警示；热力学常力 → 回复力 + 维护；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形：重推导与修正（v3）.md:89: [三阶] > **口径注记（2026-09-11 二次修订）**：上式中的 $\Delta S$ 是 **KL 差（反对称部分）**，与全系列主口径（$\Delta S = D_{\mathrm{KL}}(P_f\|P_b)$，单 KL，$\ge0$）不同。KL 差的零集包含镜像对称对——Bernoulli 下 $p+q=1$ 时恒为零（如 $P=(0.9,0.1)$ 与 $Q=(0.1,0.9)$：两侧 KL 均为 $1.758$、差为 $0$，但方向性实际最强）——故 KL 差不能作为"不可逆程度"。全系列裁决（《三维形
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\逻辑几何流形\逻辑几何流形：重推导与修正（v3）.md:142: [三阶] | $g_{ij}$ | Fisher 度量 | | $T_{ijk}$ | Amari-Chentsov 三阶张量 |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field — The Logic-Physics Interface — Audit and Revision Note (v2).md:17: [cubic] | §3.4 no-cubic-term argument | with $A_c=0$ the order parameter $\phi=A-A_c$ "can be positive or negative", and there is a $\phi\to-\phi$ symmetry | **Wrong**: when $A_c=0$, $\phi=A\ge0$ cannot take negative values; there is no $\phi\to-\phi$ symmetry; the cu
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field — The Logic-Physics Interface — Audit and Revision Note (v2).md:34: [cubic] The original's argument chain: $A$ non-negative → reparametrize $\phi=A-A_c$, take $A_c=0$ → "the order parameter $\phi$ can take positive and negative values" → $\phi\to-\phi$ symmetry → no cubic term. **The chain breaks at $A_c=0$**: $\phi = A - 0 = A \ge 0$
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field — The Logic-Physics Interface — Audit and Revision Note (v2).md:38: [cubic] 1. **$A_c > 0$** (the critical point takes a non-zero anchoring value): $\phi = A - A_c$ can be positive or negative, the fluctuation symmetry $\phi\to-\phi$ holds (mean-field approximation), and there is no cubic term — this is the standard approach for liqui
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field — The Logic-Physics Interface — Audit and Revision Note (v2).md:39: [cubic] 2. **Keep $A_c = 0$**: then $f(A)$ is an expansion on $A\ge0$, **the cubic term $wA^3$ is present** (an asymmetric order parameter, able to accommodate a first-order phase transition) — consistent with the Higgs potential $F(\phi)=m_\phi^2\phi^2/2+\lambda_3\ph
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field — The Logic-Physics Interface — Audit and Revision Note (v2).md:41: [cubic] §3.4 of the original (no cubic term) and §7 (with a cubic term) are **internally contradictory**, and §3.4's justification is invalid. Revision: adopt Option 2, or write out Option 1's $A_c$ explicitly and prove its value.
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\Anchoring Field.md:220: [cubic] - There is no cubic term because under the above order‑parameter framework the system has the $\phi \to -\phi$ symmetry (second‑order phase transition).
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\The General Account of the Anchoring Field (Integrated Edition v1.1).md:13: [cubic] The anchoring field is the core concept of the logical-geometry framework. This paper systematically surveys the complete theory of the anchoring field, from definition to application, from mathematical form to physical meaning. We show that the anchoring fiel
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\The General Account of the Anchoring Field (Integrated Edition v1.1).md:83: [cubic] v1.0's argument chain breaks: at $A_c=0$ the order parameter $\phi=A-A_c=A\ge0$, **it cannot take negative values**, there is no $\phi\to-\phi$ symmetry, and **the cubic term cannot be eliminated**. The correct choice is one of two: (i) $A_c>0$ (fluctuation sy
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\The General Account of the Anchoring Field (Integrated Edition v1.1).md:91: [cubic] (Integrated edition: the cubic term is restored.)
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\The General Account of the Anchoring Field (Integrated Edition v1.1).md:178: [cubic] - **Corrected**: the $A$ convention and scale, the §3.4 symmetry argument (ruling on the contradiction with §7: keep the cubic term), the "first principles" downgrade, $A_c$ and the noise floors, the deletion of the $\beta\approx0.491$ citation, "$A$ close to 
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论（整合版 v1.1）.md:13: [三次项] 锚定场是逻辑几何框架的核心概念。本文系统梳理锚定场的完整理论，从定义到应用，从数学形式到物理意义。我们证明：锚定场同时扮演五个角色——跨系统一致性的度量、标量场、相变序参量、势阱源、以及 Higgs 场。这五个角色不是独立假设，而是同一个数学对象在不同层面的投影。整合版在 v1.0 基础上修正五处并同步三部曲的最新结论：锚定口径统一为 $A=1-\sqrt{\mathrm{JS}}/\ln2$；§3.4 的对称性论证修正（$A_c=0$ 时 $\phi=A\ge0$、无 $\phi\to-\phi$ 对称、三次项不
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论（整合版 v1.1）.md:83: [三次项] v1.0 的论证链断裂：取 $A_c=0$ 时序参量 $\phi=A-A_c=A\ge0$，**不能取负值**，无 $\phi\to-\phi$ 对称，**三次项不可消**。正确选择二选一：(i) $A_c>0$（涨落对称，临界点非零）；(ii) $A_c=0$ 保留三次项 $wA^3$——与 §7 引用的 Higgs 势（含 $\lambda_3\phi^3$）一致。整合版取 (ii)，§3.4 与 §7 的矛盾由此解决。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论（整合版 v1.1）.md:91: [三次项] （整合版：补回三次项。）
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论（整合版 v1.1）.md:178: [三次项] - **修正**：$A$ 口径与刻度、§3.4 对称性论证（与 §7 矛盾的裁决：保留三次项）、"第一性原理"降级、$A_c$ 与噪声地板、$\beta\approx0.491$ 引用删除、"$A$ 接近 1"、味结构声称、$m_A=gA_0$ 因子 2；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：审计与修订说明（v2）.md:17: [三次项] | §3.4 无三次项论证 | $A_c=0$ 时序参量 $\phi=A-A_c$ "可正可负"、有 $\phi\to-\phi$ 对称 | **错误**：$A_c=0$ 时 $\phi=A\ge0$，不能取负；无 $\phi\to-\phi$ 对称；三次项不可消——且与 §7 的 Higgs 势（含 $\lambda_3\phi^3$）自相矛盾 |
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：审计与修订说明（v2）.md:34: [三次项] 原文论证链：$A$ 非负 → 重新参数化 $\phi=A-A_c$、取 $A_c=0$ → "序参量 $\phi$ 可以取正负值" → $\phi\to-\phi$ 对称 → 无三次项。**该链条在 $A_c=0$ 处断裂**：$\phi = A - 0 = A \ge 0$，序参量**不能取负值**，没有 $\phi\to-\phi$ 对称，三次项不可消。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：审计与修订说明（v2）.md:38: [三次项] 1. **$A_c > 0$**（临界点取非零锚定值）：$\phi = A - A_c$ 可正可负，涨落的 $\phi\to-\phi$ 对称成立（平均场近似），无三次项——这是液气型序参量的标准做法，但**临界点不再是 $A=0$**；
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：审计与修订说明（v2）.md:39: [三次项] 2. **$A_c = 0$ 保留**：则 $f(A)$ 是 $A\ge0$ 上的展开，**三次项 $wA^3$ 存在**（非对称序参量，可容纳一阶相变）——与原文 §7 引用的 Higgs 势 $F(\phi)=m_\phi^2\phi^2/2+\lambda_3\phi^3+u\phi^4/4$（**含三次项**）一致。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：审计与修订说明（v2）.md:41: [三次项] 原文 §3.4（无三次项）与 §7（有三次项）**内部矛盾**，且 §3.4 的理由无效。修订：采用方案 2，或把方案 1 的 $A_c$ 明确写出并证明其取值。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：逻辑与物理的界面.md:219: [三次项] - 没有三次项是因为在上述序参量框架下，系统具有 $\phi \to -\phi$ 对称性（二阶相变）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\锚定场通论：逻辑与物理的界面\锚定场通论：逻辑与物理的界面.md:406: [Higgs 模] 在锚定相中，锚定场在内部简并空间中选择了一个方向。沿这个方向的涨落是质量模式（Higgs 模式），而垂直于这个方向的涨落是零质量模式（Goldstone 模式）。

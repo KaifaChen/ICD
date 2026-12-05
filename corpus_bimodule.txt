@@ -1,0 +1,294 @@
+E:\LOGIC AI\_集成推导\C1_class_causal_v1.md:81: [M_2] | **B 味机** | 5 状态两环+桥（味 landscape）；慢过程亚稳块 $M_1=\{0,1\},M_2=\{2,3\},M_3=\{4\}$ | **3** | 给定亚稳分解/lumpable，Myhill–Nerode：3 类；C-J3 自动机 3 态两两可分（本件脚本 §3）。`[条件 given 慢过程]` |
+E:\LOGIC AI\_集成推导\EH动力学方程_链条_v1.0.md:86: [mathcal E] \boxed{\ \dot W=-\mathbb G\,\nabla\mathcal F(W)+\mathbb J\,\nabla\mathcal E(W)\ }
+E:\LOGIC AI\_集成推导\EH动力学方程_链条_v1.0.md:90: [mathcal E] （metriplectic：可逆＋不可逆两半；$\mathcal F$ 自由能、$\mathcal E$ 守恒量。）
+E:\LOGIC AI\_集成推导\F2_纯熵产生改写_v1.0.md:29: [mathcal E] \boxed{\ \textbf{H-Λ（熵产生形式）}：\quad \ln\frac{M_P}{\mu}\ =\ \sqrt{\sum_{e\in\mathcal E}\chi_e\,\mathrm{arctanh}\chi_e}\ }
+E:\LOGIC AI\_集成推导\G1_熵产生版核心_v1.0.md:62: [mathcal E] \boxed{\ \textbf{H-Λ′}:\qquad \ln\frac{M_P}{\mu}\ =\ \Bigl(\sum_{e\in\mathcal E}\sigma_e\Bigr)^{1/2}\ }
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:50: [双模] | 加倍 $\mathbb C^{24}$ | order-zero 失败；正确加倍要双模/Krajewski，不能简单并置 |
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:97: [双模] | SU(5) | $A_4$ | ❌（表示） | $\mathbf{\bar5}+\mathbf{10}$ 不是双模（$M_5$ 的双模只给 $\mathbf1,\mathbf5,\mathbf{24}$） |
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:99: [双模] | Pati–Salam | $A_3+A_1+A_1$ | ✅（不原生） | $\mathbf{16}=8+8$ 是双模；但框架缺 $m=8$ |
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:114: [M_2] | **R6 Pati–Salam** | 井尺寸 4,2；NCG 兼容 | $A=M_4\oplus M_2\oplus M_2$；需 $m=8$ | $SU(4)\times SU(2)^2$ | $\mathbf{16}=8+8$ | 外代数偶部 | 非原生（缺 $m=8$） |
+E:\LOGIC AI\_集成推导\GUT可行性表_v0.1.md:302: [双模] | **5** | **NCG 兼容性** | A 型定理：SO(10) 不可能；SU(5) 的 $\mathbf{10}$ 不是双模；PS 兼容但不原生；SM 兼容（[阶段5_NCG兼容性_判定_v1.0.md](阶段5_NCG兼容性_判定_v1.0.md)） | ✅ |
+E:\LOGIC AI\_集成推导\m由非阿贝尔分支给出_核对_v1.0.md:79: [M_6] | **$m=6$（色）** | $M_6$ 是最大满代数所在；$SU(3)$ 是唯一非阿贝尔因子中较大的 | $2.677\,\ell_P$，2.585 bit |
+E:\LOGIC AI\_集成推导\P1_世代数因果态_修正_v1.1.md:53: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\};
+E:\LOGIC AI\_集成推导\P1_世代数因果态_修正_v1.1.md:74: [M_2] | **世代数** $N_g$ | 慢过程的**因果态数**（亚稳块数） | **3**（$M_1,M_2,M_3$） |
+E:\LOGIC AI\_集成推导\R_no_go_ledger_v2.md:15: [双模] | 1 | NCG/谱三元组装 GUT（A 型定理） | 硬（定理/计数） | **[valid]** | $U(A)=\prod U(n_i)$：SO(10) 维/秩不够；SU(5) 的 $\mathbf{10}$ 非双模。标准谱三元组封死，群基有效场论不受影响 |
+E:\LOGIC AI\_集成推导\R_no_go_ledger_v2.md:37: [双模] - **独立重推**：A 型定理 $U(A)=\prod_i U(n_i)$。SO(10)：$D_5$，$\dim45$、rank 5；$\sum n_i=5\Rightarrow\dim\le\sum n_i^2\le25<45$ ⇒ 不可能。SU(5)：群可（$A=M_5$），但 $\mathbf{\bar5}+\mathbf{10}$ 不是 $A$-$A^\circ$ 双模（$\mathbf{10}=\Lambda^2\mathbf5$ 非双模）⇒ 费米子不行。容器代数
+E:\LOGIC AI\_集成推导\S4a_Hodge状态空间_重推_v1.0.md:74: [E = ] \boxed{\ \dim\mathcal H=c=E-V+1\ }\qquad(\text{E = 无向键数；V=状态数；连通/不可约}).
+E:\LOGIC AI\_集成推导\T2_环量假说·锁定登记（v1.0）.md:14: [E = ] > **判据**：SUPPORT = 可接受集是 $\le2$ 个**完整** $w$ 组的并，且 log 尺度 $R^2\ge0.8$；REFUTE = 可接受集非完整组，或覆盖 $\ge6$ 组，或 $R^2<0.5$；其余 PARTIAL。
+E:\LOGIC AI\_集成推导\V21PC2_audit_out.txt:43: [M_2] representation p=0.5 -> N_2(T=4)=C(4,2)(1-p)^2p^2=0.375000, M_2=C(4,2)p^2=1.500000
+E:\LOGIC AI\_集成推导\V21PC2_audit_out.txt:44: [M_2] representation p=0.4 -> N_2(T=4)=C(4,2)(1-p)^2p^2=0.345600, M_2=C(4,2)p^2=0.960000
+E:\LOGIC AI\_集成推导\V43_digest_part1.md:94: [双模] - `[no-go]` **加倍 $\mathbb C^{24}$**：order-zero 失败（$A$ 与 $A^*$ 并置时 $J$ 把 $A$ 映回自身）；正确加倍要双模/Krajewski。（10114）
+E:\LOGIC AI\_集成推导\V43_digest_part1.md:95: [双模] - `[结论]` **Krajewski**：$A$-$A'$ 忠实双模**最小 12 维**（恰是 $5,3,1,1,1,1$！）；但 KO-6 的 $2k^2$ 排除 12，最小 18；**32 $=\Lambda^\bullet\mathbb C^5$ 是自然候选**。（10115）
+E:\LOGIC AI\_集成推导\V43_digest_part1.md:161: [双模] 7. **NCG 公理 no-go 四条**（行 10112–10115）：单拷贝 $\mathbb C^{12}$ order-zero 维数不可能；边空间无自然 $\gamma$；加倍 $\mathbb C^{24}$ order-zero 失败；Krajewski 最小双模 12 被 KO-6 的 $2k^2$ 排除（最小 18）。
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:89: [双模] - **SU(5)** $A_4$ → **❌（表示）**：群可以（$A=M_5$），但 $\mathbf{\bar5}+\mathbf{10}$ 不是 $A$-$A^\circ$ 双模（$M_5$ 的双模只给 $\mathbf1,\mathbf5,\mathbf{\bar5},\mathbf{24}$，无 $\mathbf{10}$）`[no-go]`；
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:91: [双模] - **Pati–Salam** $A_3+A_1+A_1$ → **✅ 但不原生**：$\mathbf{16}=8+8$ 是双模，但需要 $m=8$，框架井最大 4 `[no-go（原生性）]`。
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:97: [双模] - **九条 no-go**（L12696–L12708）`[no-go]`：①容器代数直接当 NCG（order-zero 60 vs 28）；②NCG 承载 SU(5)（251 维）；③最小 SU(5) 耦合统一（$1.03\times10^{13}$、0.071）；④标准 NCG 承载 SO(10)（A 型定理）；⑤标准 NCG 承载 SU(5) 费米子（$\mathbf{10}$ 非双模）；⑥PS 原生（需 $m=8$）；⑦DT 劈裂（$10^{-14}$ fine-
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:144: [M_2] - **用户"多种亚稳态"提示是正确机制**（L17768–L17785）`[成立]`：主线链 $(H,F)$ 景观→亚稳分解 $\{M_1,\dots,M_k\}$→有限图（慢过程）→因果态（CI+平稳）；5 状态慢过程亚稳块 $M_1=\{0,1\},M_2=\{2,3\},M_3=\{4\}$，lumpable 时因果态=状态，**恰好 3 个因果态**，即 3 世代；$\theta=\ln3-H$。世代数=亚稳态/因果态个数，不是回路个数。
+E:\LOGIC AI\_集成推导\V43_digest_part2.md:253: [双模] - **标准 NCG 承载 SU(5) 费米子**：$\mathbf{10}$ 不是 A-A° 双模 `[no-go]`（L12398）。
+E:\LOGIC AI\_集成推导\V8C_C1_content_v1.md:134: [M_2] 一回路三标度: M_I=1.570e13 M_24=1.647e13 M_GUT=2.7147e15 α=0.02623 | vs R17: -0.2% / +0.1%
+E:\LOGIC AI\_集成推导\下一步之前_一个结构性障碍_v1.0.md:90: [M_2] `改容器到矩阵代数_重新起` 里我验了 BCH：$\ln(M_1M_2M_3)-\sum X=-\frac{t^2}{2}\sum_{\rm pairs}[\hat A,\hat A]$，比值 $\to0.99999$。
+E:\LOGIC AI\_集成推导\交接单_带到下一个对话.md:663: [mathcal E] **方程（metriplectic）**：$\dot W=-G\nabla\mathcal F+J\nabla\mathcal E$，$G=G^{\sf T}$、$J=-J^{\sf T}$；平衡时 $J=0$（纯梯度流）。
+E:\LOGIC AI\_集成推导\交接单_带到下一个对话.md:667: [mathcal E] **还缺**：$\mathcal F,\mathcal E,G$ 的唯一化（线性化要复现链的谱——逆问题）；back-reaction；时空识别；$\mathcal F$ 与框架 $H$ 的关系。
+E:\LOGIC AI\_集成推导\交接单_带到下一个对话.md:688: [mathcal E] 1. **$\mathcal F,\mathcal E,G$ 的唯一化**：取 $G=g_{\rm Fisher}$，${\rm Hess}\mathcal F=-g_{\rm Fisher}\mathcal L^{\rm rev}$、$J{\rm Hess}\mathcal E=\mathcal L^{\rm nrev}$；**数值：$g_{\rm Fisher}\mathcal L^{\rm rev}$ 在切空间对称（特征值 $-13.5,-4.5$）⟹ $\mathca
+E:\LOGIC AI\_集成推导\判断_扰动能否生群_v1.0.md:190: [M_2] | 3 | 两者的 Wedderburn 分解 | 若出现 $M_3\oplus M_2\oplus M_1$，则 $(3,2,1)$ 在里面 |
+E:\LOGIC AI\_集成推导\味结构xICD_对接审计与完善方案_v1.0.md:109: [M_2] ICD §5.6.1 的味机有 5 个状态、7 条有向边；§5.6.2 的亚稳分解给出三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$。把 7 条边投影到块上：
+E:\LOGIC AI\_集成推导\味结构xICD_对接审计与完善方案_v1.0.md:338: [M_2] | 味机商链边 | $(M_1\to M_3,\ M_3\to M_2,\ M_2\to M_1)$ |
+E:\LOGIC AI\_集成推导\味结构xICD_对接审计与完善方案_v2.0（基于ICD v7.0）.md:94: [E = ] 1→4 : M1→M3               E = 3  → 3 个模 → 3 个角
+E:\LOGIC AI\_集成推导\回头_规范场动力学_v1.0.md:31: [mathcal E] | 11 | metriplectic 形式 $\dot W=-G\nabla\mathcal F+J\nabla\mathcal E$ | **[标准]** | GENERIC，不是框架 |
+E:\LOGIC AI\_集成推导\回头审_漏了哪一步_v1.0.md:33: [M_2] | 4 | 算出：一般单元无群；退化谱 $(3,2,1)$ 给 $M_3\oplus M_2\oplus M_1$ | ✓ 计算对，**解释错** |
+E:\LOGIC AI\_集成推导\契约_容器场理论_v1.0.md:14: [mathcal E] | L1 | 容器 $\mathcal W$、Fisher/Hessian $G$、$\mathcal E=\{W=W^{\sf T}\}$、$j$、四泛函 $H,I,\Delta S,A$ | `[导出]`（运动学）|
+E:\LOGIC AI\_集成推导\契约_容器场理论_v1.0.md:65: [mathcal E] - $W=\pi\otimes T$；$g[P]$（Fisher/Hessian，$1/n_k$ 待统一）；$\mathcal E$；$j$；四项链 $\tfrac12d_F^2=\Sigma+O(\Sigma^2)$；
+E:\LOGIC AI\_集成推导\契约_容器场理论_v1.1.md:34: [mathcal E] | L1 | 容器 $\mathcal W$、$G$、$\mathcal E$、$j$、$H,I,\Delta S,A$ | `[导出]`（运动学）|
+E:\LOGIC AI\_集成推导\契约_容器场理论_v1.1.md:69: [mathcal E] $W=\pi\otimes T$；$g[P]$；$\mathcal E$；$j$；四项链 $\tfrac12d_F^2=\Sigma+O(\Sigma^2)$；锚 $A(q,e)=A(e,\nu)=0.5996$、$A(q,\nu)=1$（`[输入]`）；通道容器 $\mathcal W^\tau$：`[未使用于 ②-1]`，味结构候选。
+E:\LOGIC AI\_集成推导\总报告_信息约束动力学到大统一_v1.0.md:54: [双模] | 5 | NCG 承载 SU(5) 费米子 | no-go（$\mathbf{10}$ 非双模） |
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:73: [mathcal E] ## §4 缺口一：$\mathcal F,\mathcal E,G$ 的唯一化（局部已执行）
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:75: [mathcal E] **方程**：$\dot W=-G\nabla\mathcal F+J\nabla\mathcal E$；线性化：$-G\,{\rm Hess}\mathcal F+J\,{\rm Hess}\mathcal E=\mathcal L$。
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:81: [mathcal E] J\,{\rm Hess}\mathcal E=\mathcal L^{\rm nrev}.
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:84: [mathcal E] **数值核**（三态环，$p=0.5,0.7,0.9$）：$g_{\rm Fisher}\mathcal L^{\rm rev}$ 在切空间**对称**（特征值 $-13.5,-4.5$）⟹ ${\rm Hess}\mathcal F$ 对称 ⟹ **$\mathcal F$ 局部存在**；$\mathcal L^{\rm nrev}$ **反对称** ⟹ 是 Hamilton 流 ⟹ **$\mathcal E$ 局部存在**。
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:87: [mathcal E] \boxed{\ \text{局部唯一化：}\mathcal F,\mathcal E\ \text{由链＋Fisher 度量定（至多差常数）；}\textbf{全局函数（积分）未做.}\ }
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:91: [mathcal E] **剩下的**：全局 $\mathcal F(W)$、$\mathcal E(W)$ 的积分形式（沿流的路径积分），以及它们与框架 $H,F$ 的关系 `[未核]`。
+E:\LOGIC AI\_集成推导\执行_三支动力学身份_v1.0.md:131: [mathcal E] | $\mathcal F,\mathcal E,G$ | **局部唯一化完成**（Fisher 度量下 Hess 对称）| 全局函数；与 $H,F$ 的关系 |
+E:\LOGIC AI\_集成推导\执行_动力学方程_v1.0.md:58: [mathcal E] \boxed{\ \dot W\ =\ -\,G\,\nabla\mathcal F\ +\ J\,\nabla\mathcal E,\qquad G=G^{\sf T}\ (\text{耗散}),\quad J=-J^{\sf T}\ (\text{保守}).\ }
+E:\LOGIC AI\_集成推导\执行_动力学方程_v1.0.md:90: [mathcal E] | **$\mathcal F$、$\mathcal E$、$G$ 的唯一化** | 线性化必须复现链的谱（$\kappa$ 与各慢模）——一个逆问题 | **未做**（对可逆链有解；对驱动链要解 metriplectic 形式）|
+E:\LOGIC AI\_集成推导\执行_动力学方程_v1.0.md:104: [mathcal E] 1. **动力学方程的形式 = metriplectic**：$\dot W=-G\nabla\mathcal F+J\nabla\mathcal E$；平衡时 $J=0$。
+E:\LOGIC AI\_集成推导\推导记录1.md:2625: [mathcal E] 98: \boxed{\ \dot W=-\mathbb G\nabla\mathcal F+\mathbb J\nabla\mathcal E\ }
+E:\LOGIC AI\_集成推导\推导记录1.md:6571: [mathcal E] 34: | L1 | 容器 $\mathcal W$、$G$、$\mathcal E$、$j$、$H,I,\Delta S,A$ | `[导出]`（运动学）|
+E:\LOGIC AI\_集成推导\推导记录1.md:6606: [mathcal E] 69: $W=\pi\otimes T$；$g[P]$；$\mathcal E$；$j$；四项链 $\tfrac12d_F^2=\Sigma+O(\Sigma^2)$；锚 $A(q,e)=A(e,\nu)=0.5996$、$A(q,\nu)=1$（`[输入]`）；通道容器 $\mathcal W^\tau$：`[未使用于 ②-1]`，味结构候选。
+E:\LOGIC AI\_集成推导\推导记录1.md:8183: [mathcal E] 24: | 2 | 容器与四泛函 | 四项链 $\tfrac12d_F^2=\Sigma+O(\Sigma^2)$；$j$ 守恒；$\mathcal E$ |
+E:\LOGIC AI\_集成推导\推导记录1.md:9562: [E = ] 41:             E = np.zeros((m, m), dtype=complex); E[a, b] = 1.0
+E:\LOGIC AI\_集成推导\推导记录1.md:9591: [E = ] 70:         E = np.zeros((m, m), dtype=complex); E[a, b] = 1.0
+E:\LOGIC AI\_集成推导\推导记录1.md:9754: [E = ] Line 304:             E = [[0] * dim for _ in range(dim)]
+E:\LOGIC AI\_集成推导\推导记录1.md:9778: [E = ] Line 454:     E = [[Fraction(0) for _ in range(M)] for _ in range(M)]
+E:\LOGIC AI\_集成推导\推导记录1.md:9781: [E = ] Line 464:     E = [[Fraction(0) for _ in range(M)] for _ in range(M)]
+E:\LOGIC AI\_集成推导\推导记录1.md:9973: [双模] "description": "用≤100 行脚本重算单拷贝/加倍/边空间三种 H 的 order-zero/one 残差，并验 Λ•C^5 的双模结构。（推荐）",
+E:\LOGIC AI\_集成推导\推导记录1.md:10002: [双模] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n最小 NCG 检验：容器数据能否当谱三元组？\n只做四件秒级的事，不做完整扫描。\n  1) 复现 T(x0) 与 A/A' 维数（对照 验证_代数分解.py）\n  2) 单拷贝 C^12：order-zero 的维数 no-go\n  3) 边空间 C^144（W 自己的空间）：order-zero 与自然 gamma\n  4) 加倍 C^24（A 与 A* 并置）：order-
+E:\LOGIC AI\_集成推导\推导记录1.md:10065: [双模] 正确的 NCG 加倍需要 A 作用在两侧/双模上（Krajewski 图），不是简单并置。
+E:\LOGIC AI\_集成推导\推导记录1.md:10068: [双模] 5) Krajewski 多重度：A-A' 忠实双模的最小维数
+E:\LOGIC AI\_集成推导\推导记录1.md:10071: [双模] 即：H 至少 12 维才能做 A-A' 忠实双模（12 = 5 + 3 + 1+1+1+1）。
+E:\LOGIC AI\_集成推导\推导记录1.md:10072: [双模] H=C^12 的块结构 5,3,1,1,1,1 恰是这一最小双模。
+E:\LOGIC AI\_集成推导\推导记录1.md:10074: [双模] 自然的外代数候选：dim Lambda*C^5 = 32 = 2*4^2（k=4），且 32 可容纳上述双模（加 m11=1,m15=1）。
+E:\LOGIC AI\_集成推导\推导记录1.md:10092: [双模] D. A-A' 忠实双模最小 12 维，恰是 C^12 的块结构；但 KO-6 的 2k^2 排除 12。
+E:\LOGIC AI\_集成推导\推导记录1.md:10114: [双模] | 加倍 $C^{24}$ | order-zero 失败（$A$ 与 $A^*$ 并置时 $J$ 把 $A$ 映回自身）；正确加倍要双模/Krajewski |
+E:\LOGIC AI\_集成推导\推导记录1.md:10115: [双模] | Krajewski | $A$-$A'$ 忠实双模**最小 12 维**（恰是 $5,3,1,1,1,1$！）；但 KO-6 的 $2k^2$ 排除 12，最小 18；**32 $=\Lambda^\bullet\mathbb C^5$ 是自然候选** |
+E:\LOGIC AI\_集成推导\推导记录1.md:10121: [双模] 2. 你的框架自己给出的是一个 **SU(5) 味道的群** $PU(5)$；而费米子表示 $\bar5+\mathbf{10}$ 不在容器双模里，$\mathbf{10}=\Lambda^2\mathbf 5$ 必须来自**外代数**。
+E:\LOGIC AI\_集成推导\推导记录1.md:10140: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\nSU(5) / SO(10) 表示核算：5 口井 -> C^5 -> 外代数 Lambda*C^5 = C^32。\n只做标准表示论 + 显式 Clifford 构造，验证：\n  1) Lambda^k C^5 维数与 SU(5) 分解；\n  2) 费米子 Fock 空间上的 10 个 gamma 与 Cl(10)；\n  3) chirality gamma_F = (-1)^F
+E:\LOGIC AI\_集成推导\推导记录1.md:10301: [双模] "content": "# GUT 可行性表 v0.1 —— 信息约束动力学 × 大统一\n\n**日期**：2026-11-30\n**性质**：路线判定 + 候选构造，不是完成的理论。\n**契约**：GUT＋TOE 一起做；统一群让框架自己选；新结构允许，但逐条标 `[新增结构]` 并给自然性理由。\n**判词**：\n\n> 旧语言里 GUT 不可能；容器代数直接当 NCG 代数也不成立；但框架给出的两条线索——**$PU(5)=SU(5)/\\mathbb Z_5$
+E:\LOGIC AI\_集成推导\推导记录1.md:10446: [双模] - 我自己写了最小脚本 [verify_ncg_minimal.py](</E:/LOGIC AI/_集成推导/verify_ncg_minimal.py>)：复现 $A/A'$（$30/14$、$Z=6$、块 $5,3,1,1,1,1$）、单拷贝 order-zero no-go（实维 $60>28$）、边空间 order-zero 通过但 grading 卡住、Krajewski 最小双模 12。
+E:\LOGIC AI\_集成推导\推导记录1.md:10489: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n阶段 2：SU(5) 破缺——24 的 VEV、5 的 VEV、双重态-三重态劈裂、与 5 口井的对接。\n只做标准群论 + 一个框架特有的对接检验，不做数值拟合。\n\"\"\"\nimport numpy as np\nimport itertools\n\nnp.set_printoptions(precision=6, suppress=True)\nN = 5\n\n\n# 
+E:\LOGIC AI\_集成推导\推导记录1.md:10843: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n阶段 3：动力学与耦合\n  A) NCG 动力学可行性：su(5) 在 Lambda*C^5 上生成的代数 / 酉群是什么？\n     若酉群不是 SU(5)，则 NCG 的\"A 的酉群=规范群\"与 R1 的场内容不相容。\n  B) 一回路耦合统一：R1 的最小物质内容（3x16 + 24 + 5）跑 SM 的 beta，\n     解 M_GUT 与 alpha_GUT，
+E:\LOGIC AI\_集成推导\推导记录1.md:10923: [M_2] "new_string": "print(\"       （实际 8：两个单态 Lambda^0 与 Lambda^5 简并 -> 单态子空间给 M_2 交换子）\")",
+E:\LOGIC AI\_集成推导\推导记录1.md:10978: [M_2] （实际 8：两个单态 Lambda^0 与 Lambda^5 简并 -> 单态子空间给 M_2 交换子）
+E:\LOGIC AI\_集成推导\推导记录1.md:11026: [M_2] "content": "# 阶段 3：动力学与耦合判定（v1.0）\n\n**日期**：2026-11-30\n**对应**：[GUT可行性表_v0.1.md](GUT可行性表_v0.1.md) §8 阶段 3\n**脚本**：[verify_phase3_dynamics.py](verify_phase3_dynamics.py)\n**三个问题**：（1）NCG 动力学能否承载 R1 的场内容；（2）一回路耦合统一过不过；（3）统一作用量写出来，系数哪些能由框架给。\n
+E:\LOGIC AI\_集成推导\推导记录1.md:11583: [双模] 50: | 加倍 $\mathbb C^{24}$ | order-zero 失败；正确加倍要双模/Krajewski，不能简单并置 |
+E:\LOGIC AI\_集成推导\推导记录1.md:12073: [双模] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n阶段 5：NCG 兼容性判定\n  标准 NCG：A = ⊕ M_{n_i}(C)，U(A) = ∏ U(n_i)，李代数是 u(n) 的和（A 型）。\n  问：哪些 GUT 群能当 U(A)（或其无迹部分）？\n  1) SO(10)（D5）：dim 45, rank 5；sum u(n_i) 若 rank=5 则 dim<=25 <45 -> 不可能。\n  2) SU(5)（A
+E:\LOGIC AI\_集成推导\推导记录1.md:12112: [双模] 但费米子 = A-A° 双模。M5 的双模 V⊗W*（W 是 A-模，dim 5）：
+E:\LOGIC AI\_集成推导\推导记录1.md:12115: [双模] 10 = Lambda^2(5) 作为左模不可约，其交换子是 C，要做双模只能 10⊗1，
+E:\LOGIC AI\_集成推导\推导记录1.md:12117: [双模] => SU(5) 的 5bar+10 不是 A-A° 双模：标准 NCG 给不出 SU(5) 费米子。
+E:\LOGIC AI\_集成推导\推导记录1.md:12123: [双模] 16 = (4,2,1) + (4bar,1,2) = 4⊗2* + 4*⊗2*  -> 8+8 = 16  ✓ 双模
+E:\LOGIC AI\_集成推导\推导记录1.md:12124: [双模] Higgs (2,2,1) = 2R⊗2L* = 4  ✓ 双模
+E:\LOGIC AI\_集成推导\推导记录1.md:12146: [双模] SO(10)(D5) 不可能；SU(5)(A4) 群可以但 10 不是双模；
+E:\LOGIC AI\_集成推导\推导记录1.md:12157: [M_2] "content": "# 阶段 5：NCG 兼容性判定（v1.0）\n\n**日期**：2026-11-30\n**对应**：[GUT可行性表_v0.1.md](GUT可行性表_v0.1.md) §8 阶段 5\n**脚本**：[verify_phase5_ncg_compat.py](verify_phase5_ncg_compat.py)\n**问题**：标准 NCG 的规范群能容纳哪些 GUT？R2 的谱三元组能不能构造？\n\n---\n\n## §0 判词\n\n
+E:\LOGIC AI\_集成推导\推导记录1.md:12177: [双模] "new_string": "**判词**：容器几何给的是\"纯 $\\Lambda$ 的球/椭球\"，是**运动学舞台**；EH 仍是形式/约束，不是从容器导出的动力学。这与语料旧判决一致，但本轮是显式计算。\n\n### 2.6 NCG 兼容性 no-go（阶段 5）\n\n标准 NCG 的规范群是 $U(n)$ 的乘积（A 型）：$U(A)=\\prod U(n_i)$。于是\n\n| 群 | 类型 | 标准 NCG | 原因 |\n| :--- | :---: | :
+E:\LOGIC AI\_集成推导\推导记录1.md:12209: [M_2] "new_string": "| **R5 CFS 旋量化** | $W$ 核 | Krein 加倍/不定号 | 由谱簇 | 旋量 | 连续 Dirac 海 | 备选 |\n| **R6 Pati–Salam** | 井尺寸 4,2；NCG 兼容 | $A=M_4\\oplus M_2\\oplus M_2$；需 $m=8$ | $SU(4)\\times SU(2)^2$ | $\\mathbf{16}=8+8$ | 外代数偶部 | 非原生（缺 $m=8$） |",
+E:\LOGIC AI\_集成推导\推导记录1.md:12267: [M_2] 101: | **R6 Pati–Salam** | 井尺寸 4,2；NCG 兼容 | $A=M_4\oplus M_2\oplus M_2$；需 $m=8$ | $SU(4)\times SU(2)^2$ | $\mathbf{16}=8+8$ | 外代数偶部 | 非原生（缺 $m=8$） |
+E:\LOGIC AI\_集成推导\推导记录1.md:12280: [双模] "new_string": "$n_k=1$ 时 Fisher 度规 = 半径 2 的 $S^4$：$R=3$、$G=-\\tfrac34g$（数值偏差 $1.1\\times10^{-8}$）；$n_k=4,2,2,2,2$ 时椭球不是爱因斯坦空间（无迹偏离 $0.1306$）；洛伦兹构造 $g-2u\\otimes u$ 给 $(-,+,+,+)$ 号差但不是 EH 解。**EH 仍是形式/约束，不是从容器导出的动力学。** 见 [阶段4_引力与TOE_判定_v1.0.m
+E:\LOGIC AI\_集成推导\推导记录1.md:12342: [双模] "new_string": "| **4** | **引力/TOE 半边** | 判定：容器几何＝纯 Λ 球/椭球（$R=3$、$G=-\\tfrac34g$；椭球无迹 $0.1306$）；洛伦兹 $(-,+,+,+)$ 但非 EH 解；TOE 只剩谱作用量（阶段 5 修正：只能到 SM）（[阶段4_引力与TOE_判定_v1.0.md](阶段4_引力与TOE_判定_v1.0.md)） | ✅ |\n| **5** | **NCG 兼容性** | A 型定理：SO(10) 不可
+E:\LOGIC AI\_集成推导\推导记录1.md:12398: [双模] | **SU(5)** | $A_4$ | **❌（表示）** | 群可以（$A=M_5$），但 $\mathbf{\bar5}+\mathbf{10}$ 不是双模（$M_5$ 的双模只给 $\mathbf1,\mathbf5,\mathbf{24}$，无 $\mathbf{10}$） |
+E:\LOGIC AI\_集成推导\推导记录1.md:12400: [双模] | **Pati–Salam** | $A_3+A_1+A_1$ | **✅（不原生）** | $\mathbf{16}=8+8$ 是双模；但框架缺 $m=8$（井最大 4） |
+E:\LOGIC AI\_集成推导\推导记录1.md:12413: [双模] **九条 no-go**：①容器代数直接当 NCG；②NCG 承载 SU(5)（251 维酉群）；③最小 SU(5) 耦合统一；④标准 NCG 承载 SO(10)（A 型定理）；⑤标准 NCG 承载 SU(5) 费米子（$\mathbf{10}$ 非双模）；⑥PS 原生；⑦双重态–三重态劈裂；⑧三代；⑨引力动力学。
+E:\LOGIC AI\_集成推导\推导记录1.md:12437: [双模] "content": "# 信息约束动力学的大统一尝试：$\\mathbf{16}$ 场内容、3+2 破缺方向与九条 no-go\n\n**版本**：v1.0　**日期**：2026-11-30\n**性质**：尝试＋边界。正面结果与 no-go 同等重要；不声称\"完成大统一\"。\n**配套**：[GUT可行性表_v0.1.md](GUT可行性表_v0.1.md)（总表）、阶段 1–5 判定（[1](阶段1_三代来源_判定_v1.0.md)、[2](阶段2_SU5破缺势_
+E:\LOGIC AI\_集成推导\推导记录1.md:12704: [双模] | 5 | 标准 NCG 承载 SU(5) 费米子 | $\mathbf{10}$ 不是 $A$-$A^\circ$ 双模 |
+E:\LOGIC AI\_集成推导\推导记录1.md:14469: [双模] | 5 | NCG 承载 SU(5) 费米子 | 外代数 16 表示层已通；NCG 双模障碍仍在 | 部分保持 |
+E:\LOGIC AI\_集成推导\推导记录1.md:15085: [双模] "content": "# 信息约束动力学的大统一尝试（v2.0）：从 $\\mathbf{16}$ 场内容到 P1–P5 判决\n\n**版本**：v2.0　**日期**：2026-11-30\n**性质**：第二版。新增 P1–P5 的可判执行结果；不声称\"完成大统一\"。\n**前版**：[论文_GUT尝试_v1.0.md](论文_GUT尝试_v1.0.md)（正面六项与九条 no-go 的详细推导）。\n**执行记录**：[P1](P1_世代数回路数_结果_v1.0
+E:\LOGIC AI\_集成推导\推导记录1.md:15179: [双模] 3. **NCG 统一机器**：A 型定理（规范群必为 $U(n)$ 乘积）＋ order-zero/双模障碍；SO(10)（$D_5$）不可能，SU(5) 的 $\mathbf{10}$ 不是双模。**阻塞在机器类型。**
+E:\LOGIC AI\_集成推导\推导记录1.md:17305: [M_2] Line 256: **（5）慢过程有 3 个因果态。** $M_1=\{0,1\}$，$M_2=\{2,3\}$，$M_3=\{4\}$；lumpable 时因果态 = 状态，3 个。
+E:\LOGIC AI\_集成推导\推导记录1.md:17518: [M_2] "content": "# P1（修订 v1.1）：世代数 = 慢过程的因果态数，不是回路数\n\n**日期**：2026-11-30\n**修正缘起**：用户提醒\"多种亚稳态\"；核语料发现 [5状态_双向化_v1.3](</E:/LOGIC AI/从信息约束到物理世界/5状态_双向化_v1.3.md>) 已把\"$c=3$\"判为错误计数。\n**取代**：[P1_世代数回路数_结果_v1.0.md](P1_世代数回路数_结果_v1.0.md)。\n\n---\n\n#
+E:\LOGIC AI\_集成推导\推导记录1.md:17570: [M_2] "new_string": "## 3 P1（v1.1 修正）：世代数 = 慢过程因果态数（条件成立）\n\nv1.0 的\"世代数 = 回路数\"用错了计数：有向回路数 $c=E-V+1=3$ 把两个热力学平凡的 2-环算了进去。语料 v1.3 的双向化修正：5 状态两环+桥的非平凡回路数\n\n$$\nc_{\\rm nontrivial}=E_{\\rm undirected}-V+1=5-5+1=1,\n$$\n\n只有 1 条 5-环亲和非零（2-环亲和恒为 0）—
+E:\LOGIC AI\_集成推导\推导记录1.md:17638: [双模] 160: | 5 | 标准 NCG 承载 SU(5) 费米子 | no-go | no-go（10 非双模）；外代数 16 表示层已通 |
+E:\LOGIC AI\_集成推导\推导记录1.md:17782: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\},
+E:\LOGIC AI\_集成推导\推导记录1.md:19961: [E = ] CHI_BASE = 2.841772
+E:\LOGIC AI\_集成推导\推导记录1.md:20045: [E = ] CHI_BASE = 2.841772
+E:\LOGIC AI\_集成推导\推导记录1.md:20138: [E = ] SE = (-1, 1, -1)
+E:\LOGIC AI\_集成推导\推导记录1.md:20140: [E = ] DSM_E = math.log(3.0) + sum(
+E:\LOGIC AI\_集成推导\推导记录1.md:20143: [E = ] if p > 0)  # = ln3 - H(褰掍竴鍖栬川閲忔瘮 e)锛屼慨姝ｏ細蹇呴』鍏堝綊涓€鍖?CHI_BASE = 2.2277
+E:\LOGIC AI\_集成推导\推导记录1.md:20450: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n纤维丛 GUT：数值校验\n  纤维：5 因果态（5 井）-> C^5 -> Λ*C^5 = 32 = 16 + 16bar；16 = 1 + 5bar + 10\n  24 = 5⊗5bar - 1，⟨24⟩=diag(-2,-2,-2,3,3) 把 5 劈成 3+2\n  底：味结构 3 类（3 代）\n  总空间：3 × 16 = 48 = 三代 SM 内容（含 ν_R）\n\"
+E:\LOGIC AI\_集成推导\推导记录1.md:20507: [E = ] "new_string": "gens = []\nfor i in range(5):\n    for j in range(i + 1, 5):\n        E = np.zeros((5, 5), complex); E[i, j] = 1; E[j, i] = 1\n        gens.append(E)\n        F = np.zeros((5, 5), complex); F[i, j] = 1j; F[j, i] = -1j\n      
+E:\LOGIC AI\_集成推导\推导记录1.md:20508: [E = ] "old_string": "gens = []\nfor i in range(5):\n    for j in range(i + 1, 5):\n        E = np.zeros((5, 5)); E[i, j] = 1; E[j, i] = 1\n        gens.append(E)\n        F = np.zeros((5, 5)); F[i, j] = 1j; F[j, i] = -1j\n        gens.append(F)\n
+E:\LOGIC AI\_集成推导\推导记录1.md:20841: [双模] "content": "# 总报告：信息约束动力学的大统一尝试（v1.0 收口）\n\n**日期**：2026-11-30\n**性质**：收口报告。把 2026-11 的全部执行（GUT v1.0/v2.0、P1–P5、味结构、纤维丛）合成一份完整交代。\n**声称范围**：按《逻辑系列文导读》口径——**结构 + no-go，不含数值预言**；物理是分支，GUT 是子分支，味结构是旁挂模块。\n\n---\n\n## 摘要\n\n信息约束动力学（两公设：条件独立＋平稳性；
+E:\LOGIC AI\_集成推导\推导记录1.md:21521: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n一般 ε-机（带 emission）的四泛函秩：\n  状态 s=0..M-1；转移 T[s,s']（softmax）；发射 E[tau|s]（softmax，K 个符号）。\n  前向 P_f(tau|s)=E[tau|s]；边缘 Pbar=sum_s pi_s E(.|s)；\n  反向 P_b(tau|s')=sum_s (pi_s T[s,s']/pi_s') E[tau|s]
+E:\LOGIC AI\_集成推导\推导记录1.md:21576: [E = ] Markov 特例（E = T，确定性发射）
+E:\LOGIC AI\_集成推导\推导记录1.md:22653: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n② 一般 ε-机（带 emission）的 alpha-族\n  状态 s=0..M-1；转移 T（softmax）；发射 E[tau|s]（softmax，K 符号）\n  前向 E[s]；边缘 Pbar=sum_s pi_s E[s]；\n  反向 P_b[tau|s']=sum_s (pi_s T[s,s']/pi_s') E[tau|s]\n  H_a   = sum pi_s
+E:\LOGIC AI\_集成推导\推导记录1.md:23525: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n⑤ 扩展到 d=5（5 因果态 / SU(5) 纤维）：\n  复用 d=3 脚本的 cQAC 实现：\n    I3/Cijk（相对熵偏斜）、SLD、J、Z、Ztil、S。\n  构造 5x5 的 24 个 SU(5) 生成子（Gell-Mann 型）：\n    - 10 对 off-diagonal（对称+反对称各 1），共 20；\n    - 4 个对角 Cartan 生成子
+E:\LOGIC AI\_集成推导\推导记录1.md:26481: [M_2] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n② 24 的 split 分量进 RGE：50/50bar（标量）split + 24 的 (8,1),(1,3)（标量）split\n  三标度：MZ -> M_I（SM）-> M_24（SM+db50）-> M_GUT（SM+db50+db24）\n  条件 α1=α2=α3 于 M_GUT（对 lnM_24、lnM_GUT 线性）。\n  24 的标量分量：(8,1,0) T3=
+E:\LOGIC AI\_集成推导\推导记录1.md:26521: [M_2] 最大 M_GUT 解：(6,3,1/3) @ M_I=1.57e+13, M_24=1.65e+13
+E:\LOGIC AI\_集成推导\推导记录1.md:28019: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n内容计数原理 ②③④⑤：\n  ② MaxEnt/等分：v=M_P/N vs v=M_P/lnN vs v=M_P/√N\n  ③ 归一化\n  ④ v/M_GUT = 24/(2π)?  M_GUT = v·2π/24?\n  ⑤ 其他标度：M_EW、de Sitter\n\"\"\"\nimport numpy as np\n\nM_P = 1.2209e19\nM_EW = 24
+E:\LOGIC AI\_集成推导\推导记录1.md:28057: [E = ] - 等分（N 个独立态，每个 k_BT）：E = N k_BT => v = k_BT = M_P/N  （用 N）
+E:\LOGIC AI\_集成推导\推导记录1.md:28058: [E = ] - 热力学（S=lnN）：E = T S => v = T = M_P/lnN （用 lnN，给 1.7e18）
+E:\LOGIC AI\_集成推导\推导记录1.md:28674: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n信息约束动力学主线 toy：\n  ① 5 状态链的连续时间主方程（生成元 Q）\n  ② 自然梯度流/自由能耗散（H 定理）\n  ③ Kramers-Moyal 扩散极限 -> Fokker-Planck\n\"\"\"\nimport numpy as np\n\nnp.random.seed(0)\n\n# ---------- 5 状态可逆链（LDB，Gibbs 稳态）---
+E:\LOGIC AI\_集成推导\推导记录1.md:28705: [E = ] E = [0.  1.  1.2 2.  2.2]
+E:\LOGIC AI\_集成推导\推导记录1.md:29101: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n非阿贝尔支动力学：纤维丛 YM 的数值验证\n  1) su(5) 生成子（24，反厄米）\n  2) 纤维联络 A_μ、场强 F_μν、规范变换、tr(F²) 不变\n  3) 无质量（YM 规范不变）vs 热力学 Proca（破缺规范不变）\n  4) 场方程/Bianchi（结构）\n  5) cQAC Q=g-iF/2 的非阿贝尔结构\n\"\"\"\nimport numpy
+E:\LOGIC AI\_集成推导\推导记录1.md:29159: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n非阿贝尔支动力学：修正的检验（局域规范变换）\n  要点：YM 的规范不变性/无质量 vs Proca 的局域破缺，必须用 ∂θ≠0 的局域变换。\n\"\"\"\nimport numpy as np\n\nnp.random.seed(2)\nn = 5\n\ndef su5_gen():\n    gens = []\n    for i in range(n):\n      
+E:\LOGIC AI\_集成推导\推导记录1.md:29385: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n规范场支：有效（IR）理论推导\n  ① 连续极限（密度/电流/亲和 f=∇μ）\n  ② 线性响应/Onsager：σ、g²=通道电导；\"单一 g²\"只在有效层\n  ③ Proca/London 质量：谱隙/弛豫\n  ④ 变分/Legendre\n  ⑤ MSR 路径积分（随机量子化）\n\"\"\"\nimport numpy as np\n\nnp.random.seed
+E:\LOGIC AI\_集成推导\推导记录1.md:30153: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\n规范场支动力学：从头重新推导（数值验证）\n  1) 微观：主方程、LDB、边亲和、电流\n  2) 谱隙（弛豫/屏蔽）-> Proca/London 质量\n  3) 线性响应 -> Onsager σ -> g²=1/σ\n  4) 连续：lattice gas -> 扩散-漂移（标量场极限）\n  5) 规范不变性：能量平移、F 不变、LDB 平坦\n  6) 变分/Proca/
+E:\LOGIC AI\_集成推导\推导记录1.md:30184: [E = ] E = [0.  1.  1.2 2.  2.2]
+E:\LOGIC AI\_集成推导\推导记录1.md:31268: [双模] 15: | 1 | NCG/谱三元组装 GUT（A 型定理） | 硬（定理/计数） | **[valid]** | $U(A)=\prod U(n_i)$：SO(10) 维/秩不够；SU(5) 的 $\mathbf{10}$ 非双模。标准谱三元组封死，群基有效场论不受影响 |
+E:\LOGIC AI\_集成推导\推导记录1.md:31290: [双模] 37: - **独立重推**：A 型定理 $U(A)=\prod_i U(n_i)$。SO(10)：$D_5$，$\dim45$、rank 5；$\sum n_i=5\Rightarrow\dim\le\sum n_i^2\le25<45$ ⇒ 不可能。SU(5)：群可（$A=M_5$），但 $\mathbf{\bar5}+\mathbf{10}$ 不是 $A$-$A^\circ$ 双模（$\mathbf{10}=\Lambda^2\mathbf5$ 非双模）⇒ 费米子不行。
+E:\LOGIC AI\_集成推导\推导记录1.md:34722: [E = ] "content": "# -*- coding: utf-8 -*-\nr\"\"\"\nSM 子代数 ⊂ su(5) 与 Berry 曲率结构\n  1) su(5) 24 生成子；SM = SU(3)×SU(2)×U(1)（12 维）；coset = 12（X,Y）\n  2) 子代数封闭性/[SU(3),SU(2)]=0/U(1) 对易\n  3) 5、10、16、24 的 SM 分解\n  4) 非阿贝尔 Berry 曲率：5 维简并子空间的 WZ；SM 方向上的场
+E:\LOGIC AI\_集成推导\改容器到矩阵代数_重新起_v1.0.md:177: [M_2] **设置**：$M_e=e^{it\hat A_e}$，$\hat A_e$ Hermite 无迹、归一；$H=M_1M_2M_3$。
+E:\LOGIC AI\_集成推导\更正_全书定理4.1是错的_v1.0.md:14: [mathcal E] 定义 4.5：$\mathcal E=\{W:W=W^{\sf T}\}$。
+E:\LOGIC AI\_集成推导\更正_全书定理4.1是错的_v1.0.md:15: [mathcal E] 命题 4.4：$\mathrm{codim}\,\mathcal E=m(m-1)/2$ ✓（**这条对**，纯计数）。
+E:\LOGIC AI\_集成推导\更正_全书定理4.1是错的_v1.0.md:16: [mathcal E] **定理 4.1**：$\Theta$ 保持 Fisher 度规，**当且仅当** $W\in\mathcal E$。
+E:\LOGIC AI\_集成推导\核对_复数化与两条根据_v1.0.md:166: [M_2] - 交换子：$M_3\oplus M_2\oplus M_1$（复）⟹ $U(3)\times U(2)\times U(1)$ ✓
+E:\LOGIC AI\_集成推导\破缺是Higgs吗_v1.0.md:20: [M_2] | **1** | $\hat w\in M_2(\mathbb C)$ 在 $SU(2)$ 下分解为 $\mathbf 1\oplus\mathbf 3$（$4=1+3$）⟹ **它确实含一个伴随标量** | **✓** |
+E:\LOGIC AI\_集成推导\破缺是Higgs吗_v1.0.md:35: [M_2] M_2(\mathbb C)\ =\ \underbrace{\mathbf 1}_{\text{迹}}\ \oplus\ \underbrace{\mathbf 3}_{\text{无迹}}\qquad(4=1+3).
+E:\LOGIC AI\_集成推导\破缺是Higgs吗_v1.0.md:152: [M_2] > **对的那一半**：$\hat w\in M_2(\mathbb C)=\mathbf 1\oplus\mathbf 3$，**确实含一个伴随标量**；而伴随 VEV 破缺 $U(2)$ 后，规范玻色子的质量由 $m^2_{ab}\propto\mathrm{tr}([T_a,\hat w][T_b,\hat w]^\dagger)$ 给出——**破缺方向得质量、稳定化子方向保持无质量（光子）**。**所以"不给质量"那句撤回：给质量。**
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:19: [M_2] | **2** | **联合本征空间维数 $(3,2,1)$ 时：$\dim\mathcal A'=14=3^2+2^2+1^2$** ⟹ $\mathcal A'=M_3\oplus M_2\oplus M_1$ | `[算]` |
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:58: [M_6] | $\dim\mathcal A$ | **36** $=n^2$（满 $M_6$） |
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:78: [M_2] \boxed{\ \dim\mathcal A'=14=9+4+1\ \Longrightarrow\ \mathcal A'=M_3\oplus M_2\oplus M_1\ }
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:81: [M_2] **故机制成立**：$\{T^\tau\}$ 的**联合本征空间**维数为 $(3,2,1)$ 时，交换子恰是 $M_3\oplus M_2\oplus M_1$。
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:118: [M_2] | **实**（概率核，对称） | $M_3(\mathbb R)\oplus M_2(\mathbb R)\oplus M_1(\mathbb R)$ | $O(3)\times O(2)\times O(1)$ | **4** |
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:119: [M_2] | **复**（振幅核，Hermite） | $M_3(\mathbb C)\oplus M_2(\mathbb C)\oplus M_1(\mathbb C)$ | $U(3)\times U(2)\times U(1)$ | **14** |
+E:\LOGIC AI\_集成推导\算符号代数_群能否出现_v1.0.md:227: [M_2] > **算出来了：一般单元下 $\dim\mathcal A'=1$——框架对规范群是沉默的；而联合本征空间维数为 $(3,2,1)$ 时 $\dim\mathcal A'=14=3^2+2^2+1^2$，即 $M_3\oplus M_2\oplus M_1$。机制成立。**
+E:\LOGIC AI\_集成推导\蒸馏_真核心_v1.0.md:75: [mathcal E] \displaystyle \ln\frac{M_P}{\mu}\;=\;\sqrt{\sum_{e\in\mathcal E}\arcsin^2\chi_e}\;\approx\;0.807\sqrt{E}
+E:\LOGIC AI\_集成推导\蒸馏_真核心_v1.0.md:77: [mathcal E] \text{其中 } \mathcal E \text{ 是容器图的边集},\ \chi_e \text{ 是边 } e \text{ 的稳态不对称度},\ E=|\mathcal E|.\\[4pt]
+E:\LOGIC AI\_集成推导\计数口径裁决申请_混合角与CP相位（v1.0）.md:42: [M_2] **证据 3（味机商链是 $K_3$）**：§5.6 的三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$ 之间只有三条块间边，且首尾相接：$M_1\to M_3\to M_2\to M_1$（有向三环，底层图 $K_3$）。于是 $E=3$、回路秩 $=1$：三条边、一个环。
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:17: [双模] **边界（干净的 no-go）**：标准 NCG 的规范群必为 $U(n)$ 乘积（A 型），故 SO(10)（$D_5$）不可能、SU(5) 的 $\mathbf{10}$ 不是双模、Pati–Salam 兼容但不原生；最小 SU(5) 的一回路耦合统一失败（$M_{\rm GUT}\sim10^{13}$ GeV、$\alpha_s(M_Z)\sim0.071$）；容器几何是纯 $\Lambda$ 的球/椭球，EH 未导出；三代是输入；双重态–三重态劈裂是 fine-tu
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:187: [双模] | SU(5) | $A_4$ | ❌（表示） | $\mathbf{\bar5}+\mathbf{10}$ 不是双模：$M_5$ 的双模只给 $\mathbf1,\mathbf5,\mathbf{\bar5},\mathbf{24}$，无 $\mathbf{10}$ |
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:189: [双模] | Pati–Salam | $A_3+A_1+A_1$ | ✅（不原生） | $\mathbf{16}=8+8$ 是双模；但框架缺 $m=8$（井最大 4） |
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:294: [双模] - 标准谱三元组：SO(10) 不可能（A 型定理）、SU(5) 的 $\mathbf{10}$ 不是双模、PS 兼容但不原生。`[no-go]`
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:341: [双模] | 5 | 标准 NCG 承载 SU(5) 费米子 | $\mathbf{10}$ 不是双模（阶段 5）|
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v1.0.md:391: [双模] | [verify_phase5_ncg_compat.py](verify_phase5_ncg_compat.py) | A 型定理、SU(5) 双模障碍、PS 兼容、框架原生差距 |
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v2.0.md:63: [M_2] 5 状态两环+桥的慢过程亚稳块 $M_1=\{0,1\},M_2=\{2,3\},M_3=\{4\}$，lumpable 时因果态 = 状态：**3 个因果态**。语料的连接是"3 个因果态（C-J3，Myhill–Nerode）$\leftrightarrow$ 3 个世代"。
+E:\LOGIC AI\_集成推导\论文_GUT尝试_v2.0.md:162: [双模] | 5 | 标准 NCG 承载 SU(5) 费米子 | no-go | no-go（10 非双模）；外代数 16 表示层已通 |
+E:\LOGIC AI\_集成推导\论文骨架_容器场理论_v1.0.md:24: [mathcal E] | 2 | 容器与四泛函 | 四项链 $\tfrac12d_F^2=\Sigma+O(\Sigma^2)$；$j$ 守恒；$\mathcal E$ |
+E:\LOGIC AI\_集成推导\阶段3_动力学与耦合_判定_v1.0.md:29: [M_2] | $\mathfrak{su}(5)$ 在 $\Lambda^\bullet\mathbb C^5$ 上的交换子维数 | **8** | $\Lambda^0$ 与 $\Lambda^5$ 两个单态简并 $\Rightarrow$ 单态子空间给 $M_2$ 交换子 |
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:20: [双模] | **SU(5)** | $A_4$ | **❌（表示）** | 群可以（$A=M_5$），但 $\mathbf{\bar5}+\mathbf{10}$ 不是 $A$-$A^\circ$ 双模 |
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:22: [M_2] | **Pati–Salam** | $A_3+A_1+A_1$ | **✅（但不原生）** | $A=M_4\oplus M_2\oplus M_2$；$\mathbf{16}=8+8$ 是双模；框架缺 $m=8$ |
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:40: [M_2] - **Pati–Salam**：$\mathfrak u(4)\oplus\mathfrak u(2)\oplus\mathfrak u(2)$；$A=M_4\oplus M_2\oplus M_2$ 给 $U(4)\times U(2)^2$，无迹部分 $\to SU(4)\times SU(2)^2$。群可以。
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:47: [双模] M5 的 $A$-$A^\circ$ 双模（$V$ = 定义模，$\dim5$）：
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:49: [双模] | 双模 | 维数 | 不可约分量 |
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:56: [双模] **没有 $\mathbf{10}$。** $\mathbf{10}=\Lambda^2\mathbf 5$ 作为左模不可约，其交换子是 $\mathbb C$；要做双模只能 $10\otimes1$，需要 $A$ 含 $M_{10}$——那时 $U(10)\ne SU(5)$。所以 $\mathbf{\bar5}+\mathbf{10}$ 不是任何 A 型代数的双模。
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:71: [2_L] (\mathbf 2,\mathbf 2,\mathbf 1)=2_R\otimes2_L^*=4\ \checkmark
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:129: [双模] | 5 | 标准 NCG 承载 SU(5) 费米子 | $\mathbf{10}$ 不是双模（阶段 5） |
+E:\LOGIC AI\_集成推导\阶段5_NCG兼容性_判定_v1.0.md:164: [双模] **标准 NCG 的规范群必是 A 型乘积：能做 SM，不能做 GUT。SO(10) 非 A 型、SU(5) 的 10 不是双模、PS 不原生——三条路都堵死。GUT 只能停在群基有效场论；下一步是把"正面 6 项 + 九条 no-go"写成可发表的链。**
+E:\LOGIC AI\_集成推导\非阿贝尔动力学方程_链条_v1.0.md:98: [mathcal E] \boxed{\ \dot W=-\mathbb G\nabla\mathcal F+\mathbb J\nabla\mathcal E\ }
+E:\LOGIC AI\_集成推导\信息约束动力学\AF_SM作用检验报告_v1.0.md:51: [双模] - **⇒ 论文的否证范围收窄**：否证的是"把 $\Lambda^\bullet$ 的自然外幂作用当作 $A_F$ 的双模"；SM 作用本身可以，但它是 **CCM 的输入**（超荷指派是模型输入），不是从 $\Lambda^\bullet$ 导出。
+E:\LOGIC AI\_集成推导\信息约束动力学\H4复算报告_v1.0.md:64: [双模] **外幂表示不是双模。** order-zero 的 NCG 含义是：$J\pi(b)J^{-1}$ 必须落在左作用的交换子里（右作用与左作用对易）。对 $\Lambda^\bullet\mathbb C^5$：
+E:\LOGIC AI\_集成推导\信息约束动力学\H4复算报告_v1.0.md:70: [双模] **⇒ order-zero 对任何 $J$、任何 $D$ 都不成立。**这与 §9.4.7 的"左作用 $\Lambda^p(a)\ne\bar a$"是同一事实的两个表述：外幂是单边作用，不是双模。
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG可行性收窄_核对与更新_v1.0.md:79: [M_2] M_3(\mathbb C)\oplus M_2(\mathbb C)\subset M_5(\mathbb C).
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG可行性收窄_核对与更新_v1.0.md:82: [M_2] 而 $A_F=\mathbb C\oplus\mathbb H\oplus M_3(\mathbb C)$ 中：$M_3(\mathbb C)$ 已有；$\mathbb H$ 是 $M_2(\mathbb C)$ 的**四元数实形式**；$\mathbb C$ 是整体 $U(1)$。**⇒ 收窄后的具体问题变为**：
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG可行性收窄_核对与更新_v1.0.md:84: [M_2] > ICD 的内容结构（$5=3+2$ 的分解与其实结构）是否自然地把 $M_2(\mathbb C)$ 的实结构定成四元数的（$\mathbb H$）？
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG可行性收窄_核对与更新_v1.0.md:108: [M_2] | 0.3 NCG 对照 | 收窄为**可行性问题**：3.1 图自同构路线（初步为否）+ 3.2 内容代数路线（$M_3\oplus M_2$ 的四元数实结构） |
+E:\LOGIC AI\_集成推导\信息约束动力学\NCG可行性收窄_核对与更新_v1.0.md:121: [M_2] \textbf{可行性收窄}：\text{图自同构路线初步为否（}S_4\times(S_2)^4\text{ 有限）；内容代数路线（}M_3\oplus M_2\text{ 的四元数实结构）是具体可测的问题};\\
+E:\LOGIC AI\_集成推导\信息约束动力学\三处真空白_执行报告_v1.0.md:45: [M_2] | $M_2$ | $SU(2)\times U(1)$ | 否（多 $U(1)$） |
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v6.0.md:1429: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\}.
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:1606: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\}.
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:1685: [M_2] 味机的商链。 §5.6.2 的三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$ 之间只有三条块间边，且首尾相接：
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:1688: [M_2] M_1\to M_3\to M_2\to M_1.
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2495: [M_2] 但这一接触点在代数层面不成立，必须如实记录两条否证（下文）。这里先收窄否证的范围：被否证的是"把 $\Lambda^\bullet$ 的自然外幂作用 $\pi(E_{ij})=a_i^{\dagger}a_j$ 当作 $A_F$ 的双模"——该作用的交换子只有六维（块对角），order-zero 对任何 $J$ 都失败（残差 $4.00$）。而 $A_F$ 的 SM 作用（按 $\mathbf{16}$ 的 SM 分解：超荷相位、$SU(2)$ 二重态、$SU(3)$ 三重态
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0.md:2502: [双模] ⇒ 本文的记录分三层。表示层：$\Lambda^{\rm even}\mathbb C^5=\Lambda^0\oplus\Lambda^2\oplus\Lambda^4=1+\bar3+6+1+2+\bar3=16$ 与 CCM 有限三元组的一代费米子表示（含右手中微子）逐项一致，超荷逐项正确。构造层：CCM 的有限空间不是 $\mathbf{16}\oplus\overline{\mathbf{16}}$ 的不可约表示空间，而是左右对称代数 $\mathcal A_{LR
+E:\LOGIC AI\_集成推导\信息约束动力学\信息约束动力学初探_论文_v7.0_truncated.md:1541: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\}.
+E:\LOGIC AI\_集成推导\信息约束动力学\复核评审第三轮_判定修正_v1.0.md:4: [双模] **评审意见**：① 自同构对象写错；② "交换子通过"是第二次真空胜利（24 实维只证无重数）；③ 双模失败可能是结构性的（左作用是复合而非共轭）；残差 1.0 不是不变量。
+E:\LOGIC AI\_集成推导\信息约束动力学\复核评审第三轮_判定修正_v1.0.md:26: [M_2] **修正 1（标签错误）**：表中"$Y=0$ 块 → 交换子 4（$M_2(\mathbb C)$）"——$M_2(\mathbb C)$ 是 **8 实维**；4 实维对应的是**对角 $\mathbb C^2$**。标签与数字对不上，已确认。
+E:\LOGIC AI\_集成推导\信息约束动力学\复核评审第三轮_判定修正_v1.0.md:75: [双模] **⇒ NCG 的公理（双模、order-one）是代数级的；自然外代数作用只在酉群层面与共轭表示一致，在代数层面不等价。所以"$\Lambda^\bullet\mathbb C^5$ 导出表示"在代数层面不成立。**
+E:\LOGIC AI\_集成推导\信息约束动力学\复核评审第三轮_判定修正_v1.0.md:79: [双模] - 双模失败**不是**"右作用约定没写对"，而是**左作用本身不是 CC 的**；
+E:\LOGIC AI\_集成推导\信息约束动力学\复核评审第三轮_判定修正_v1.0.md:94: [双模] | ③ 双模 | **结构性失败**（左作用是多项式，非共轭） | **未通过** |
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:1: [双模] # 天级判定执行结果：3+2 输入性、交换子、双模公理的失败
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:5: [双模] **执行结果**：**① 3+2 确认是输入（五井不强制）；② 交换子检验通过（表示内容正确）；③ 但双模公理 $[a,JbJ^*]=0$ 在朴素构造下失败（残差 1.0）——order-one 最小检验因此被阻塞在"双模结构"这一前置条件上。按 kill criteria：月级投入暂缓，先修双模约定（一天）或回种子 B。**
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:35: [M_2] | $0$ | 2（$\nu_R,\nu_R^c$） | 4（$M_2(\mathbb C)$） |
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:43: [M_2] - 唯一的"额外"是 $\nu_R,\nu_R^c$ 两态的 $M_2(\mathbb C)$（Majorana 方向）；
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:50: [双模] ## 三、但发现一个前置条件的失败：双模公理
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:67: [双模] 朴素的构造是"自然 $u(3)\oplus u(2)$ 作用 + Hodge $J$"。失败的原因是：**反粒子侧应携带共轭（右）作用，而不是同一个自然作用**。奇部虽然作为表示内容承载共轭表示（前面已验证），但作为**双模**它的作用约定必须是右作用 $J b J^*$——这需要显式指定 $J$ 在两部之间的配对，而不是直接用 Hodge 星。
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:69: [双模] **⇒ 这不是"路线死"的判据，而是"构造还没到那一步"的判据**：双模结构需要单独构造（$J$ 作为左右部的配对），而这一步是 CC 构造里最精细的部分。
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:73: [双模] order-one $[[D,a],JbJ^*]=0$ 以双模结构为前提。**前置条件（双模公理）不成立，order-one 最小检验无法给出有意义结论**——按 kill criteria，这不算"无解"，算"测试条件未满足"。
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:83: [双模] | ③ 双模公理 $[a,JbJ^*]=0$ | **失败**（残差 1.0） | **前置条件未满足** |
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:88: [双模] 1. **修双模约定（1–2 天）**：显式构造 $J$ 作为"粒子-反粒子配对"（用 $S$ 的偶-奇块 $A,B$ 与自然作用组合），使 $[a,JbJ^*]=0$ 成立；
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:101: [双模] \textbf{判定③}：\text{双模公理在朴素构造下失败（残差 1.0）——反粒子侧需共轭（右）作用};\\
+E:\LOGIC AI\_集成推导\信息约束动力学\天级判定_执行结果_v1.0.md:103: [双模] \textbf{⇒ 结论}：\text{按 kill criteria，月级投入暂缓；先用 1–2 天修双模约定，修成再投，修不成回种子 B}.
+E:\LOGIC AI\_集成推导\信息约束动力学\正文_5.6_味机内容补写_v2.0.md:23: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\}.
+E:\LOGIC AI\_集成推导\信息约束动力学\白纸核对_味机三因果态_v1.0.md:13: [M_2] | **1** | C1_class_causal L81 | "B 味机：5 状态两环+桥（味 landscape）；慢过程亚稳块 $M_1=\{0,1\},M_2=\{2,3\},M_3=\{4\}$；**3**；给定亚稳分解/lumpable，Myhill–Nerode：3 类；C-J3 自动机 3 态两两可分（本件脚本 §3）。`[条件 given 慢过程]`" |
+E:\LOGIC AI\_集成推导\信息约束动力学\白纸核对_味机三因果态_v1.0.md:32: [M_2] \text{亚稳块 }M_1=\{0,1\},\ M_2=\{2,3\},\ M_3=\{4\}\\
+E:\LOGIC AI\_集成推导\信息约束动力学\计数口径裁决_核对与处理_v1.0.md:33: [M_2] 味机三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$ 之间的块间边（由七条微状态边投影）：
+E:\LOGIC AI\_集成推导\信息约束动力学\计数口径裁决_核对与处理_v1.0.md:36: [M_2] M_1\to M_3,\qquad M_3\to M_2,\qquad M_2\to M_1.
+E:\LOGIC AI\_集成推导\信息约束动力学\评审剩余指控_语料核对_v1.0.md:62: [M_2] > "B 味机：5 状态两环+桥；慢过程亚稳块 $M_1=\{0,1\},M_2=\{2,3\},M_3=\{4\}$；**3**；**给定亚稳分解/lumpable**，Myhill–Nerode：3 类"
+E:\LOGIC AI\_集成推导\信息约束动力学\费米子与手征_白纸清单_v1.0.md:57: [双模] | E2 | 型-A 定理：$U(A)=\prod U(n_i)$——SM ✅、$SU(5)$ ❌（$\bar5+10$ 非双模）、$SO(10)$ ❌（$D_5$：rank 5 ⇒ $\dim\le25<45$）、Pati–Salam ✅ 但不原生（缺 $m=8$ 井） | `阶段5`、`R_no_go_ledger` #1/#4 | `[valid]` |
+E:\LOGIC AI\_集成推导\信息约束动力学\费米子与手征_白纸清单_v1.0.md:64: [双模] | F1 | 本轮验证：$(H,\gamma,J)$ 的 KO-dim 符号组 $(+1,+1,-1)$ 成立；Majorana 扇区是"空胜利"；双模公理在朴素构造下失败——与 E 组结论一致（封存的是机器） | 已记录 |
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:1606: [M_2] M_1=\{0,1\},\qquad M_2=\{2,3\},\qquad M_3=\{4\}.
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:1685: [M_2] 味机的商链。 §5.6.2 的三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$ 之间只有三条块间边，且首尾相接：
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:1688: [M_2] M_1\to M_3\to M_2\to M_1.
+E:\LOGIC AI\_集成推导\信息约束动力学\归档\信息约束动力学初探_论文_v7.0_定稿_20261205.md:2495: [M_2] 但这一接触点在代数层面不成立，必须如实记录两条否证（下文）。这里先收窄否证的范围：被否证的是"把 $\Lambda^\bullet$ 的自然外幂作用 $\pi(E_{ij})=a_i^{\dagger}a_j$ 当作 $A_F$ 的双模"——该作用的交换子只有六维（块对角），order-zero 对任何 $J$ 都失败（残差 $4.00$）。而 $A_F$ 的 SM 作用（按 $\mathbf{16}$ 的 SM 分解：超荷相位、$SU(2)$ 二重态、$SU(3)$ 三重态
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\D_动力学层.md:439: [mathcal E] | 20 | 三重投影（引用） | $H\ge S_{vN}$、$\Delta S\le S_q$、$\mathrm{JS}\le JQ$；$H(P)-S_{vN}(\rho)=S(\rho\|\mathcal E(\rho))$ | 引 | 无（本处） | 引文级，本处不判 |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\E_全书v4骨架.md:20: [mathcal E] | 4 | 容器 | 命题 4.1 $\mathcal W$ 是以 $\mathcal P$ 为底的纤维丛；命题 4.2 Fisher 度规可加（**引用**）；命题 4.3 $g_{ij,kl}=\delta_{ik}\delta_{jl}/w_{ij}$；命题 4.4 $\operatorname{codim}\mathcal E=m(m-1)/2$；定理 4.1 平衡 $\iff$ 时间反演为等距；命题 4.5 $d_F$ 在边界发散 | 3（用 $d_F$） |
+E:\LOGIC AI\_集成推导\冻结\v0_3_2026-11-27\提取\E_全书v4骨架.md:193: [mathcal E] | 命题 4.4 | 4.5.2 | 平衡子流形余维 | $\operatorname{codim}\mathcal E=\frac{m(m-1)}{2}$ |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\m由非阿贝尔分支给出_核对_v1.0.md:79: [M_6] | **$m=6$（色）** | $M_6$ 是最大满代数所在；$SU(3)$ 是唯一非阿贝尔因子中较大的 | $2.677\,\ell_P$，2.585 bit |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\下一步之前_一个结构性障碍_v1.0.md:90: [M_2] `改容器到矩阵代数_重新起` 里我验了 BCH：$\ln(M_1M_2M_3)-\sum X=-\frac{t^2}{2}\sum_{\rm pairs}[\hat A,\hat A]$，比值 $\to0.99999$。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\判断_扰动能否生群_v1.0.md:190: [M_2] | 3 | 两者的 Wedderburn 分解 | 若出现 $M_3\oplus M_2\oplus M_1$，则 $(3,2,1)$ 在里面 |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\回头审_漏了哪一步_v1.0.md:33: [M_2] | 4 | 算出：一般单元无群；退化谱 $(3,2,1)$ 给 $M_3\oplus M_2\oplus M_1$ | ✓ 计算对，**解释错** |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\改容器到矩阵代数_重新起_v1.0.md:177: [M_2] **设置**：$M_e=e^{it\hat A_e}$，$\hat A_e$ Hermite 无迹、归一；$H=M_1M_2M_3$。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\更正_全书定理4.1是错的_v1.0.md:14: [mathcal E] 定义 4.5：$\mathcal E=\{W:W=W^{\sf T}\}$。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\更正_全书定理4.1是错的_v1.0.md:15: [mathcal E] 命题 4.4：$\mathrm{codim}\,\mathcal E=m(m-1)/2$ ✓（**这条对**，纯计数）。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\更正_全书定理4.1是错的_v1.0.md:16: [mathcal E] **定理 4.1**：$\Theta$ 保持 Fisher 度规，**当且仅当** $W\in\mathcal E$。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\核对_复数化与两条根据_v1.0.md:166: [M_2] - 交换子：$M_3\oplus M_2\oplus M_1$（复）⟹ $U(3)\times U(2)\times U(1)$ ✓
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\破缺是Higgs吗_v1.0.md:20: [M_2] | **1** | $\hat w\in M_2(\mathbb C)$ 在 $SU(2)$ 下分解为 $\mathbf 1\oplus\mathbf 3$（$4=1+3$）⟹ **它确实含一个伴随标量** | **✓** |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\破缺是Higgs吗_v1.0.md:35: [M_2] M_2(\mathbb C)\ =\ \underbrace{\mathbf 1}_{\text{迹}}\ \oplus\ \underbrace{\mathbf 3}_{\text{无迹}}\qquad(4=1+3).
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\破缺是Higgs吗_v1.0.md:152: [M_2] > **对的那一半**：$\hat w\in M_2(\mathbb C)=\mathbf 1\oplus\mathbf 3$，**确实含一个伴随标量**；而伴随 VEV 破缺 $U(2)$ 后，规范玻色子的质量由 $m^2_{ab}\propto\mathrm{tr}([T_a,\hat w][T_b,\hat w]^\dagger)$ 给出——**破缺方向得质量、稳定化子方向保持无质量（光子）**。**所以"不给质量"那句撤回：给质量。**
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:19: [M_2] | **2** | **联合本征空间维数 $(3,2,1)$ 时：$\dim\mathcal A'=14=3^2+2^2+1^2$** ⟹ $\mathcal A'=M_3\oplus M_2\oplus M_1$ | `[算]` |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:58: [M_6] | $\dim\mathcal A$ | **36** $=n^2$（满 $M_6$） |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:78: [M_2] \boxed{\ \dim\mathcal A'=14=9+4+1\ \Longrightarrow\ \mathcal A'=M_3\oplus M_2\oplus M_1\ }
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:81: [M_2] **故机制成立**：$\{T^\tau\}$ 的**联合本征空间**维数为 $(3,2,1)$ 时，交换子恰是 $M_3\oplus M_2\oplus M_1$。
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:118: [M_2] | **实**（概率核，对称） | $M_3(\mathbb R)\oplus M_2(\mathbb R)\oplus M_1(\mathbb R)$ | $O(3)\times O(2)\times O(1)$ | **4** |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:119: [M_2] | **复**（振幅核，Hermite） | $M_3(\mathbb C)\oplus M_2(\mathbb C)\oplus M_1(\mathbb C)$ | $U(3)\times U(2)\times U(1)$ | **14** |
+E:\LOGIC AI\_集成推导\冻结\v4_2_2026-11-27\算符号代数_群能否出现_v1.0.md:227: [M_2] > **算出来了：一般单元下 $\dim\mathcal A'=1$——框架对规范群是沉默的；而联合本征空间维数为 $(3,2,1)$ 时 $\dim\mathcal A'=14=3^2+2^2+1^2$，即 $M_3\oplus M_2\oplus M_1$。机制成立。**
+E:\LOGIC AI\_集成推导\提取\D_动力学层.md:439: [mathcal E] | 20 | 三重投影（引用） | $H\ge S_{vN}$、$\Delta S\le S_q$、$\mathrm{JS}\le JQ$；$H(P)-S_{vN}(\rho)=S(\rho\|\mathcal E(\rho))$ | 引 | 无（本处） | 引文级，本处不判 |
+E:\LOGIC AI\_集成推导\提取\E_全书v4骨架.md:20: [mathcal E] | 4 | 容器 | 命题 4.1 $\mathcal W$ 是以 $\mathcal P$ 为底的纤维丛；命题 4.2 Fisher 度规可加（**引用**）；命题 4.3 $g_{ij,kl}=\delta_{ik}\delta_{jl}/w_{ij}$；命题 4.4 $\operatorname{codim}\mathcal E=m(m-1)/2$；定理 4.1 平衡 $\iff$ 时间反演为等距；命题 4.5 $d_F$ 在边界发散 | 3（用 $d_F$） |
+E:\LOGIC AI\_集成推导\提取\E_全书v4骨架.md:193: [mathcal E] | 命题 4.4 | 4.5.2 | 平衡子流形余维 | $\operatorname{codim}\mathcal E=\frac{m(m-1)}{2}$ |
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:141: [mathcal E] 1. Projection inequality (upper shadow): for a quantum state $\rho$ and its measurement-basis projection $P=\mathcal E(\rho)$,
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:152: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:155: [mathcal E] an identity ($S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$). Closed form for a qubit (Bloch vector $(x,y,z)$, $R=\sqrt{x^2+y^2+z^2}$, $h_2(q)=-q\ln q-(1-q)\ln(1-q)$):
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:161: [mathcal E] The gap of the determinacy dimension is coherence — the information inaccessible to the classical control layer (which can see only diagonal elements) is exactly $S(\rho\|\mathcal E(\rho))$, a hardware-independent information boundary.
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:254: [mathcal E] namely the Holevo quantity. The identities $\chi=\sum_x p_x D(\rho_x\|\bar\rho)$ and $I=\sum_x p_x D(\mathcal E\rho_x\|\mathcal E\bar\rho)$ ($\mathcal E$ being the diagonal projection) give, by relative-entropy monotonicity,
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:260: [mathcal E] — relationality is the lower shadow of the Holevo quantity: projection can only shrink correlations. Equality: it holds exactly when each $\rho_x$ is diagonal in the measurement basis (sufficient condition; the necessary-and-sufficient form
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:296: [mathcal E] Fix a measurement basis $\{|\tau\rangle\}$ and the measurement channel $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$ (diagonal projection, CPTP). This paper calls the classical counterpart of a quantum q
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:307: [mathcal E] The content of the gaps: the gap of the $H$ dimension = the relative entropy of coherence $S(\rho\|\mathcal E(\rho))$ (§4.3); the near-equilibrium gap coefficient of the $\Delta S$ dimension = the Hessian of the quantum relative entropy (th
+E:\LOGIC AI\逻辑理论的三维形式体系\Constraints of Logical Space.md:313: [mathcal E] Significance for the ontology: everything accessible to the classical control layer (and to the logical side of this paper) is a function of $\mathcal E(\rho)$; what is inaccessible is the coherence inside the gaps. The four dimensions of l
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:139: [mathcal E] 1. **Projection inequality (upper shadow)**: for a quantum state $\rho$ and its measurement-basis projection $P=\mathcal E(\rho)$,
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:150: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:153: [mathcal E] an identity (since $S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$). Qubit closed form (Bloch vector $(x,y,z)$, $R=\sqrt{x^2+y^2+z^2}$, $h_2(q)=-q\ln q-(1-q)\ln(1-q)$):
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:159: [mathcal E] **The gap of the determinism dimension is coherence itself** — the information inaccessible to a classical control layer (which sees only the diagonal elements) is exactly $S(\rho\|\mathcal E(\rho))$, a hardware-independent information boun
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:244: [mathcal E] Let $\{|\tau\rangle\}$ be a measurement basis and $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$ the measurement channel (diagonal projection, CPTP). This paper calls the classical counterpart of a quantu
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:254: [mathcal E] **The content of the gaps**: the gap of the $H$ dimension is the relative entropy of coherence $S(\rho\|\mathcal E(\rho))$ (§4.3); the near-equilibrium gap coefficient of the $\Delta S$ dimension is the Hessian of the quantum relative entro
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Systems — Directionality, Determinism, and Anchoring (v3.1).md:260: [mathcal E] **Meaning for the ontology**: everything accessible to the classical control layer (and to the logical side of this paper) is a function of $\mathcal E(\rho)$; what is inaccessible is the coherence inside the gap. The three dimensions of lo
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:136: [mathcal E] 1. **Projection inequality (upper shadow)**: for a quantum state $\rho$ and its measurement-basis projection $P=\mathcal E(\rho)$,
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:147: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:150: [mathcal E] an identity ($S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$). Qubit closed form (Bloch vector $(x,y,z)$, $R=\sqrt{x^2+y^2+z^2}$, $h_2(q)=-q\ln q-(1-q)\ln(1-q)$):
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:156: [mathcal E] **The gap of the determinacy dimension is coherence itself** — the amount of information inaccessible to the classical control layer (which can see only the diagonal elements) is exactly $S(\rho\|\mathcal E(\rho))$, a hardware-independent i
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:249: [mathcal E] Fix the measurement basis $\{|\tau\rangle\}$ and the measurement channel $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$ (diagonal projection, CPTP). The quantum completion of the three dimensions is (main
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:259: [mathcal E] **Content of the gaps**: the gap of the $H$ dimension = the relative entropy of coherence $S(\rho\|\mathcal E(\rho))$ (dimension two); the near-equilibrium gap coefficient of the $\Delta S$ dimension = the Hessian of quantum relative entrop
+E:\LOGIC AI\逻辑理论的三维形式体系\The Three-Dimensional Formal System of Logical Theory (v3.0 Revised Edition).md:265: [mathcal E] **Significance for the ontology**: everything accessible to the classical control layer (and to this paper's logical side) is a function of $\mathcal E(\rho)$; what is inaccessible is the coherence in the gaps. The three dimensions of logic
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:136: [mathcal E] 1. **投影不等式（上影子）**：对量子态 $\rho$ 与测量基投影 $P=\mathcal E(\rho)$，
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:147: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:150: [mathcal E] 恒等式（$S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$）。qubit 闭式（Bloch 向量 $(x,y,z)$，$R=\sqrt{x^2+y^2+z^2}$，$h_2(q)=-q\ln q-(1-q)\ln(1-q)$）：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:156: [mathcal E] **确定性维度的间隙就是相干性**——经典控制层（只能看对角元）不可及的信息量恰为 $S(\rho\|\mathcal E(\rho))$，这是硬件无关的信息边界。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:249: [mathcal E] 设测量基 $\{|\tau\rangle\}$，测量信道 $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$（对角投影，CPTP）。三维度的量子完成是（主线总论文 v2.1 §5；PCSM v3.0 §3）：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:259: [mathcal E] **间隙的内容**：$H$ 维间隙 = 相对熵相干度 $S(\rho\|\mathcal E(\rho))$（维度二）；$\Delta S$ 维的近平衡间隙系数 = 量子相对熵的 Hessian（BKM 度量）；$\mathrm{JS}\le JQ$ 给出锚定投影抬升（维度三）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论的三维形式体系 v3.0（修订版）.md:265: [mathcal E] **对本体的意义**：经典控制层（以及本文的逻辑侧）可及的一切都是 $\mathcal E(\rho)$ 的函数；不可及的是间隙里的相干性。逻辑的三维度是量子信息三件套在测量界面上的投影——**逻辑是量子结构的经典影子，语义是影子之间的跨系统一致**。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:141: [mathcal E] 1. 投影不等式（上影子）：对量子态 $\rho$ 与测量基投影 $P=\mathcal E(\rho)$，
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:152: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:155: [mathcal E] 恒等式（$S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$）。qubit 闭式（Bloch 向量 $(x,y,z)$，$R=\sqrt{x^2+y^2+z^2}$，$h_2(q)=-q\ln q-(1-q)\ln(1-q)$）：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:161: [mathcal E] 确定性维度的间隙就是相干性——经典控制层（只能看对角元）不可及的信息量恰为 $S(\rho\|\mathcal E(\rho))$，这是硬件无关的信息边界。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:254: [mathcal E] 即 Holevo 量。恒等式 $\chi=\sum_x p_x D(\rho_x\|\bar\rho)$ 与 $I=\sum_x p_x D(\mathcal E\rho_x\|\mathcal E\bar\rho)$（$\mathcal E$ 为对角投影）经相对熵单调性给出
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:260: [mathcal E] ——关联性是 Holevo 量的下影子：投影只能缩小关联。等号：各 $\rho_x$ 在测量基对角时精确成立（充分条件；充要形式为 Petz 恢复等式 $\rho_x=R_{\bar\rho}(\mathcal E\rho_x)$，$R_\sigma(X)=\sigma^{1/2}\mathcal E(\sigma^{-1/2}X\sigma^{-1/2})\sigma^{1/2}$）。间隙 $\chi-I=\sum_x p_x\big[D(\rho_x\|\bar\rho)
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:296: [mathcal E] 设测量基 $\{|\tau\rangle\}$，测量信道 $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$（对角投影，CPTP）。本文把量子量经测量投影后的经典对应称为投影影子（简称影子）：投影使其值不降者（熵、相似度）为上影子，投影使其值不升者（距离、关联）为下影子。四个维度的量子完成为 [7,8]（第四行的证据见 §6.4 与代码域元相空间验证锁定件）：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:307: [mathcal E] 间隙的内容：$H$ 维间隙 = 相对熵相干度 $S(\rho\|\mathcal E(\rho))$（§4.3）；$\Delta S$ 维的近平衡间隙系数 = 量子相对熵的 Hessian（BKM 度量）；$\mathrm{JS}\le JQ$ 给出锚定投影抬升（§5.4）；$I$ 维间隙 = 逐项相干亏缺之和 $\sum_x p_x[D(\rho_x\|\bar\rho)-D(\mathcal E\rho_x\|\mathcal E\bar\rho)]$（§6.4）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑空间的约束.md:313: [mathcal E] 对本体的意义：经典控制层（以及本文的逻辑侧）可及的一切都是 $\mathcal E(\rho)$ 的函数；不可及的是间隙里的相干性。逻辑的四个维度是量子信息三个基本量与 Holevo 量在测量界面上的投影——逻辑是量子结构的经典影子，语义是影子之间的跨系统一致。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:139: [mathcal E] 1. **投影不等式（上影子）**：对量子态 $\rho$ 与测量基投影 $P=\mathcal E(\rho)$，
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:150: [mathcal E] H(P)-S_{vN}(\rho) = S\big(\rho\,\big\|\,\mathcal E(\rho)\big),
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:153: [mathcal E] 恒等式（$S(\rho\|\mathcal E(\rho))=-\mathrm{Tr}\,\rho\ln\mathcal E(\rho)-S_{vN}(\rho)=H(P)-S_{vN}(\rho)$）。qubit 闭式（Bloch 向量 $(x,y,z)$，$R=\sqrt{x^2+y^2+z^2}$，$h_2(q)=-q\ln q-(1-q)\ln(1-q)$）：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:159: [mathcal E] **确定性维度的间隙就是相干性**——经典控制层（只能看对角元）不可及的信息量恰为 $S(\rho\|\mathcal E(\rho))$，这是硬件无关的信息边界。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:244: [mathcal E] 设测量基 $\{|\tau\rangle\}$，测量信道 $\mathcal E(\rho)=\sum_\tau\langle\tau|\rho|\tau\rangle\,|\tau\rangle\langle\tau|$（对角投影，CPTP）。本文把量子量经测量投影后的经典对应称为**投影影子**（简称影子）：投影使其值不降者（熵、相似度）为**上影子**，投影使其值不升者（距离）为**下影子**。三维度的量子完成是 [7,8]：
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:254: [mathcal E] **间隙的内容**：$H$ 维间隙 = 相对熵相干度 $S(\rho\|\mathcal E(\rho))$（§4.3）；$\Delta S$ 维的近平衡间隙系数 = 量子相对熵的 Hessian（BKM 度量）；$\mathrm{JS}\le JQ$ 给出锚定投影抬升（§5.4）。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑系统的三维形式体系：方向性、确定性与锚定（v3.1）.md:260: [mathcal E] **对本体的意义**：经典控制层（以及本文的逻辑侧）可及的一切都是 $\mathcal E(\rho)$ 的函数；不可及的是间隙里的相干性。逻辑的三维度是量子信息三件套在测量界面上的投影——**逻辑是量子结构的经典影子，语义是影子之间的跨系统一致**。
+E:\LOGIC AI\逻辑理论的三维形式体系\语义场论与逻辑几何流形\语义场论与逻辑几何流形：重推导与修正（v3.1）.md:69: [mathcal E] 1. **三重投影**：三维度 $(\Delta S,H,A)$ 分别是量子信息三件套 $(S_q,S_{vN},JQ)$ 的投影影子（$H\ge S_{vN}$ 间隙 = 相对熵相干度 $S(\rho\|\mathcal E(\rho))$；$\Delta S\le S_q$；$\mathrm{JS}\le JQ$）。对本论文的意义：语义序参量 $\phi=A-\langle A\rangle$ 是 $JQ$ 影子的涨落；$\Delta S$ 维近平衡间隙系数 = **BK
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\合法符号类与味结构：夸克与轻子混合的域约束模型.md:492: [M_2] **结构可实现性（条件级）。** ICD 的味机（其 §5.6）把五个状态亚稳分解为三块 $M_1=\{0,1\}$、$M_2=\{2,3\}$、$M_3=\{4\}$；其慢过程由三态自动机描述，三个状态两两可分，由 Myhill–Nerode 定理恰有三个因果态（ICD 定理 2.5：因果态数 = 慢模数 + 1；两个慢模给三）。这一段以"味机 = 味结构的约束系统"为登记项，记 $[\text{条件}]$。
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑与物理四部曲\从锚定场本征模式到味结构\合法符号类与味结构：夸克与轻子混合的域约束模型.md:516: [M_2] **与味机的对应。** 味机三块之间的商链恰是有向三环：$M_1\to M_3$、$M_3\to M_2$、$M_2\to M_1$（三条块间边，底层图 $K_3$）。故关系层可以读作味机商链的底层图：三个因果态给三个顶点，三条块间边给三条关系，商链的定向给方向标签一个参照（$s_{ij}=+1$ 表示与商链同向）。这一对应是登记项 $[\text{条件}]$，不是导出。该计数已由 ICD 侧裁决采纳（《计数口径裁决·核对与处理》v1.0，2026-12-05）：ICD §5
+E:\LOGIC AI\逻辑理论的三维形式体系\逻辑理论三维度的严格数学推导\_审计_结合点对齐_2026-09-11.md:137: [mathcal E] | 1 | #1 §3 / #2 §3；#3 §2 / #4 §2（H1 定性替代） | 锚定–确定性关系应以三重投影表述：$H\ge S_{vN}$（间隙=相对熵相干度 $S(\rho\|\mathcal E(\rho))$）；$\mathrm{JS}\le JQ$，等号条件统一为"态在测量基上对角"——取代任何线性桥 | 《结合点笔记：ΔS 与量子相对熵 v1.2》 |
